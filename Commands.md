@@ -263,8 +263,8 @@ Note: Information on sensors documented below is transmitted in the Tasmota tele
 
 Command		 | Parameters
 :---		 | :---
-AdcParam|ADC0 analog input parameters for NTC (Temperature) or LDR (Light)<BR>`2` = Set to default Shelly 2.5/1PM NTC parameters<BR>`3` = Set to default LDR parameters<BR>`2,32000,10000,3350` = Set Steinhart-Hart formula NTC parameters for Bridge Resistance, NTC Resistance, and Beta Coefficient<BR>`3,10000,12518931,-1.405` = Set parameters for Bridge Resistance, Lux Scalar, and Lux Exponent<a id="AdcParam"></a>
-Altitude|<a id="Altitude"></a>`-30000..30000` - altitude in meters<a id="AmpRes"></a>
+AdcParam|<a id="AdcParam"></a>ADC0 analog input parameters for NTC (Temperature) or LDR (Light)<BR>`2` = Set to default Shelly 2.5/1PM NTC parameters<BR>`3` = Set to default LDR parameters<BR>`2,32000,10000,3350` = Set Steinhart-Hart formula NTC parameters for Bridge Resistance, NTC Resistance, and Beta Coefficient<BR>`3,10000,12518931,-1.405` = Set parameters for Bridge Resistance, Lux Scalar, and Lux Exponent<a id="Altitude"></a>
+Altitude|`-30000..30000` - altitude in meters<a id="AmpRes"></a>
 AmpRes | Current sensor resolution<BR>`0..3` = maximum number of decimal places<a id="Counter"></a>
 Counter\<x\>|`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..-64900` = decrease Counter\<x\><BR>`+1..+64900` = increase Counter\<x\><BR>In order to define and use a Counter, _**you must configure one of the free device GPIO as 'Counter<x>'**_<a id="CounterDebounce"></a>
 CounterDebounce|`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec<a id="CounterType"></a>
@@ -301,7 +301,7 @@ FrequencySet|`<value>` = [calibrate](power-monitoring-calibration) frequency to 
 MaxPower|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W<a id="MaxPowerHold"></a>
 MaxPowerHold|`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off<a id="MaxPowerWindow"></a>
 MaxPowerWindow|`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times<a id="PowerDelta"></a>
-PowerDelta|`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message<a id="PowerHigh"></a>
+PowerDelta|`0` = disable reporting on power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message<a id="PowerHigh"></a>
 PowerHigh|`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message<a id="PowerLow"></a>
 PowerLow|`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message<a id="PowerSet"></a>
 PowerSet|`<value>` = [calibrate](power-monitoring-calibration) power to a target value in W<a id="Status"></a>
