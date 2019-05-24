@@ -22,9 +22,10 @@
 [**Smart Home Integrations**](Integrations) <br>
 
 **Device Configuration**<br>
-[**Device Templates Repository**](https://blakadder.github.io/templates/)<br>
+[**Templates Repository**](https://blakadder.github.io/templates/)<br>
 [**Flashing Guides**](supported-devices)<br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
+[**Status LEDs**](Status-LED)<br>
 [**Sensors**](Supported-Sensors)<br>
 [**Lights**](Lights)<BR>
 [**Displays**](Displays)<br>
