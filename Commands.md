@@ -102,8 +102,8 @@ Simply put, other messages may precede messages published as a result of your co
 Command		 | Parameters
 :---		 | :---
 Backlog | <a id="Backlog"></a>List of commands to be executed in sequence separated by  `;`<BR> See [Using Backlog](#using-backlog) for examples.<a id="BlinkCount"></a>
-BlinkCount | Number of relay toggles ([blinks](#power)) **(does not control device LED)**<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set number of blinks<a id="BlinkTime"></a>
-BlinkTime | `2..3600` set duration, in 0.1 second increments, to [blink](#power) (i.e., toggle Power) for a relay **(does not control the device power LED)<a id="ButtonDebounce"></a>
+BlinkCount | Number of relay toggles ([blinks](#power)) **(does not control the status LED)**<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set number of blinks<a id="BlinkTime"></a>
+BlinkTime | `2..3600` set duration, in 0.1 second increments, to [blink](#power) (i.e., toggle Power) for a relay **(does not control the status LED)**<a id="ButtonDebounce"></a>
 ButtonDebounce | User control over button debounce timing <BR>`40..1000` = set button debounce time in ms. Default is `40`<a id="FanSpeed"></a>
 FanSpeed | Fan speed control *([iFan02](Sonoff-iFan02) module only)* <BR>`0` = turn fan OFF <BR> `1..3` = set fan speed <BR> `+` = increase fan speed <BR>`-` = decrease fan speed <BR><a id="Interlock"></a>
 Interlock | Relay interlock mode and group selection.<BR>`0` = set self-locking mode for all relays *(default)* <BR> `1` = set interlock mode for selected relays
