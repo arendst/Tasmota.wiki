@@ -23,7 +23,7 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 
 **2019-05-21**
 
-Tasmota development [6.5.0.12](https://github.com/arendst/Sonoff-Tasmota/commit/763118b6265b25d317eabfd60234fb558fded1b2) introduces the feature that Led\<x\> is linked to Relay\<x\> and the [LedLink and LedLinki](status-led#using-ledlink) components which are used to configure the status LED on the device.
+Tasmota development [6.5.0.12](https://github.com/arendst/Sonoff-Tasmota/commit/763118b6265b25d317eabfd60234fb558fded1b2) introduces the feature that Led\<x\> is linked to Relay\<x\> and the [LedLink and LedLinki](status-led#using-ledlink) components which are used to configure the [status LED](status-led) on the device.
 
 **2019-05-15**
 
