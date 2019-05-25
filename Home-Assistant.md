@@ -125,7 +125,7 @@ This can also be done manually in Home Assistant UI through Developer tools - ![
   action:
     - service: mqtt.publish
       data:
-        topic: "sonoffs/cmnd/SetOption19"
+        topic: "cmnd/sonoffs/SetOption19"
         payload: "1"
 ```
 ### Tip: Make all Tasmota devices report their firmware version
