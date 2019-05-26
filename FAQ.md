@@ -35,7 +35,7 @@
  16. [Why is my changed config not loaded?](#D16)
  17. [How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?](#D17)
  18. [What is an Arduino core?](#D18)
- 19. [Config problems](#D20)
+ 19. [Config problems](#D19)
 
 ### [I cannot find an answer to my problem here](#I-cannot-find-an-answer-here)
 ## Installation
