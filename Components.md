@@ -23,7 +23,7 @@ Read more about adding specific [sensors](supported-sensors) or adding component
 |	3	|	SI7021	|	Only for Sonoff Si7021, not the i2c version	|
 |	4	|	DS18x20	|	Dallas Semiconductor DS18b20 1-Wire temperature sensor	|
 |	5	|	I2C SCL	|	I2C serial clock pin, used with any I2C component (sensors, displays, ...)	|
-|	6	|	I2C SDA	|	I2C serial data pin - used with any I2C component (sensors, displays, ...)	|
+|	6	|	I2C SDA	|	I2C serial data pin, used with any I2C component (sensors, displays, ...)	|
 |	7	|	WS2812	|	Addressable LEDs such as WS281X or Neopixel	|
 |	8	|	IRsend	|	IR Transmitter LED	|
 |	9	|	Switch1	|	Switch	|
