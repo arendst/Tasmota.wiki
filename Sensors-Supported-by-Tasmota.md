@@ -1,7 +1,7 @@
 Here you will a complete list of the sensors, drivers and displays which are supported 
 in Tasmota. 
 
-Most up to date list can be found in this [Google Sheet](https://docs.google.com/spreadsheets/d/1VaZrCUjNosUQGYBX0pTVoY_rkSzEIcTP8K3052smOB4/edit).
+Most up to date list can be found in this [Google Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRBFqaP5QAFmT8iIYBxrn-EQp7-SrkxL6tb0OjpqtBxDEsmkiWCFei3sFyA_UXoqlbs3CqtEdOfC6Pa/pubhtml?gid=1029939700&single=true).
 
 ### Drivers (drv)
 
