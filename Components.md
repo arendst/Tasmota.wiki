@@ -121,7 +121,7 @@ Read more about adding specific [sensors](supported-sensors) or adding component
 |	101	|	SDS0X1 Tx	|	Nova Fitness SDS011 Laser Dust Sensor Tx pin	|
 |	102	|	HX711 SCK	|	HX711 weight sensor serial clock input	|
 |	103	|	HX711 DAT	|	HX711 weight sensor data output	|
-|	104	|	TX20	|	TX20 Wind Sensor (DTR or TxD?)	|
+|	104	|	TX20	|	TX20 Wind Sensor Input (Tx from sensor)	|
 |	105	|	RFSend	|	RF Emitter (433Mhz module needed)	|
 |	106	|	RFrecv	|	RF Receiver (433Mhz module needed)	|
 |	107	|	Tuya Tx	|	Tuya Transfer pin	|
