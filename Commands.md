@@ -256,7 +256,7 @@ Window		|`0..15` = add or substract a random number of minutes to `Time`
 Days		|`SMTWTFS` = set day of weeks mask where `0` or `-` = OFF and any different character = ON
 Repeat		|`0` = allow timer only once<BR>`1` = repear timer execution
 Output		|`1..16` = select an output to be used if no rule is enabled
-Action		|`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = BLINK output using [BlinkCount](#BlinkCount) parameters or execute a rule when enabled 
+Action		|`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = If the Tasmota [Rules](#rules) feature has been activated by compiling the code, a rule with `Clock#Timer=<timer>` will be triggered. If Rules are not compiled, BLINK output using [BlinkCount](#BlinkCount) parameters.
 
 ### [Sensor](Sensor-Configuration)				
 Note: Information on sensors documented below is transmitted in the Tasmota telemetry message
