@@ -14,7 +14,8 @@
 12. [Controlling Timers Enable from a switch](#12-controlling-timers-enable-from-a-switch)
 13. [Toggle a Relay only when holding the button for 2 seconds](#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
 14. [Make sure light is on at night](#14-rule-to-make-sure-light-is-on-at-night)
-15. [Enable a PIR Sensor only at night](#15-rule-to-enable-a-pir-sensor-only-at-night)
+15. [Enable a PIR Switch only at night](#15-rule-to-enable-a-pir-switch-only-at-night)
+    - [Simple PIR Config](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor#alternative-tasmota-configuration-with-rules-recommended-method)
 16. [Using an external button with single press - double press and hold](#16-using-an-external-button-with-single-press---double-press-and-hold)
 17. [Enable or disable doorbell relay with HTTP call](#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
 18. [Force automatic reconnection to MQTT server via SD DNS](#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
@@ -30,7 +31,7 @@
 26. [Timer-triggered Low frequency blink (intermittent timer)](#26-Timer-triggered-low-frequency-blink)
 27. [Switch relays via serial interface](#27-Switch-relays-via-serial-interface)
 28. [Using BREAK to simulate IF..ELSEIF..ELSE..ENDIF](#28-Using-BREAK-to-simulate-IFELSEIFELSEENDIF)
-29. [Simple PIR Config](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor#alternative-tasmota-configuration-with-rules-recommended-method)
+29. [Adjust PowerDelta according to current Power values](#29-adjust-powerdelta-according-to-current-power-values)
 ------------------------------------------------------------------------------
 
 #### 1. Use long press action on a switch
@@ -554,7 +555,7 @@ IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
 
 ------------------------------------------------------------------------------
 
-#### 15. Rule to enable a PIR Sensor only at night
+#### 15. Rule to enable a PIR Switch only at night
 
 PreInfo:
 - PIR HC-SR501
@@ -1124,6 +1125,40 @@ Which will result in the following output:
 18:01:05 RSL: RESULT = {"Event":"Done"}
 18:01:05 RUL: EVENT#TEMP>81 performs "VAR1 more81"
 18:01:05 RSL: RESULT = {"Var1":"more81"}
+```
+
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
+
+#### 29. Adjust PowerDelta according to current Power values
+Power sensor reporting thresholds are set by a percentage change in the Power value by setting [PowerDelta](Commands#powerdelta). Power changes from 10W to 11W (10%) may not be very interesting. But power changes from 1000W to 1100W (also 10%) could be very important. To avoid getting reports for small changes but ensuring that larger power swings are reported, a rule set can be used to create a gradient threshold based on the absolute power values.
+
+This rule also uses the [one-shot feature of rules](#4-usage-of-one-shot-once) to avoid reporting of every small change within a threshold window. The rule (a ON/DO/ENDON rule in this the set) will trigger only once when a threshold is crossed.
+
+```
+Backlog PowerDelta 0; Rule1 0; Rule1 5
+ 
+Rule1 
+ON ENERGY#Power>=35 DO Backlog PowerDelta 10; Status 8 BREAK 
+ON ENERGY#Power>=15 DO Backlog PowerDelta 25; Status 8 BREAK 
+ON ENERGY#Power>5 DO Backlog PowerDelta 35; Status 8 BREAK 
+ON ENERGY#Power<=5 DO Backlog PowerDelta 100 ENDON
+
+Rule1 1
+```
+
+Which translates to:
+```
+Rule Pseudo Code
+IF ENERGY#Power>=35  // ENERGY#Power GE 35
+  DO Backlog PowerDelta 10; Status 8
+ELSE IF ENERGY#Power>=15  // ENERGY#Power GE 15 and LT 35
+  DO Backlog PowerDelta 25; Status 8
+ELSE IF ENERGY#Power>5  // ENERGY#Power GT 5 and LT 15
+  DO Backlog PowerDelta 35; Status 8
+ELSE  // ENERGY#Power changed (i.e. LE 5)
+  DO PowerDelta 100
 ```
 
 [Back To Top](#top)
