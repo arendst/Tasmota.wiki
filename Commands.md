@@ -378,7 +378,7 @@ IRhvac | Send HVAC IR remote control code as JSON string<Br>`{"Vendor":"<value>"
 |Command		 | Parameters
 :---:		 | :---
 SetOption0|<a id="SetOption0"></a>Save power state and use after restart (=SaveState)<BR> `0` = disable<BR> `1` = enable *(default)*<a id="SetOption1"></a>
-SetOption1|Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions<a id="SetOption2"></a>
+SetOption1|Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions (i.e., disable inadvertent reset due to long press)<a id="SetOption2"></a>
 SetOption2|Add units to status messages<BR>`0` = disabled *(default)*<BR> `1` = enabled<a id="SetOption3"></a>
 SetOption3|[MQTT](mqtt) <BR>`0` = disable MQTT<BR> `1` = enable MQTT *(default)* <a id="SetOption4"></a>
 SetOption4|Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic<a id="SetOption8"></a>
@@ -386,7 +386,7 @@ SetOption8|Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit
 SetOption10|When the device MQTT topic changes <BR> `0` = remove retained message on old topic LWT *(default)*<BR> `1` = send "Offline" to old topic LWT<a id="SetOption11"></a>
 SetOption11|Swap button single and double press [functionality](Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled<a id="SetOption12"></a>
 SetOption12|Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot <a id="SetOption13"></a>
-SetOption13|Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x button hold time (see [`SetOption32`](#setoption32)).<a id="SetOption15"></a>
+SetOption13|Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response (i.e., disable multipress detection). Disable by holding for 4 x button hold time (see [`SetOption32`](#setoption32)).<a id="SetOption15"></a>
 SetOption15|Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands<a id="SetOption16"></a>
 SetOption16|Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode<a id="SetOption17"></a>
 SetOption17|Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string<a id="SetOption18"></a>
