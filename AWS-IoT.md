@@ -264,6 +264,24 @@ SetOption3 1
 
 > Keep in mind that AWS IoT does not support 'retained' messages. Whatever the 'retained' configuration in Tasmota, messages are always published as 'retained=false'.
 
+Here is an example of output you should see:
+
+```
+00:00:04 HTP: Web server active on sonoff-4585 with IP address 192.168.1.59
+00:00:04 UPP: Multicast (re)joined
+21:28:25 MQT: Attempting connection...
+21:28:25 MQT: AWS IoT endpoint: xxxxxxxxxxxxx-ats.iot.eu-central-1.amazonaws.com
+21:28:26 MQT: AWS IoT connected in 1279 ms
+21:28:26 MQT: Connected
+21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
+21:28:26 MQT: tele/sonoff/LWT = Online
+21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
+21:28:26 MQT: cmnd/sonoff/POWER =
+21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
+21:28:26 MQT: tele/sonoff/INFO1 = {"Module":"Sonoff Basic","Version":"6.5.0.14(sonoff)","FallbackTopic":
+"cmnd/DVES_67B1E9_fb/","GroupTopic":"sonoffs"}
+```
+
 ### Step 10. Check end-to-end communication
 
 In the AWS IoT console, click on "**Test**" in the left panel.
