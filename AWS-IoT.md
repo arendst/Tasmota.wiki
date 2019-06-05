@@ -273,11 +273,8 @@ Here is an example of output you should see:
 21:28:25 MQT: AWS IoT endpoint: xxxxxxxxxxxxx-ats.iot.eu-central-1.amazonaws.com
 21:28:26 MQT: AWS IoT connected in 1279 ms
 21:28:26 MQT: Connected
-21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
 21:28:26 MQT: tele/sonoff/LWT = Online
-21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
 21:28:26 MQT: cmnd/sonoff/POWER =
-21:28:26 MQT: Retained is not supported by AWS IoT, using retained = false.
 21:28:26 MQT: tele/sonoff/INFO1 = {"Module":"Sonoff Basic","Version":"6.5.0.14(sonoff)","FallbackTopic":
 "cmnd/DVES_67B1E9_fb/","GroupTopic":"sonoffs"}
 ```
