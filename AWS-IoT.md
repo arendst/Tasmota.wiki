@@ -296,7 +296,7 @@ Enjoy!
 To be completed...
 
 
-#### Memory usage
+### Memory usage
 
 TLS on Tasmota has been aggresively optimised to use as little memory (heap) as possible. It was also optimized to limit code size.
 
