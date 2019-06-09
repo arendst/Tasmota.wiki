@@ -294,3 +294,25 @@ Enjoy!
 ## Implementation notes
 
 To be completed...
+
+
+#### Memory usage
+
+TLS on Tasmota has been aggresively optimised to use as little memory (heap) as possible. It was also optimized to limit code size.
+
+Memory consumption (nominal):
+
+* BearSSL lib: 1024 bytes
+* BearSSL ClientContext: 3440 bytes
+* Buffers 1024/1024: 2528 bytes
+* **Total = 7.0k**
+
+Memory needed during connection (TLS handshake):
+
+* ThunkStack = 4604 bytes
+* DecoderContext = 1152 bytes
+* PrivateKey = 0 (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 104 (heap)
+* Certificate = 0 (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 1040 (heap)
+* Client Connect = 360
+* **Total for connection = 6.1KB**
+
