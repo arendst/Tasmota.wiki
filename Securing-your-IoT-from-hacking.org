@@ -140,6 +140,12 @@ or
 MqttFingerprint2 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 #+END_EXAMPLE 
 
+*Option 2*: Disable Fingerpring. You can completely disable server fingerprint validation, which means that Tasmota will not check the server's identity. It means that your traffic can possibly be intercepted and read/changed. This should be used only on trusted networks, i.e. with an MQTT on your local network.
+
+To do so, set one of the Fingerprints to all 0xFF:
+#+BEGIN_EXAMPLE 
+MqttFingerprint2 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+#+END_EXAMPLE 
 
 *** Limitations:
 Starting with 6.5.0.15, AxTLS has been replaced with [[https://bearssl.org/][BearSSL]]. This allows a much lighter use of memory - typically 6.0k constantly, and an additional 6.8k during TLS connection. This makes TLS now compatible with Web and Hue/Wemo emulation.
