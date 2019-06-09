@@ -314,5 +314,5 @@ Memory needed during connection (TLS handshake):
 * PrivateKey = 0 (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 104 (heap)
 * Certificate = 0 (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 1040 (heap)
 * Client Connect = 360
-* **Total for connection = 6.1KB**
+* **Total for connection = 6.1k (or 7.3k if private key on heap)**
 
