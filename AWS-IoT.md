@@ -345,4 +345,5 @@ Here are the common TLS error:
 * -1002: cannot connect to TCP port
 * -1000: Out of memory error
 * 1: bad fingerprint
+* 62: X509 not trusted, the server certificate is not signed by the CA (AWS IoT or Letsencrypt)
 * 298: missing client private key
