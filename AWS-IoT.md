@@ -319,7 +319,7 @@ Memory needed during connection (TLS handshake - fingerprint validation):
 Memory needed during connection (TLS handshake - full CA validation):
 
 * ThunkStack = **4808 bytes**
-* CA Certificate in RAM = **328 bytes**
+* CA Certificate in RAM = **328 bytes** (AWS CA) or **344 bytes** (Letsencrypt CA)
 * DecoderContext = **3072 bytes**
 * PrivateKey + Certificate = **800**
 * **Total for connection = 9.0k**
