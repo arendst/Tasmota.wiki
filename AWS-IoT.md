@@ -332,7 +332,12 @@ Memory needed during connection (TLS handshake - full CA validation):
 
 ESP8266 is quite slow compared to modern processors when it comes to SSL handshake. Here are the observed performance to connect to an SSL/TLS server, depending on frequency (80MHz or 160MHz):
 
-AWS IoT Connection, with EC Private Key
+AWS IoT Connection, with EC Private Key, simple fingerprint validation:
 
 * **0.7s** at 160MHz
 * **1.4s** at 80 MHz
+
+AWS IoT Connection, with EC Private Key, full CA validation (easier than fingerprints):
+
+* **1.0s** at 160MHz
+* **xxxs** at 80 MHz
