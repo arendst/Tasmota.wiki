@@ -341,3 +341,10 @@ AWS IoT Connection, with EC Private Key, full CA validation (easier than fingerp
 
 * **1.0s** at 160MHz
 * **1.7s** at 80 MHz
+
+### TLS Troubleshooting
+
+Here are the common TLS error:
+
+* 1: bad fingerprint
+* 298: missing client private key
