@@ -313,20 +313,16 @@ Memory needed during connection (TLS handshake - fingerprint validation):
 
 * ThunkStack = **4608 bytes**
 * DecoderContext = **1152 bytes**
-* PrivateKey = **0** (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 104 (heap)
-* Certificate = **0** (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 1040 (heap)
-* Client Connect = **360 bytes**
-* **Total for connection = 6.1k** (or 7.3k if private key forced on heap)
+* PrivateKey + Certificate = **800**
+* **Total for connection = 6.5k**
 
 Memory needed during connection (TLS handshake - full CA validation):
 
 * ThunkStack = **4608 bytes**
 * CA Certificate in RAM = **328 bytes**
 * DecoderContext = **3072 bytes**
-* PrivateKey = **0** (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 104 (heap)
-* Certificate = **0** (stack if USE\_MQTT\_AWS\_IOT\_SKEY\_ON\_STACK) or 1040 (heap)
-* Client Connect = **360 bytes**
-* **Total for connection = 8.4k** (or 9.5k if private key forced on heap)
+* PrivateKey + Certificate = **800**
+* **Total for connection = 8.8k**
 
 ### Connection Time
 
