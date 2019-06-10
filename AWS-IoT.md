@@ -340,4 +340,4 @@ AWS IoT Connection, with EC Private Key, simple fingerprint validation:
 AWS IoT Connection, with EC Private Key, full CA validation (easier than fingerprints):
 
 * **1.0s** at 160MHz
-* **xxxs** at 80 MHz
+* **1.7s** at 80 MHz
