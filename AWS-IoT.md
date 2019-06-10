@@ -342,5 +342,7 @@ AWS IoT Connection, with EC Private Key, full CA validation (easier than fingerp
 
 Here are the common TLS error:
 
+* -1002: cannot connect to TCP port
+* -1000: Out of memory error
 * 1: bad fingerprint
 * 298: missing client private key
