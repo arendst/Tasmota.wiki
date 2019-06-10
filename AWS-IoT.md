@@ -333,10 +333,14 @@ AWS IoT Connection, with EC Private Key, simple fingerprint validation:
 * **0.7s** at 160MHz
 * **1.4s** at 80 MHz
 
-AWS IoT Connection, with EC Private Key, full CA validation (easier than fingerprints):
+AWS IoT Connection, with EC Private Key, full CA validation (easier to configure than fingerprints):
 
 * **1.0s** at 160MHz
 * **1.7s** at 80 MHz
+
+Letsencrypt based server (Mosquitto for ex), with full CA validation (easier to configure than fingerprint):
+
+* **1.2s** at 80MHz
 
 ### TLS Troubleshooting
 
