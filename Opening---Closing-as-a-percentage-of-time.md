@@ -1,3 +1,0 @@
-I thank all those who answer me in advance. I have a dual R2 sonoff with stefanbode tasmota firmware. My problem is to open / close the shutter at a certain time with a certain percentage.
-Example: I set the 7 o'clock timer and the shutter is raised with the seconds established by the shutteropenduration function, I open it 100%. At 8 o'clock I want to lower the blinds by 20% of the total opening, always setting the timer.
-I await your answers, please explain in detail.
