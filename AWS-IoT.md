@@ -141,6 +141,8 @@ Next ask AWS IoT to sign your key with its certificate. On the left panel, click
 
 Then choose the "**Create with CSR**" button, locate your CSR file from above. Click on "**Upload file**". Download the certificate file, click on "**Download**", save the file as "**tasmota-01.cert.pem**".
 
+**Important**: don't forget to click on the "**Activate**" to activate the certificate.
+
 **Your Private Key and Certificates are ready to use. Now we need to register the Tasmota Device.**
 
 ### Step 4. Write down your AWS IoT endpoint (same for all devices)
