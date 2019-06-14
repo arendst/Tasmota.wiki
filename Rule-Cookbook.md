@@ -904,7 +904,7 @@ As a WS2812 24 led ring draws approximately 24x3x20 mA = 1.44A and the Wemos D1 
 
 Hardware
 - Wemos D1 mini
-- INA219 I2C sensor
+- INA219 I<sup>2</sup>C sensor
 - WS2812 LEDring with 24 LEDs powered by the Wemos D1 mini 5V thru the INA219 sensor
 
 Software
