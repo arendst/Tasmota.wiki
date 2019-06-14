@@ -11,7 +11,7 @@ https://ibb.co/mybED0
 
 (Can someone please add the images to the wiki)
 
-GPIO2 & GPIO4 are working for I2C (2=SDA 4=SCL).
+GPIO2 & GPIO4 are working for I<sup>2</sup>C (2=SDA 4=SCL).
 (Tested with DS3231 Module
 )
 The device uses an additional CD4050 at the pins used for PWM.
