@@ -5,10 +5,10 @@
 
 "BME280 sensor, an environmental sensor with temperature, barometric pressure and humidity" See [BME280 Temperature, Humidity and Pressure Sensor](https://www.adafruit.com/product/2652) for more information.
 
-_Note: before the BME280 can be used with Tasmota, make sure it's enabled. To enable it, remove the forward slashes before this line before you compile and upload tasmota to your Wemos device._
+_Note: before the BME280 can be used with Tasmota, make sure it's enabled. To enable it, ensure that the following directive is defined in your `user_config_overrid.h` before you compile and upload Tasmota to your Wemos device._
 
 ```
-#define USE_BMP   // Add I<sup>2</sup>C code for BMP085/BMP180/BMP280/BME280 sensor (+4k code)
+#define USE_BMP   // Add I2C code for BMP085/BMP180/BMP280/BME280 sensor (+4k code)
 ```
 
 
