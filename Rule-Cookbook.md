@@ -400,10 +400,10 @@ D1 WS2812
 
 D2 Switch1
 
-LDR on Wemos A0 (activated in user_config.h)
+LDR on Wemos A0 (activated in user_config_override.h)
 
 
-and i type the following rules in the konsole:
+and I type the following rules in the Console:
 
 **Rules:**
 
