@@ -1,4 +1,4 @@
-## BME280 Temperature, Humidity and Pressure Sensor (I<sub>2</sub>C)
+## BME280 Temperature, Humidity and Pressure Sensor (I<sup>2</sup>C)
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/bme280-adafruit-thp-sensor.jpg" align=right width=200>
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/bme280-thp-sensor.png" align=right width=225>
@@ -8,7 +8,7 @@
 _Note: before the BME280 can be used with Tasmota, make sure it's enabled. To enable it, remove the forward slashes before this line before you compile and upload tasmota to your Wemos device._
 
 ```
-#define USE_BMP   // Add I<sub>2</sub>C code for BMP085/BMP180/BMP280/BME280 sensor (+4k code)
+#define USE_BMP   // Add I<sup>2</sup>C code for BMP085/BMP180/BMP280/BME280 sensor (+4k code)
 ```
 
 
@@ -33,17 +33,17 @@ BME280 address change example:
 |D3 (gpio0)   |SDA   |
 |D4 (gpio2)   |SCL   |
 
-_If you are using breakout boards which break out pins CSB please ensure that you connect this pin to VCC to ensure that the chip stays in I<sub>2</sub>C mode - This is due to some manufacturers of breakout boards add pull-up resistors to allow for SPI compatibility (some would default to SPI, others to I<sub>2</sub>C)_
+_If you are using breakout boards which break out pins CSB please ensure that you connect this pin to VCC to ensure that the chip stays in I<sup>2</sup>C mode - This is due to some manufacturers of breakout boards add pull-up resistors to allow for SPI compatibility (some would default to SPI, others to I<sup>2</sup>C)_
 
-_Also connect the SDO pin to GND or VCC to ensure required I<sub>2</sub>C address is used by the chip - Again some manufacturers add resistors to provide external bias but due to them wanting to retain SPI compatibility such pulldown resistors may not be sufficient to ensure that the pin levels are at the correct transition during power-up / reset state._
+_Also connect the SDO pin to GND or VCC to ensure required I<sup>2</sup>C address is used by the chip - Again some manufacturers add resistors to provide external bias but due to them wanting to retain SPI compatibility such pulldown resistors may not be sufficient to ensure that the pin levels are at the correct transition during power-up / reset state._
 
-_Since the chip supports both SPI and I<sub>2</sub>C, but in Tasmota only I<sub>2</sub>C is supported you want to make sure that the chip is in I<sub>2</sub>C mode during reset/power-on and remain in that state during operation otherwise unexpected behaviour may result when the Tasmota firmware polls the chip for sensor data._
+_Since the chip supports both SPI and I<sup>2</sup>C, but in Tasmota only I<sup>2</sup>C is supported you want to make sure that the chip is in I<sup>2</sup>C mode during reset/power-on and remain in that state during operation otherwise unexpected behaviour may result when the Tasmota firmware polls the chip for sensor data._
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 1. **Module Type : 18 Generic**
-2. **D3 GPIO0 : 06 I<sub>2</sub>C SDA**
-3. **D4 GPIO2 : 05 I<sub>2</sub>C SCL**
+2. **D3 GPIO0 : 06 I<sup>2</sup>C SDA**
+3. **D4 GPIO2 : 05 I<sup>2</sup>C SCL**
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_bme280_config_marked.jpg" width=300>
 
