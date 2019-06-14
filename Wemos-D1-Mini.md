@@ -4,7 +4,7 @@
 
 # Flashing Wemos with Tasmota
 
-Flashing a Wemos D1 Mini with Tasmota firmware is nearly the same as for every other device.<br>
+[Flashing](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing) a Wemos D1 Mini with Tasmota firmware is nearly the same as for every other device.<br>
 Just connect Wemos D1 mini via USB. No action required to enter Flashmode!
 
 # Configure Tasmota for Wemos
