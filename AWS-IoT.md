@@ -343,12 +343,12 @@ AWS IoT Connection, with EC Private Key, full CA validation (easier to configure
 Letsencrypt based server (Mosquitto for ex), simple fingerprint validation:
 
 * **0.6s** at 160MHz
-* **0.9s** at 80MHz
+* **0.4s** at 80MHz
 
 Letsencrypt based server (Mosquitto for ex), with full CA validation (easier to configure than fingerprint):
 
 * **0.7s** at 160MHz
-* **1.2s** at 80MHz
+* **0.7s** at 80MHz
 
 ### TLS Troubleshooting
 
