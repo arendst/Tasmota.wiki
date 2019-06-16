@@ -333,7 +333,7 @@ ESP8266 is quite slow compared to modern processors when it comes to SSL handsha
 AWS IoT Connection, with EC Private Key, simple fingerprint validation:
 
 * **0.7s** at 160MHz
-* **1.2s** at 80 MHz
+* **1.3s** at 80 MHz
 
 AWS IoT Connection, with EC Private Key, full CA validation (easier to configure than fingerprints):
 
