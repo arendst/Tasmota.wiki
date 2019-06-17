@@ -420,7 +420,7 @@ SetOption60|Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> 
 SetOption61|Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set.<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption62"></a>
 SetOption62|`0` = disable *(default)*<BR> `1` = don't use retain flag on `HOLD` messages<a id="SetOption63"></a>
 SetOption63|Introduced in [6.5.0.9](https://github.com/arendst/Sonoff-Tasmota/commit/e8e7b25b80f483c612ee082dd673a55d52bcd2cb)<BR>`0` = Scan relay power feedback state at restart *(default)*<BR> `1` = Disable relay power feedback state scanning at restart<a id="SetOption64"></a>
-SetOption64|Introduced in [6.5.0.11](https://github.com/arendst/Sonoff-Tasmota/commit/e8e7b25b80f483c612ee082dd673a55d52bcd2cb)<BR>`0` = sensor name index separator is "-" *(default)*<BR> `1` = sensor name index separator is "_"<br>*Affects sensor names in tele messages*<a id="SetOption65"></a>
+SetOption64|Introduced in [6.5.0.11](https://github.com/arendst/Sonoff-Tasmota/commit/e8e7b25b80f483c612ee082dd673a55d52bcd2cb)<BR>`0` = sensor name index separator is "-" (hyphen) *(default)*<BR> `1` = sensor name index separator is "_" (underscore)<br>*Affects sensor names in tele messages*<a id="SetOption65"></a>
 SetOption65|Introduced in [6.5.0.15](https://github.com/arendst/Sonoff-Tasmota/commit/53ecde7637ba9e55a4fb8a31e35d4bdf08f01870)<BR>`0` = disable dimmer slider control<BR>`1` = enable dimmer slider control *(default)*
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
