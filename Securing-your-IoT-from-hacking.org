@@ -123,4 +123,4 @@ How to generate the certificates in mosquitto please look at:
 + [[https://mcuoneclipse.com/2017/04/14/enable-secure-communication-with-tls-and-the-mosquitto-broker/][Enable Secure Communication with TLS and the Mosquitto Broker]]
 
 
-** Tasmota detailed TLS configuration moved is now here: [[../TLS][SSL/TLS on Tasmota]]
+** Tasmota detailed TLS configuration moved is now here: [[TLS][SSL/TLS on Tasmota]]
