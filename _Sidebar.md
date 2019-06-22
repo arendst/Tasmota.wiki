@@ -1,5 +1,5 @@
 [**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)<br>
-[**What's New**](What's-New)<br>
+[**What's New!**](What's-New)<br>
 [**Contributing**](Contributing)<br>
 <br>
 **Installation**<br>
