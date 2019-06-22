@@ -16,5 +16,5 @@ There's better images than mines [here](https://github.com/arendst/Sonoff-Tasmot
 ![](https://i.imgur.com/IuTxGMe.png)
 
 - GPIO5: Relay1 (21)
-- GPIO1: Led1 (52)
+- GPIO12: Led1 (52)
 - GPIO14: Button1 (17)
