@@ -49,3 +49,6 @@
 - [GPIO Locations](GPIO-Locations)
 - [Usable Pins](Expanding-Sonoffs#usable-pins)
 - [Sensor API Documentation](Sensor-API)
+
+## Other Sensors
+- [P1-Energy-Meter](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
