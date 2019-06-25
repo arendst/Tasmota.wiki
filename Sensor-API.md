@@ -401,12 +401,12 @@ Assembly:
 
 ```asm
 _Z7Examplejj:
-	movi.n	a3, 0	# ivtmp$7334,				<- loop 1
+	movi.n	a3, 0	# ivtmp$7334,                     <- loop 1
 .L2031:
 	add.n	a2, a2, a3	# a, a, ivtmp$7334
 	addi.n	a3, a3, 1	# ivtmp$7334, ivtmp$7334,
 	bnei	a3, 10, .L2031	# ivtmp$7334,,
-	movi.n	a3, 0	# j,						<- loop 2
+	movi.n	a3, 0	# j,                              <- loop 2
 .L2033:
 	add.n	a2, a2, a3	# a, a, j
 	addi.n	a3, a3, 1	# j, j,
@@ -434,15 +434,15 @@ Assembly:
 
 ```asm
 _Z7Examplejj:
-	movi.n	a4, 0	# i,					<- loop 1
+	movi.n	a4, 0	# i,                     <- loop 1
 	j	.L2030	#
 .L2031:
 	add.n	a2, a2, a4	# a, a, i
 	addi.n	a4, a4, 1	# tmp48, i,
-	extui	a4, a4, 0, 8	# i, tmp48		<- extra 32 to 8 bits conversion
+	extui	a4, a4, 0, 8	# i, tmp48       <- extra 32 to 8 bits conversion
 .L2030:
 	bltu	a4, a3, .L2031	# i, b,
-	movi.n	a4, 0	# j,					<- loop 2
+	movi.n	a4, 0	# j,                     <- loop 2
 	j	.L2032	#
 .L2033:
 	add.n	a2, a2, a4	# a, a, j
@@ -498,8 +498,8 @@ _Z8Examplefff:
 	l32r	a3, .LC1013	#,        <- load a3 with 3.5f
 	call0	__subsf3	#         <- substract 
 	l32i.n	a0, sp, 12	#,        <- restore a0 (return address)
-	l32i.n	a12, sp, 8	#,        <- resotre a12
-	l32i.n	a13, sp, 4	#,        <- resotre a13
+	l32i.n	a12, sp, 8	#,        <- restore a12
+	l32i.n	a13, sp, 4	#,        <- restore a13
 	addi	sp, sp, 16	#,,       <- free stack
 	ret.n                             <- return
 ```
