@@ -48,6 +48,7 @@ See [RF Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#sonoff
         * These are also Portisch firmware but may not be the latest.
     2. Latest [Portisch firmware](https://github.com/Portisch/RF-Bridge-EFM8BB1)
 6. Hit **Start Upgrade**. The flashing should complete within 60 seconds. Device will restart after upgrade completes.
+***WARNING: make sure you have previously installed the full Tasmota build on your Sonoff RF Bridge, otherwise the "Magic byte is not 0xE9" error will occur.
 7. Disconnect wiring and put the ON/OFF switch on the board back to 'ON' to enable the RF again.
 
 ### Hardware Preparation - _R2 Board only_
