@@ -2,11 +2,15 @@
 
 **Example received Code:**
 **tele/sonoffIRBridge_1/RESULT = {"IrReceived":{"Protocol":"NEC","Bits":32,"Data":"0x20DF10EF"}}**
-
+****
 **Example IRsend Command:**
-**IRsend {"Protocol":"NEC","Bits":32,"Data":0x20DF10EF}**
-**mosquitto_pub -q 2 -t cmnd/tuya-ir/IRSend -m '{"protocol": "NEC","bits": 32, "data": 0x20DF10EF}'**
 
+**IRsend {"Protocol":"NEC","Bits":32,"Data":0x20DF10EF}**
+
+**or with mosquitto_pub:**
+
+**mosquitto_pub -q 2 -t cmnd/sonoffIRBridge_1/IRSend -m '{"protocol": "NEC","bits": 32, "data": 0x20DF10EF}'**
+****
 * 0x20DF10EF="ON/OFF"
 * 0x20DF0FF0="TV"
 * 0x20DF9E61="Ratio"
