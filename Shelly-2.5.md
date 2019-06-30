@@ -14,8 +14,6 @@ The GND connection of the Shelly has a 50% chance of being connected to the live
 **Do not connect any additional sensors to serial pins.**
 It can at least destroy your Shelly!
 
-**Check the correct jumper position before connecting AC power to Shelly 1.**
-If the jumper is set to 12V you will destroy your Shelly!
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 **Warning (April 10, 2019):** https://www.facebook.com/groups/ShellyIoTCommunitySupport/permalink/2029876037111750/
@@ -31,7 +29,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 
 ## Serial Connection
 
-**New** Shelly 2.5 model comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper.
+**New** Shelly 2.5 model comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper. Onboard connector is 1,27mm raster with 1mm diameter holes so normal dupont cables won't fit. Use stripped ethernet cable and breadboard as adapter to avoid damaging the pcb.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
 
