@@ -85,7 +85,7 @@ UPDATE 2: Confirmed by another user that flashed with [SonOTA](https://github.co
 The jump-wire method to enter the flash mode:
 * Jump the wire as attached picture
 * While keeping the wire connected then plug the serial-to-USB adapter to the computer
-* Eait for 1 to 2 seconds then release the jump-wire
+* Wait for 1 to 2 seconds then release the jump-wire
 * You can start flashing the Sonoff T1 US 3C.
 ![](https://user-images.githubusercontent.com/36041520/50041600-25bad980-008a-11e9-840b-86e431c12968.jpg)
 
