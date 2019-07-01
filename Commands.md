@@ -529,6 +529,6 @@ Parameter | LCD Display | OLED Display | TFT Display
 0 | DisplayText | DisplayText | DisplayText
 1 | Time/Date | Time/Date | Time/Date
 2 | Local sensors | Local sensors | Local sensors
-3 | MQTT and Time/Date | Local sensors and Time/Date | Local sensors and Time/Date
+3 | Time/Date | Local sensors and Time/Date | Local sensors and Time/Date
 4 | Local sensors | MQTT and local sensors | MQTT and local sensors
 5 | MQTT and Time/Date | MQTT, local sensors and Time/Date | MQTT, local sensors and Time/Date			
