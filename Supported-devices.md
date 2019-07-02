@@ -4,7 +4,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Sonoff 4CH Pro**](https://blakadder.github.io/templates/sonoff_4CH_Pro.html)
 - [**Sonoff 4CH DIY**](Sonoff-4CH-DIY)
 - [**Sonoff B1 / B1 R2**](https://blakadder.github.io/templates/sonoff_B1.html)
-- [**Sonoff Basic (R2)**](https://blakadder.github.io/templates/sonoff_basic.html)
+- [**Sonoff Basic**](https://blakadder.github.io/templates/sonoff_basic.html)
 - [**Sonoff Dual**](https://blakadder.github.io/templates/sonoff_dual.html)
 - [**Sonoff Dual R2**](https://blakadder.github.io/templates/sonoff_dual_R2.html)
 - [**Sonoff iFan02**](https://blakadder.github.io/templates/sonoff_ifan02.html)
