@@ -123,3 +123,5 @@ If you habe trouble flashing the device try the DOUT flashingmode. It was the on
 
 # Reference
 https://github.com/EphemeralPersistence/Sonoff-Tasmota/wiki
+
+https://www.letscontrolit.com/wiki/index.php?title=Sonoff_Touch
