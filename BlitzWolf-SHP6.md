@@ -3,8 +3,6 @@
 * Product page: [BlitzWolf® BW-SHP6 - 2300W EU WIFI Smart Socket](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)
 same device is sold under name [Gosund SP111](https://www.gosund.store/) 
 
-## Attention: Please use development firmware >=6.4.1.7 
-
 Device needs exact calibration with a load >=60 Watt to gain good results!
 For further infos see [Issue #4727](https://github.com/arendst/Sonoff-Tasmota/issues/4727)
 
