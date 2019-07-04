@@ -116,7 +116,7 @@ If the board has its factory firmware installed still it usually flashes the sta
 If you have successfully put the micro into programming mode the ONLY the _blue status illumination of the touch pad_ will be ON.  
 -> Now you can access and upload to the device using your preferred tool (Atom IDE, ESPtool, Arduino.. etc)
 
-If you habe trouble flashing the device remember that the flashingmode MUST BE: DOUT
+Remember that the flashing mode MUST BE _**DOUT**_ as it is for ALL devices on which Tasmota is flashed!
 
 # Reference
 https://github.com/EphemeralPersistence/Sonoff-Tasmota/wiki
