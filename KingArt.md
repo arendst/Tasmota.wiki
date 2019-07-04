@@ -75,9 +75,6 @@ If anyone finds a datasheet please link it here!
 
 ***
 
-# Re-Programming
-This should run with vanilla sonoff-tasmota. It also runs with ESPEasy. (Tested with Version R120)
-
 ## Tools
 You shall need something in way of the following: (or whatever works for you, this is just my setup)
 * A USB-TTL adapter (TTL, 3V3.. something also with a 3V3 source)  
@@ -119,9 +116,7 @@ If the board has its factory firmware installed still it usually flashes the sta
 If you have successfully put the micro into programming mode the ONLY the _blue status illumination of the touch pad_ will be ON.  
 -> Now you can access and upload to the device using your preferred tool (Atom IDE, ESPtool, Arduino.. etc)
 
-If you habe trouble flashing the device try the DOUT flashingmode. It was the only working for me.
+If you habe trouble flashing the device remember that the flashingmode MUST BE: DOUT
 
 # Reference
 https://github.com/EphemeralPersistence/Sonoff-Tasmota/wiki
-
-https://www.letscontrolit.com/wiki/index.php?title=Sonoff_Touch
