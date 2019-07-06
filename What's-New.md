@@ -1,5 +1,41 @@
 See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/_changelog.ino) for planned features.
 
+## Version 6.6 20190707
+ * Remove support of TLS on core 2.3.0 and extend support on core 2.4.2 and higher
+ * Remove MQTT uptime message every hour
+ * Refactor TLS based on BearSSL - **warning** breaking change for TLS fingerprint validation
+ * Refactor management of lights
+ * Refactor double to float for substantial program size reduction
+ * Add Shelly 2.5 and Shelly 1PM support
+ * Improved power monitoring device startup and data checks
+ * Enhanced Hue emulation
+ * Add control for LED components extending LED power control
+ * Add support for AWS IoT with TLS 1.2 on core 2.4.2 and up
+ * Add support for Badger HR-E Water Meter (#5539)
+ * Add support for optional scripting language alternative to rules
+ * Add support for SPS30 Particle sensor
+ * Add support for VL53L0x time of flight sensor
+ * Add support for Sonoff L1
+ * Add Http#Initialized rule trigger
+ * Add System#Save rule trigger executed just before a planned restart
+ * Add support for single JSON value pair allowing for trigger such as SSerialReceived#Data=on
+ * Add define USE_COUNTER to reduce program size in sonoff-basic.bin and sonoff-minimal.bin
+ * Add define USE_DHT to reduce program size in sonoff-basic.bin
+ * Add defines USE_EMULATION_WEMO and USE_EMULATION_HUE to control emulation features
+ * Add Toggle functionality to button double press when more devices are detected
+ * Add device OverTemp (>73 Celsius) detection to Energy Monitoring devices with temperature sensor
+ * Add Tuya Dimmer 10 second heartbeat serial packet required by some Tuya dimmer secondary MCUs
+ * Add all temperature, humidity and pressure for global access
+ * Add validation check when loading settings from flash
+ * Add GUI hexadecimal color compiler options
+ * Add alternative IRSend Raw
+ * Add user configurable ADC0 component to Module and Template configuration
+ * Add AriLux RF control GPIO option "ALux IrSel" for full LED control
+ * Add LED GPIO option "LedLink" to select dedicated link status LED
+ * Add all 5 PWM channels individually adressable with LEDs
+ * Add reset of Energy values when connection to sensor is lost for over 4 seconds
+ * Add checkbox to GUI password field enabling visibility during password entry
+
 ## Version 6.5 20190319
  * Release bins are back to Arduino core 2.3 for improved Wi-Fi stability with various hardware
  * Add support for online template change using command Template or GUI Configure Other
