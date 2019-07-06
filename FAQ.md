@@ -174,7 +174,7 @@ You have more than one device connected with the same %topic% defined. Its impor
 
 If that is not the issue, erase all flash using esptool.py or esptool.exe and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins with core v2.3 from http://thehackbox.org/tasmota/020300/.
 
-For MQTT disconnections with Arduino core v2.5.0, please try command:
+For MQTT disconnections with Arduino core v2.5.2, please try command:
 
    `Sleep 0`
 
