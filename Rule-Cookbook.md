@@ -33,7 +33,7 @@
 28. [Using BREAK to simulate IF..ELSEIF..ELSE..ENDIF](#28-Using-BREAK-to-simulate-IFELSEIFELSEENDIF)
 29. [Adjust PowerDelta according to current Power values](#29-adjust-powerdelta-according-to-current-power-values)
 30. [Simple solar heater control](#30-simple-solar-heater-control)
-31. [IR Forward](#32-ir-forward)
+31. [IR Forward](#31-ir-forward)
 ------------------------------------------------------------------------------
 
 #### 1. Use long press action on a switch
@@ -1233,6 +1233,10 @@ event t2=30
 And watch the relay turn on and off based on the values.
 
 Please not that this example does not support manual override or handle missing sensor data. Take a look at [Simple Thermostat Example](#9-simple-thermostat-example) for examples.
+
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
 
 #### 31. IR Forward
 
