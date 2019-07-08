@@ -1232,7 +1232,7 @@ event t2=30
 
 And watch the relay turn on and off based on the values.
 
-Please not that this example does not support manual override or handle missing sensor data. Take a look at [Simple Thermostat Example](#9-simple-thermostat-example) for examples.
+Please note that this example does not support manual override or handle missing sensor data. Take a look at [Simple Thermostat Example](#9-simple-thermostat-example) for examples.
 
 [Back To Top](#top)
 
