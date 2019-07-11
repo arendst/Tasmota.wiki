@@ -32,14 +32,14 @@ See [MQTT](MQTT) wiki to find out more.
 Commands can be executed via web (HTTP) requests, for example:
 
 ```
-http://sonoff/cm?cmnd=Power%20TOGGLE
-http://sonoff/cm?cmnd=Power%20On
-http://sonoff/cm?cmnd=Power%20off
-http://sonoff/cm?user=admin&password=joker&cmnd=Power%20Toggle
+http://<ip>/cm?cmnd=Power%20TOGGLE
+http://<ip>/cm?cmnd=Power%20On
+http://<ip>/cm?cmnd=Power%20off
+http://<ip>/cm?user=admin&password=joker&cmnd=Power%20Toggle
 ```
 If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so: 
 ```
-http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
+http://<ip>/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
 #### Sending commands with Console in web UI
 **Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial bridge. 
@@ -68,7 +68,7 @@ Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 ```
 When using [web](#web) requests *(You have to encode "space" as '%20' and ";" as '%3B')*
 ```
-http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
+http://<ip>/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
 #### Clear Backlog queue
 A `Backlog` command without an argument clears an possible existing `Backlog` queue.
@@ -140,7 +140,7 @@ Pwm | Display current PWM setting for enabled channels<BR><a id="Pwm"></a>
 Pwm\<x\>|`0..1023` = set PWM\<x\> channel to value<a id="PwmFrequency"></a>
 PwmFrequency|`1` = reset PWM frequency to 880Hz<BR>`100..4000` = set PWM frequency (100Hz to 4kHz)<a id="PwmRange"></a>
 PwmRange|`1` = reset maximum PWM range to 1023<BR>`255..1023` = set maximum PWM range<a id="Reset"></a>
-Reset|`1` = reset sonoff parameters to firmware defaults and restart<BR>`2` = erase flash, reset sonoff parameters to firmware defaults and restart<BR> `3` = erase flash SDK parameters and restart<BR> `4` = reset sonoff parameters to firmware defaults but retain Wi-Fi credentials and restart<BR> `5` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi settings and restart<BR>`6` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi and MQTT settings and restart<BR>*(Erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console)*<a id="Restart"></a>
+Reset|`1` = reset device settings to firmware defaults and restart<BR>`2` = erase flash, reset device settings to firmware defaults and restart<BR> `3` = erase flash SDK parameters and restart<BR> `4` = reset device settings to firmware defaults but retain Wi-Fi credentials and restart<BR> `5` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi settings and restart<BR>`6` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi and MQTT settings and restart<BR>*(Erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console)*<a id="Restart"></a>
 Restart|`1` = restart device<BR>`99` = force restart device without configuration save<a id="Template"></a>
 Template | Show current [Template](Templates)<BR>`0` = create template from active module<BR>`1..69` = create template from a supported module<BR>`255` = merge current module and template settings into new template<BR>`{ ... }` = store template in a [JSON string](Templates#explanation-of-template-properties)<a id="SaveData"></a>
 SaveData|`0` = save parameter changes only manually<BR>`1` = save parameter changes every second *(default)*<BR>`2..3600`= save parameter changes every x second <a id="SerialLog"></a>
@@ -170,7 +170,7 @@ NtpServer\<x\> | NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> sett
 Password\<x\>|`1` = reset AP\<x\> Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi password (64 char limit, **do not use special characters or white spaces in the password**) and restart. **Note that `Password` and `Password1` are equivalent commands.**<a id="Ssid"></a>
 Ssid\<x\>|`1` = reset AP\<x\> Wi-Fi SSID to firmware default (`STA_SSID1` or `STA_SSID2`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi SSID (32 char limit, **do not use special characters or white spaces in the SSID**) and restart<a id="WebPassword"></a>
 WebPassword | Show current web server password<BR>`0` = disable use of password for WebUI<BR>`1` = reset password to firmware default (`WEB_PASSWORD`)<BR>`<value>` = set WebUI password for user `WEB_USERNAME` (32 char limit)<a id="WebSend"></a><BR>Default WEB_USERNAME is `admin`.
-WebSend | Send a command to Tasmota host. If a command starts with a `\` it will be used as a link.<BR>`[<host>:<port>,<user>:<password>] <command>`<BR>`<host>` = hostname or IP address.<BR>`<port>` = port for the device if not the default `80`<BR>`<user>` = enter username of the device you're sending the command to<BR>`<password>` = enter password of the device you're sending the command to<BR>`<command>` = command and payload<BR>*example: `[sonoff] POWER1 ON` sends `http://sonoff/cm?cmnd=POWER1 ON`*<a id="WebServer"></a>
+WebSend | Send a command to Tasmota host. If a command starts with a `\` it will be used as a link.<BR>`[<host>:<port>,<user>:<password>] <command>`<BR>`<host>` = hostname or IP address.<BR>`<port>` = port for the device if not the default `80`<BR>`<user>` = enter username of the device you're sending the command to<BR>`<password>` = enter password of the device you're sending the command to<BR>`<command>` = command and payload<BR>*example: `[<ip>] POWER1 ON` sends `http://<ip>/cm?cmnd=POWER1 ON`*<a id="WebServer"></a>
 WebServer|`0` = stop web server<BR>`1` = start web server in user mode<BR>`2` = start web server in admin mode<a id="WebRefresh"></a>
 WebRefresh|Web page refresh<BR>`1000..10000` = set refresh time in ms. Default is 2345<a id="WebColor"></a>
 WebColor\<x\>|Web GUI colors<BR>`#RRGGBB` = Set web GUI color (x = `1..18`):<BR>`1` = Global text (Black)<BR>`2` = Global background (White)<BR>`3` = Form background (Greyish)<BR>`4` = Input text (Black)<BR>`5` = Input background (White)<BR>`6` = Console text (Black)<BR>`7` = Console background (White)<BR>`8` = Warning text (Red)<BR>`9` = Success text (Green)<BR>`10` = Button text (White)<BR>`11` = Button (Blueish)<BR>`12` = Button hovered over (Darker blueish)<BR>`13` = Restart/Reset/Delete button (Redish)<BR>`14` = Restart/Reset/Delete button hover (Darker reddish)<BR>`15` = Save button (Greenish)<BR>`16` = Save button hover (Darker greenish)<BR>`17` = Config timer tab text (White)<BR>`18` = Config timer tab background (Light grey)<a id="WifiConfig"></a>
