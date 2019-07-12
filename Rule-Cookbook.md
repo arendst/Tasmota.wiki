@@ -28,11 +28,11 @@
 25. [Arithmetic Commands to be used with VARs](#25-arithmetic-commands-to-be-used-with-vars)
     - [Sending the value of a sensor to MQTT only when a delta is reached](#sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
     - [Adjust the value of a sensor and send it by MQTT](#adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
-26. [Switch relays via serial interface](#27-Switch-relays-via-serial-interface)
-27. [Using BREAK to simulate IF..ELSEIF..ELSE..ENDIF](#28-Using-BREAK-to-simulate-IFELSEIFELSEENDIF)
-28. [Adjust PowerDelta according to current Power values](#29-adjust-powerdelta-according-to-current-power-values)
-29. [Simple solar heater control](#30-simple-solar-heater-control)
-30. [IR Forward](#31-ir-forward)
+26. [Switch relays via serial interface](#26-Switch-relays-via-serial-interface)
+27. [Using BREAK to simulate IF..ELSEIF..ELSE..ENDIF](#27-Using-BREAK-to-simulate-IFELSEIFELSEENDIF)
+28. [Adjust PowerDelta according to current Power values](#28-adjust-powerdelta-according-to-current-power-values)
+29. [Simple solar heater control](#29-simple-solar-heater-control)
+30. [IR Forward](#30-ir-forward)
 ------------------------------------------------------------------------------
 
 #### 1. Use long press action on a switch
