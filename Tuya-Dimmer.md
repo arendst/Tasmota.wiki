@@ -81,6 +81,8 @@ The CE dimmer uses standard Tuya gpio
 
 Discussed here: https://github.com/arendst/Sonoff-Tasmota/issues/6056#issuecomment-510954469
 
+Product Link: https://s.click.aliexpress.com/e/54JDwLm
+
 Picture of the product: 
 
 ![](https://user-images.githubusercontent.com/25117255/61148426-0e888100-a4df-11e9-92c5-43453afcc6c5.png)
