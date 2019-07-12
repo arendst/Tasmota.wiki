@@ -267,7 +267,7 @@ BASE	|	Module	|	Description
 <a id="ObiSocket">	</a>	51	|	Obi Socket	|	
 <a id="Teckin">	</a>	52	|	Teckin	|	
 <a id="APLICWDP303075">	</a>	53	|	APLIC WDP303075	|	
-<a id="TuyaDimmer">	</a>	54	|	Tuya Dimmer	|	Enable and Process data via software or hardware serial interface using GPIO 148 and 149 or forced GPIO01 and GPIO03. Change baudrate to 9600 bps. Process all Buttons
+<a id="TuyaDimmer">	</a>	54	|	Tuya Dimmer	|	Enable and Process data via software or hardware serial interface using GPIO 107 and 108 or forced GPIO01 and GPIO03. Change baudrate to 9600 bps. Process all Buttons
 <a id="GosundSP1v23">	</a>	55	|	Gosund SP1 v23	|	
 <a id="ArmtronixDimmers">	</a>	56	|	Armtronix Dimmers	|	Enable and Process data via software or hardware serial interface using GPIO 148 and 149. Change baudrate to 115200 bps.
 <a id="SK03OutdoorTuya">	</a>	57	|	SK03 Outdoor (Tuya)	|	
