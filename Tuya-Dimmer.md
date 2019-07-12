@@ -77,3 +77,26 @@ https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Dimmer-Light-Switch%2c-2-pack.pr
 
 The CE dimmer uses standard Tuya gpio
 
+## Tuya Relay ERC309
+
+Discussed here: https://github.com/arendst/Sonoff-Tasmota/issues/6056#issuecomment-510954469
+
+Picture of the product: 
+![](https://user-images.githubusercontent.com/25117255/61148426-0e888100-a4df-11e9-92c5-43453afcc6c5.png)
+
+Flashing the device (2 options):
+
+1. Desolder the ESP Board and solder wires to it like seen in the pictures above (Tuya Dimmer). This way it's easier to get to the pins of the board.
+
+![](https://user-images.githubusercontent.com/25117255/60970963-637f9800-a323-11e9-8a68-1e3ca171e3bc.JPEG)
+
+2. If you have a thin soldering iron, again solder the wires like shown above, but don't desolder the board. If pick this option you will have to connect the RESET pin of the MCU Board to GND (RESET pin is shown in the picture).
+
+![](https://user-images.githubusercontent.com/1183624/61084250-d5440880-a42d-11e9-93c4-0407092a5dce.jpeg)
+
+After Flashing your device follow these two steps:
+
+1. In tasmota set the device as Tuya Dimmer
+2. Go to the console and enter: setoption65 1
+
+
