@@ -8,16 +8,17 @@ Configure as a `Tuya Dimmer (54)` (support as a BASE module was introduced in 6.
 
 - GPIO13 - Tuya Rx (108)
 - GPIO15 - Tuya Tx (107)
+<BR>
 
-Template: {"NAME":"Kinetic Switch","GPIO":[255,255,255,255,255,255,0,0,255,108,255,107,255],"FLAG":0,"BASE":54}
-
-[Module](https://user-images.githubusercontent.com/34905120/47967431-4a537880-e02b-11e8-955b-ee9843bd222d.jpg)
+- Template: {"NAME":"Kinetic Switch","GPIO":[255,255,255,255,255,255,0,0,255,108,255,107,255],"FLAG":0,"BASE":54}
+- [Module](https://user-images.githubusercontent.com/34905120/47967431-4a537880-e02b-11e8-955b-ee9843bd222d.jpg)
+<BR>
 
 [`SetOption34`](Commands#setoption34) - Set the Tuya Dimmer device ID
 
-[`Setoption65 1`](Commands#setoption65) - Enable slider control
-
 _If power on/off works, but dimming doesn't, you probably haven't set the correct ID_
+
+[`Setoption65 1`](Commands#setoption65) - Enable slider control
 
 #### Flashing
 
