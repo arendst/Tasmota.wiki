@@ -134,7 +134,8 @@ I2Cscan | Scan I<sup>2</sup>C bus and show addresses for found devices<a id="Log
 LogHost|`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) host to firmware default (`SYS_LOG_HOST`)<BR>`<value>` = set syslog host (32 chars max)<a id="LogPort"></a>
 LogPort|`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) port to firmware default (`SYS_LOG_PORT`)<BR>`2..32766` = set syslog port<a id="Modules"></a>
 Modules | Show available modules by name and index<a id="Module"></a>
-Module | Displays active module by name and index<BR>`<x>` = switch to Module\<x\> and restart<a id="OtaUrl"></a>
+Module | Displays active module by name and index<BR>`<x>` = switch to Module\<x\> and restart<a id="NtpServer"></a>
+NtpServer\<x\> | NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> settings<BR>`1` = reset NtpServer\<x\> settings to firmware defaults<BR>`<value>` = set NtpServer\<x\> host or IP address (32 char limit)<a id="OtaUrl"></a>
 OtaUrl | Display current OTA URL<BR> `1` = Reset OtaUrl to firmware default<BR> `url` = set address for OTA (100 char limit)<a id="Pwm"></a>
 Pwm | Display current PWM setting for enabled channels<BR><a id="Pwm"></a>
 Pwm\<x\>|`0..1023` = set PWM\<x\> channel to value<a id="PwmFrequency"></a>
@@ -165,8 +166,7 @@ Hostname|`1` = reset hostname to `MQTT_TOPIC-<4digits>` and restart<BR>`<value>`
 IPAddress1|`0.0.0.0.` = use dynamic IP address (DHCP)<BR>`XXX.XXX.XXX.XXX` = set static IP address<a id="IPAddress2"></a>
 IPAddress2|`XXX.XXX.XXX.XXX` = set gateway IP address<a id="IPAddress3"></a>
 IPAddress3|`XXX.XXX.XXX.XXX` = set subnet mask<a id="IPAddress4"></a>
-IPAddress4|`XXX.XXX.XXX.XXX` = set DNS server IP address<BR>*follow IPAddress commands with `restart 1` to apply changes*<a id="NtpServer"></a>
-NtpServer\<x\> | NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> settings<BR>`1` = reset NtpServer\<x\> settings to firmware defaults<BR>`<value>` = set NtpServer\<x\> host or IP address (32 char limit)<a id="Password"></a>
+IPAddress4|`XXX.XXX.XXX.XXX` = set DNS server IP address<BR>*follow IPAddress commands with `restart 1` to apply changes*<a id="Password"></a>
 Password\<x\>|`1` = reset AP\<x\> Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi password (64 char limit, **do not use special characters or white spaces in the password**) and restart. **Note that `Password` and `Password1` are equivalent commands.**<a id="Ssid"></a>
 Ssid\<x\>|`1` = reset AP\<x\> Wi-Fi SSID to firmware default (`STA_SSID1` or `STA_SSID2`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi SSID (32 char limit, **do not use special characters or white spaces in the SSID**) and restart<a id="WebPassword"></a>
 WebPassword | Show current web server password<BR>`0` = disable use of password for WebUI<BR>`1` = reset password to firmware default (`WEB_PASSWORD`)<BR>`<value>` = set WebUI password for user `WEB_USERNAME` (32 char limit)<a id="WebSend"></a><BR>Default WEB_USERNAME is `admin`.
