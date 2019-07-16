@@ -14,7 +14,7 @@ Configure as a `Tuya Dimmer (54)` (support as a BASE module was introduced in 6.
 - [Module](https://user-images.githubusercontent.com/34905120/47967431-4a537880-e02b-11e8-955b-ee9843bd222d.jpg)
 <BR>
 
-[`Setoption65 1`](Commands#setoption65) - Disable slider control
+[`SetOption65 0`](Commands#setoption65) - Disable slider control
 
 #### Flashing
 
