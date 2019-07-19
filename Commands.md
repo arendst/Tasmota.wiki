@@ -428,8 +428,9 @@ SetOption61|Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pu
 SetOption62|`0` = disable *(default)*<BR> `1` = don't use retain flag on `HOLD` messages<a id="SetOption63"></a>
 SetOption63|`0` = Scan relay power feedback state at restart *(default)*<BR> `1` = Disable relay power feedback state scanning at restart<a id="SetOption64"></a>
 SetOption64|`0` = sensor name index separator is "-" (hyphen) *(default)*<BR> `1` = sensor name index separator is "_" (underscore)<br>*Affects sensor names in tele messages*<a id="SetOption65"></a>
-SetOption65|`0` = disable dimmer slider control<BR>`1` = enable dimmer slider control *(default)*<a id="SetOption65"></a>
-SetOption66|`0` = [Tuya dimmer device ID](#setoption34) range 1 - 100 *(default)*<BR>`1` = [Tuya dimmer device ID](#setoption34) range 1 - 255
+SetOption65|`0` = disable dimmer slider control<BR>`1` = enable dimmer slider control *(default)*<a id="SetOption66"></a>
+SetOption66|`0` = [Tuya dimmer device ID](#setoption34) range 1 - 100 *(default)*<BR>`1` = [Tuya dimmer device ID](#setoption34) range 1 - 255<a id="SetOption67"></a>
+SetOption67|`0` = disable Sonoff iFan03 buzzer<BR>`1` = enable Sonoff iFan03 buzzer *(default)*
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
  
