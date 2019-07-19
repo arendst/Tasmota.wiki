@@ -49,6 +49,7 @@ If everything went well, you are now in Flash Mode and ready to continue with [f
 
 ## Common Mistakes
 - Wire connections and solder joints - Double check all connections and for solder overflow.
+- Try a different USB cable (NOT a charging cable!).
 - Releasing GPIO0 button/wire before booting is finished - It is safe to leave GPIO0 connected to GND during the entire programming process. Just be sure to disconnect GPIO0 before booting the device for regular operation.
 - Erase the flash memory first and cycle power afterwards before uploading the Tasmota firmware binary. Not erasing can leave behind remnants of the previous flash contents which can interfere with the new firmware operation.
 - Insufficient power delivered over the serial-to-USB adapter. This leads to flashing failures or corrupted flash altogether. Supply more power with a separate 3.3V power supply or get an adapter with a better power supply.
