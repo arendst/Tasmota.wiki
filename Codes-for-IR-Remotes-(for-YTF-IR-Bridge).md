@@ -20,3 +20,6 @@ Feel free to contribute this list
 
 ### Vacuum Cleaners
 [IR Remote Codes Ecovacs Deebot Slim 2](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-Vaccuum-Cleaner-Ecovacs-Deebot-Slim2)
+
+### Ventilation
+[IR Remote codes for Prana 150](https://github.com/arendst/Sonoff-Tasmota/wiki/Prana-150-energy-recovery-ventilation)
