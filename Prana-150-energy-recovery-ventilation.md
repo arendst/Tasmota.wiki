@@ -1,4 +1,6 @@
 # IR Codes Prana 150 energy recovery ventilation
+See device https://prana.org.ua/models/prana_150 (Ukrainian)
+
 
 **Example received Code:**
 **MQT: tele/sonoffir/RESULT = {"IrReceived":{"Protocol":"NEC","Bits":32,"Data":"0x00FF00FF"}}**
