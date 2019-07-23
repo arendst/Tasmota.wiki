@@ -283,3 +283,4 @@ BASE	|	Module	|	Description
 <a id="SP10">	</a>	67	|	SP10	|	
 <a id="WAGACHCZ02MB">	</a>	68	|	WAGA CHCZ02MB	|	
 <a id="SYF05">	</a>	69	|	SYF05	|	
+<a id="SonoffIFan03">	</a>	71	|	Sonoff iFan03	|
