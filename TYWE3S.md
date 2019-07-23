@@ -4,7 +4,7 @@ TX - RX
 RX - TX  
 GND - GND
 
-[TYWE3S Flashing Jig](https://www.thingiverse.com/thing:3231225)
+[TYWE3S](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e3s-module-plug.html) - [Flashing Jig](https://www.thingiverse.com/thing:3231225)
  
 ### Additional Information
 
@@ -17,7 +17,8 @@ More information can be found here: [#1190](https://github.com/arendst/Sonoff-Ta
 ![4](https://user-images.githubusercontent.com/14855001/34748938-61aabfe2-f59f-11e7-9c79-f98f1d771b04.jpg)  
 ![5](https://user-images.githubusercontent.com/14855001/34748939-61c42248-f59f-11e7-8173-d7269cc9fa91.jpg)  
 ![6](https://user-images.githubusercontent.com/14855001/34748940-61e9a220-f59f-11e7-9fbc-6b0c7f2113fa.jpg)  
-![7](https://user-images.githubusercontent.com/14855001/34749157-2fc38d00-f5a0-11e7-89c0-3cd91e443803.jpg)   
+![7](https://user-images.githubusercontent.com/14855001/34749157-2fc38d00-f5a0-11e7-89c0-3cd91e443803.jpg)
+![TYWE3S](https://user-images.githubusercontent.com/34340210/61707042-98262300-ad17-11e9-8322-04c58f7cd3ee.png)
    
 ### GPIO Config
 
