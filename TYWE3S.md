@@ -20,7 +20,7 @@ More information can be found here: [#1190](https://github.com/arendst/Sonoff-Ta
 ![7](https://user-images.githubusercontent.com/14855001/34749157-2fc38d00-f5a0-11e7-89c0-3cd91e443803.jpg)
 ![TYWE3S](https://user-images.githubusercontent.com/34340210/61707042-98262300-ad17-11e9-8322-04c58f7cd3ee.png)
    
-### GPIO Config
+### Configuration
 
 GPIO | Component | Description
 --|--|--
