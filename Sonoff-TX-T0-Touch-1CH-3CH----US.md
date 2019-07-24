@@ -25,9 +25,8 @@ you should not see the network status led flash anymore, then you know you're in
 
 Using the TX T1 1-3 template is fine although i have created a T0 template to look nicer. will update that asap. 
 
-![Sonoff touch TX T0 US](https://imgur.com/a/IHzkq0e)
-![Sonoff Touch TX T0 US 2CH](https://imgur.com/a/pk3o3Km)
-
+![image](https://user-images.githubusercontent.com/52976730/61833228-9c4e5f80-ae41-11e9-909b-1ea5d10f9deb.png)
+![image](https://user-images.githubusercontent.com/52976730/61833325-f3eccb00-ae41-11e9-896a-4e9ebe4f47d9.png)
 
 Thank you
 Matt
