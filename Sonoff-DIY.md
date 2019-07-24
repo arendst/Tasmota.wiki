@@ -1,4 +1,4 @@
-Some new Sonoff devices support [Sonoff DIY](https://github.com/itead/Sonoff_Devices_DIY_Tools). With Sonoff DIY a user has more control over the hardware features of the device and also allows for upgrading the firmware without additional hardware.
+Some new Sonoff devices support the new [Itead DIY architecture](https://www.youtube.com/watch?v=fRS-ukCgD_I) which allows OTA firmware upload. With [Sonoff DIY](https://github.com/itead/Sonoff_Devices_DIY_Tools), a user has more control over the hardware features of the device and also allows for upgrading the firmware without additional hardware.
 
 ## Compatible devices
 Currently the following devices officially support Sonoff DIY:
