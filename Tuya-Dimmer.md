@@ -38,6 +38,8 @@ These devices use a Tuya TYWE3S Wi-Fi PCB module.  Once the switch is carefully 
 
 Attach the GPIO0 wire to ground during initial boot to flash.  A 3-pin header bridged together works great with GPIO0, GND and the GND from the USB flasher attached. (TX pin to RX pin and RX pin to TX pin on USB flash adapter). Verify that you are using 3.3volts to flash, **NOT 5V!**
 
+You may need use RST to get into boot mode as described [here](https://forum.iobroker.net/topic/9886/tuya-jinvoo-unterputz-wandschalter/17).
+
 Product Links:
 
 - [Oittm](https://www.amazon.com/gp/product/B07D127YL5)
