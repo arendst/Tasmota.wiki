@@ -14,9 +14,11 @@ Tasmota integrates with many home automation systems by allowing control and rep
 - [**KNXnet/IP**](https://github.com/arendst/Sonoff-Tasmota/wiki/KNX-Features)
 - [**NodeRed Examples**](NodeRed)
 - [**nymea**](nymea)
-- [**OpenHAB**](openHAB)
-- [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
 - [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
+- [**OpenHAB**](openHAB)
+- [**ʘttʘ**](otto)
+- [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
+
 
 ## Device management
 Independently developed programs to manage Tasmota devices.
