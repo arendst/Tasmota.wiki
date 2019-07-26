@@ -2,7 +2,7 @@ June 2019 - Devices delivered with Sonoff v3.3.0 stock firmware.
 
 [Product page](https://www.itead.cc/sonoff-tx-series-wifi-smart-wall-switches.html)
 
-[Baggood](https://www.banggood.com/SONOFF-T3-EUUSUK-AC-100-240V-123-Gang-TX-Series-WIFI-Wall-Switch-433Mhz-RF-Smart-Wall-Touch-Light-Switch-For-Smart-Home-Work-With-Alexa-Google-Home-p-1470799.html?rmmds=search&ID=3426528397&cur_warehouse=CN)
+[Banggood](https://www.banggood.com/SONOFF-T3-EUUSUK-AC-100-240V-123-Gang-TX-Series-WIFI-Wall-Switch-433Mhz-RF-Smart-Wall-Touch-Light-Switch-For-Smart-Home-Work-With-Alexa-Google-Home-p-1470799.html?rmmds=search&ID=3426528397&cur_warehouse=CN)
 
 Serial flashing works for this device. You may wish to check whether the [Sonoff DIY](Sonoff-DIY) flashing method works if this device is upgraded to v3.3.1.
 
