@@ -1,5 +1,7 @@
 June 2019 - Devices delivered with Sonoff v3.3.0 stock firmware.
 
+[Product page](https://www.itead.cc/sonoff-tx-series-wifi-smart-wall-switches.html)
+
 Serial flashing works for this device. You may wish to check whether the [Sonoff DIY](Sonoff-DIY) flashing method works if this device is upgraded to v3.3.1.
 
 Board label: `T0US TOUCH v1.0 2008.11.15`
