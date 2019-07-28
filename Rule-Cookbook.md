@@ -50,6 +50,9 @@ Rule 1
 ```
 Notice we use `Rule` which edits `Rule1` rule set. They can be used interchangeably.
 
+
+[Back To Top](#top)
+
 ------------------------------------------------------------------------------
 
 #### Execute any MQTT message when a button is pressed
