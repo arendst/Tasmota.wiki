@@ -260,5 +260,5 @@ More then one line may be executed separated by a semicolon e.g. `script >mintmp
 The script itself can't be set because the size would not fit the mqtt buffers
 
 **Subscribe, Unsubscribe**  
-`#define SUPPORT_MQTT_EVENT`
+`#define SUPPORT_MQTT_EVENT`  
 `subscribe` and `unsubscribe` commands are supported. In contrast to rules, no event is generated but the event name specifies a variable defined in `>D` section and this variable is automatically set on transmission of the subscribed item
