@@ -14,7 +14,7 @@ To use, you must compile your own firmware. Add the following compiler directive
 
 **Optional Features**
 
-These features are enabled by adding the following `#define` compiler directive parameters and then compile the firmware. These are explained further below in the article.
+These features are enabled by adding the following `#define` compiler directive parameters and then compiling the firmware. These are explained further below in the article.
 
 | Feature | Description |
 | -- | -- |
