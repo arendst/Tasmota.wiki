@@ -19,6 +19,7 @@
 [**Modules**](Modules)<br>
 [**Components**](Components)<br>
 [**Rules**](Rules)<br>
+[**Scripting**](Scripting-Language)<br>
 [**Smart Home Integrations**](Integrations) <br>
 
 **Device Configuration**<br>
