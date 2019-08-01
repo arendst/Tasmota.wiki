@@ -13,7 +13,7 @@
 ------------------------------------------------------------------------------
 
 #### Scripting Language Example
-Actually this code is too large. This is meant to show some of the possibilities
+**Actually this code is too large**. This is only meant to show some of the possibilities
 
 >**>D**  
 ; define all vars here  
