@@ -9,7 +9,7 @@ The uses an ESP8266EX and is capable of switching up to 16 amps at 250 VAC.
 
 2 Teckin SP23s (marked V1.2) [bought from Amazon UK in January 2019](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) have been flashed successfully and use BlitzWolf SHP2 Sonoff configuration. Voltage calibration may be required for accurate power monitoring.
 
-Edit - 2 Teckin SP23s were purchased (by a second user) from the same link in July 2019 and successfully flashed using tuya-convert. Upgrading to Tasmota 6.6 and using BlitzWolf SHP configuration was problematic - LED's did not show power status - but downgrading to 6.3 and using BlitWolf SHP2 as above gave perfect performance. The units were not disassembled so there was no way of determining board version.  
+Edit - 2 Teckin SP23s were purchased (by a second user) from the same link in July 2019 and successfully flashed using tuya-convert. Upgrading to Tasmota 6.6 and using BlitzWolf SHP configuration was problematic - LED's did not show power status - but downgrading to 6.3 and using BlitzWolf SHP2 as above gave perfect performance. The units were not disassembled so there was no way of determining board version.  
 
 ## How to flash:
 
