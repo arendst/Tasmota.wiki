@@ -24,7 +24,7 @@ Feel free to contribute this list
 [IR Remote Codes FetchTV Mini(Hybroad H626T)SHold work with any FetchTV box (Aus)](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-Fetch-Mini)
 
 ### BD/DVD players
-[IR Remote Codes Sony BD-S1500, Common buttons should work across multiple models](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-Sony BD-S1500)
+[IR Remote Codes Sony BD-S1500, Common buttons should work across multiple models](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-Sony-BD-S1500)
 
 
 ### Soundbars
