@@ -1,8 +1,8 @@
 Power Toggle	{"Protocol":"NEC","Bits":32,"Data":"0x2662BA45"}
 
 Keyboard Select	{"Protocol":"NEC","Bits":32,"Data":"0x26624CB3"}
-Ch +	{"Protocol":"NEC","Bits":32,"Data":"0x26627B84"}
 
+Ch +	{"Protocol":"NEC","Bits":32,"Data":"0x26627B84"}
 
 Ch -	{"Protocol":"NEC","Bits":32,"Data":"0x2662DB24"}
 
