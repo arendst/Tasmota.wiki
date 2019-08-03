@@ -1299,6 +1299,10 @@ Rule 1
 ON Event#tora DO Publish cmnd/<topic>/IRSend {"Protocol":"NEC","Bits":32,"Data":"0x00FF30CF"} ENDON
 ON <trigger> DO Backlog Event tora; Event tora; Event tora ENDON
 ```
+Please note the rule could be quicker than necessary, in this case is advisable to use a delay between events calls:
+```
+ON <trigger> DO Backlog Event tora; Delay 10; Event tora; Delay 10; Event tora ENDON 
+```
 
 //Enable the Rule set  
 ```
