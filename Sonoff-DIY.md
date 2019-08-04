@@ -27,8 +27,8 @@ The following procedure upgrades Sonoff eWelink software to Tasmota using a Wind
 - Power on the Sonoff device and verify that it shows up on the Mobile hotspot Settings page
 - Start the `tool_01DIY85` utility
 - The utility should discover the device
-- Select the device and toggle it ON and OFF to verify you are connected to the right device
-- Select Firmware flash
+- Select the device and toggle it `ON` and `OFF` to verify you are connected to the right device
+- Select `Firmware flash` (`Brush machine` on newer versions of the tool)
 - Select a pre-compiled Tasmota binary (e.g., [`sonoff-basic.bin`](http://thehackbox.org/tasmota/020300/sonoff-basic.bin)) or your own self-compiled binary. It must be _smaller than 500k_. _**Do NOT use the sonoff-minimal pre-compiled binary**_ as it does not allow you to change any settings.
 - Select the device in the flash pop-up and then select OK
 - Tasmota will be uploaded and started
