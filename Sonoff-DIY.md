@@ -40,4 +40,7 @@ Once the firmware upload completes and the device restarts, it is recommend that
 - Stop mobile hotspot
 - Power off the device and remove DIY jumper as it is no longer needed and might interfere with future Tasmota features that use GPIO16
 
-[Video tutorial](https://www.youtube.com/watch?v=BUfWytrzrJ4&t=93s)
+### Video tutorials
+- [Andreas Spiess](https://youtu.be/fzEDFmB0UYU?t=239)
+- [DrZzs](https://www.youtube.com/watch?v=9fkYBWvwn4A)
+- [Paul Hibbert](https://www.youtube.com/watch?v=BUfWytrzrJ4&t=93s)
