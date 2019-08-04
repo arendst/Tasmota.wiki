@@ -1,6 +1,8 @@
 # Connecting Tasmota to AWS IoT
 
-*This feature is still experimental, and undergoing thorough testing to check stability (i.e. that memory pressure does not cause a crash).*
+*This feature is still experimental, and undergoing thorough testing to check stability (i.e. that memory pressure does not cause a crash). After a few weeks of testing, it appears extremely stable (no crash).*
+
+> As of Tasmota version 6.6.0.3, the device-specific credentials are not anymore inserted at compile time. You can now use the same firmware for all your devices, AWS IoT credentials are stored in Flash memory and will survive firmware updates and OTA.
 
 ## Benefits
 
