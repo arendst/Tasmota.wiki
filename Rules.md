@@ -99,7 +99,7 @@ Time#Minute       | every minute
 Time#Minute\|5    | every five minutes
 Time#Minute==241  | every day once at 04:01 (241 minutes after midnight)
 Time#Set          | every hour when NTP makes time in sync
-Var<x>#State        | when the value for Var\<x\> is changed
+Var\<x>#State     | when the value for Var\<x> is changed
 Wifi#Connected    | when Wi-Fi is connected
 Wifi#Disconnected | when Wi-Fi is disconnected
 
