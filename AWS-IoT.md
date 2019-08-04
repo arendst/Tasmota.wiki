@@ -179,10 +179,10 @@ Both credentials must be stored in Tasmota Flash memory, in that order, using th
 
 #### a. First check that the key store is empty
 
-Type the following command:
+Type the following command: `TLSKey`
 
 ```
-TLSKey
+hh:mm:ss CMD: TLSKey
 hh:mm:ss MQT: stat/sonoff/RESULT = {"TLSKey1":-1,"TLSKey2":-1}
 ```
 
