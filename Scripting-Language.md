@@ -210,7 +210,8 @@ then
 
 Remarks:  
 The last closing bracket must be on a single line  
-The condition may not be enclosed in brackets  
+The condition may be enclosed in brackets  
+and on the same line conditions may be bracketed  e.g. if ((a==b) and ((c==d) or (c==e)) and (s!="x"))  
 
 `break` exits a section or terminates a `for next` loop  
 `dpx` sets decimal precision to x (0-9)  
