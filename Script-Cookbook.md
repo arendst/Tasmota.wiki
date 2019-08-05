@@ -1,6 +1,6 @@
 <a id="top"></a>
 - [Scripting Language Example](#Scripting-Language-Example)
-- [Log Sensor](#Log-Sensor)
+- [Sensor Logging](#Sensor-Logging)
 - [ePaper 29 Display with SGP30 and BME280](#ePaper-29-Display-with-SGP30-and-BME280)
 - [ILI 9488 Color LCD Display with BMP280 and VL5310X](#ILI-9488-Color-LCD-Display-with-BMP280-and-VL5310X)
 - [LED Bar Display with WS2812 LED Chain](#LED-Bar-Display-with-WS2812-LED-Chain)
@@ -290,7 +290,7 @@ col=hn(255)+hn(0)+hn(0)
 
 ------------------------------------------------------------------------------
 
-#### Log Sensor
+#### Sensor Logging
 >; define all vars here  
 ; reserve large strings  
 **>D 48**  
