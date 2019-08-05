@@ -104,7 +104,7 @@ First, have a look at the excellent article from Elektor [IR Remote Control Code
 
 ## Decoding IR codes by hand
 
-> From a Discord disussion with `@johan1111` on Discord.
+> From discussion with `@johan1111` on Discord.
 
 Let's suppose you have an unsupported HVAL and record the following raw IR codes using Tasmota:
 
