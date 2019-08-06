@@ -137,8 +137,7 @@ Modules | Show available modules by name and index<a id="Module"></a>
 Module | Displays active module by name and index<BR>`<x>` = switch to Module\<x\> and restart<a id="NtpServer"></a>
 NtpServer\<x\> | NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> settings<BR>`1` = reset NtpServer\<x\> settings to firmware defaults<BR>`<value>` = set NtpServer\<x\> host or IP address (32 char limit)<a id="OtaUrl"></a>
 OtaUrl | Display current OTA URL<BR> `1` = Reset OtaUrl to firmware default<BR> `url` = set address for OTA (100 char limit)<a id="Pwm"></a>
-Pwm | Display current PWM setting for enabled channels<BR><a id="Pwm"></a>
-Pwm\<x\>|`0..1023` = set PWM\<x\> channel to value<a id="PwmFrequency"></a>
+Pwm\<x\>|`0..1023` = set PWM value for channel<BR>Numbering of devices is Relays first then PWMs. [`Channel<x>`](#channel) is aligned to [`Power<x>`](#power) numbering.<BR>Example: 2 Relays and 3 PWM<BR><li>Relay1: `Power1`</li><li>Relay2: `Power2`</li><li>PWM1: `Power3` and `Channel3`</li><li>PWM2: `Power4` and `Channel4`</li><li>PWM3: `Power5` and `Channel5`</li><a id="PwmFrequency"></a>
 PwmFrequency|`1` = reset PWM frequency to 880Hz<BR>`100..4000` = set PWM frequency (100Hz to 4kHz)<a id="PwmRange"></a>
 PwmRange|`1` = reset maximum PWM range to 1023<BR>`255..1023` = set maximum PWM range<a id="Reset"></a>
 Reset|`1` = reset device settings to firmware defaults and restart<BR>`2` = erase flash, reset device settings to firmware defaults and restart<BR> `3` = erase flash SDK parameters and restart<BR> `4` = reset device settings to firmware defaults but retain Wi-Fi credentials and restart<BR> `5` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi settings and restart<BR>`6` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi and MQTT settings and restart<BR>*(Erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console)*<a id="Restart"></a>
@@ -156,6 +155,7 @@ Timezone|`-13..13` = set timezone offset from UTC in **HOURS**<BR>`99` = use tim
 Upgrade|`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version<a id="Upload"></a>
 Upload|`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version<a id="WebLog"></a>
 WebLog|`0` = disable web logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show error, info and more debug messages<BR>`5` = show all messages
+See also		 | [`SetOption68`](#Setoption68) - PWM Channel control
 	
 ### [Wi-Fi](Troubleshooting#Wi-Fi-issues-arduino-core-versions-and-espressif-sdk)				
 				
@@ -352,7 +352,7 @@ Width1|`0..4` = set LED group width *(only in `Scheme 6 - 12`)*<a id="Width2"></
 Width2|`0..32` = set width of the seconds clock hand *(only in `Scheme 5`)*<a id="Width3"></a>
 Width3|`0..32` = set width of the minutes clock hand *(only in `Scheme 5`)*<a id="Width4"></a>
 Width4|`0..32` = set width of the hour clock hand *(only in `Scheme 5`)*
-See also		 | [`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels
+See also		 | [`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels<BR>[`SetOption68`](#Setoption68) - PWM Channel control
 
 ### [Sonoff RF Bridge](Sonoff-RF-Bridge-433)
 
@@ -430,7 +430,8 @@ SetOption63|`0` = Scan relay power feedback state at restart *(default)*<BR> `1`
 SetOption64|`0` = sensor name index separator is "-" (hyphen) *(default)*<BR> `1` = sensor name index separator is "_" (underscore)<br>*Affects sensor names in tele messages*<a id="SetOption65"></a>
 SetOption65|`0` = disable dimmer slider control<BR>`1` = enable dimmer slider control *(default)*<a id="SetOption66"></a>
 SetOption66|`0` = Tuya dimmer range range 1 - 100 *(default)*<BR>`1` = Tuya dimmer range 1 - 255<a id="SetOption67"></a>
-SetOption67|`0` = disable Sonoff iFan03 buzzer<BR>`1` = enable Sonoff iFan03 buzzer *(default)*
+SetOption67|`0` = disable Sonoff iFan03 buzzer<BR>`1` = enable Sonoff iFan03 buzzer *(default)*<a id="SetOption68"></a>
+SetOption68|`0` = Treat [PWM](#pwm) as a single light *(default)*<BR>`1` = Treat [PWM](#pwm) as separate channels. In this mode, use [`Power<x>`](#power) to turn lights on and off, and [`Channel<x>`](#channel) to change the value of each channel.<BR>[`Color`](#color) still works to set all channels at once.<BR>Note: a change will trigger a restart.
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
  
