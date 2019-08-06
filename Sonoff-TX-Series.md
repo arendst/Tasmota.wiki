@@ -1,4 +1,4 @@
-The sonoff TX Series comes with 4 versions T0, T1, T2, T3
+The [sonoff TX Series](https://www.itead.cc/sonoff-tx-series-wifi-smart-wall-switches.html) comes with 4 versions T0, T1, T2, T3
 
 The boards are the same for all the series with only a difference in the T0 which has no RF chip
 
