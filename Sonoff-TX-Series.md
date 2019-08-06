@@ -13,7 +13,7 @@ Here is an image of the wiring
 ![](https://user-images.githubusercontent.com/6115458/62552030-462fe200-b86d-11e9-9ee9-30998fed2a9d.jpg)
 
 Legend:
-Yellow => 3.3v
-Purple => GND
-Green => TX FTDI to RX sonoff
-Blue => RX FTDI to TX sonoff
+* Yellow => 3.3v
+* Purple => GND
+* Green => TX FTDI to RX sonoff
+* Blue => RX FTDI to TX sonoff
