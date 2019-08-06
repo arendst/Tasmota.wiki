@@ -17,3 +17,6 @@ Legend:
 * Purple => GND
 * Green => TX FTDI to RX sonoff
 * Blue => RX FTDI to TX sonoff
+
+
+If the manipulation is done correctly the Wifi led will not blink when the device is powered, this means you are in flash mode and you can follow the other guide
