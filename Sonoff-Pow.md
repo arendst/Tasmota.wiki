@@ -5,7 +5,7 @@ Sonoff Pow has been obsoleted with [Sonoff Pow R2](https://blakadder.github.io/s
 **Do not connect AC power and the serial connection at the same time** 
 The GND connection of the Pow is connected to the live AC wire. Connecting serial with your PC will fry your PC and will electrocute you. 
 
-**DO NOT CONNECT ANYTHING TO THESE DEVICES!!! The GPIOs on the Pow are connected to AC power!** Only use them as designed. 
+**DO NOT CONNECT ANYTHING TO THESE DEVICES!!! (No sensors, no switches, nothing) The GPIOs on the Pow are connected to AC power!** Only use a POW as designed. 
 
 **The AC connection between Pow and Pow R2 is different**, please check exactly which version you have.
 - **Pow R2**: Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
