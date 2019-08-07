@@ -8,7 +8,7 @@ The Shelly 1 is supported in Tasmota from version 6.2.1.7<br>
 ## ⚠️️Special Shelly Attention⚠️️
 
 **DO NOT CONNECT ANYTHING TO ANY GPIOs OF THESE DEVICES!!! (No sensors, no switches, nothing) <br>
-The GPIOs on the Shelly are connected to AC power!** Only use a SHelly as designed. 
+The GPIOs on the Shelly are connected to AC power!** Only use a Shelly as designed. 
 
 **Do not connect AC power and the serial connection at the same time**
 The GND connection of the Shelly is connected to the live AC wire. Connecting serial with your PC will fry your PC.
