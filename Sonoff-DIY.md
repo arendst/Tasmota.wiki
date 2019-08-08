@@ -33,6 +33,8 @@ The following procedure upgrades Sonoff eWelink software to Tasmota using a Wind
 - Select the device in the flash pop-up and then select OK
 - Tasmota will be uploaded and started
 
+If the firmware update stuck at 0%, the Sonoff device could not reach the manufacturer server because your mobile hotspot does not share the internet connection. If this happens, use the DIY tool to set the SSID and wlan passwort on the sonoff device to connect it with your normal wifi network. Disable the hotspot and use the normal wifi for DIY tool laptop and Sonoff device. Now start 'brush machine' again, flash Tasmota again and continue with this guide.
+
 Once the firmware upload completes and the device restarts, it is recommend that you load the firmware variant needed for your device and use case (e.g., `sonoff.bin`). Once the desired firmware is on the device, continue the regular Tasmota setup process.
 
 ### Clean up
