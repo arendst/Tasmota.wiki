@@ -809,7 +809,7 @@ endif
 ------------------------------------------------------------------------------
 
 #### Switching and Dimming By Recognizing Mains Power Frequency
-Switching in Tasmota is usually done by High/Low (+3.3V/GND) changes on a GPIO. Here, however, this is achieved by a pulse frequency when connected to the GPIO, and these pulses are captured by `Counter1` in Tasmota.
+Switching in Tasmota is usually done by High/Low (+3.3V/GND) changes on a GPIO. However, for devices like the [Moes QS-WiFi-D01 Dimmer](https://blakadder.github.io/templates/qs-wifi_D01_dimmer.html), this is achieved by a pulse frequency when connected to the GPIO, and these pulses are captured by `Counter1` in Tasmota.
 ![pushbutton-input](https://user-images.githubusercontent.com/36734573/61955930-5d90e480-afbc-11e9-8d7e-00ac526874d3.png)
 
 - When the **light is OFF** and there is a **short period** of pulses **->** then turn the light **ON** at the previous dimmer level.
