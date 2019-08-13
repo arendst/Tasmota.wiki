@@ -174,10 +174,9 @@ This must be set to zero on character or TFT color displays.
 To use the 400x300 e-Paper display the Arduino library 2.4 or later must be used because it leaves much
 more RAM available than prior versions. This display requires 15k of RAM!
 
-About 28 k flash is used by these 4 drivers, the epd fonts use about 9k space, which can be if-def'd.
+The epd fonts use about 9k space, which can be if-def'd.
 
 - SSD1306 = 1,15 k
-- SH1106   = 1,18 k
 - EPD42     = 2,57 k
 - EPD29     = 2,1 k
 - Display and Render class about 12 k
