@@ -3,11 +3,7 @@ The Teckin SP23 is wifi enabled smart plug with the ability to remotely monitor 
 
 ## Details:
 
-The Teckin SP23 appears to be a clone of the BlitzWolf SHP2 hardware with Tuya software / firmware.
-
-After fleshing and configuring the WiFi, in the Tasmota web interface under Configure Template, use Based on BlitzWolf SHP (45) and then change GPIO2 from Led1i (56) to Led2i (57) for the led to toggle properly.
-
-The uses an ESP8266EX and is capable of switching up to 16 amps at 250 VAC.
+The Teckin SP23 appears to be a clone of the BlitzWolf SHP2 hardware with Tuya firmware. It uses an ESP8266EX and is capable of switching up to 16 amps at 250 VAC.
 
 Two Teckin SP23s (marked V1.2) [bought from Amazon UK in January 2019](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) have been flashed successfully and use BlitzWolf SHP2 Sonoff configuration. Voltage calibration may be required for accurate power monitoring.
 
@@ -25,6 +21,10 @@ This results in a fully functional device when using the BlitzWolf SHP2 template
 ### Flashing via serial
 
 [![Guide by Marcus Bennett](https://img.youtube.com/vi/7vjpcEedEBI/0.jpg)](https://www.youtube.com/watch?v=7vjpcEedEBI)
+
+### Configuration
+After flashing and configuring the Wi-Fi parameters, use the Tasmota web UI Configure Template. Set `Based on` to `BlitzWolf SHP (45)` and then change `GPIO2` from `Led1i (56)` to `Led2i (57)` for the LED to operate properly.
+
 
 ## How to disassemble if desired
 
