@@ -50,7 +50,7 @@ After trying to get the python script to work, it seemed easier to do this manua
 - Sonoff DIY (firmware 3.1+)
 - OS with curl and mDNS discovery tool
 - `sonoffDiy` SSID on your router
-- Copy of firmware (e.g. [`sonoff-basic.bin`]) on a local webserver
+- Copy of firmware (e.g. [`sonoff-basic.bin`]) on a local webserver.  It must be _smaller than 500k_. _**Do NOT use the sonoff-minimal pre-compiled binary**_ as it does not allow you to change any settings.
 - SHA256 sum of above firmware
 
 ### Verify and/or update eWelink firmware version
