@@ -432,8 +432,8 @@ SetOption64|`0` = sensor name index separator is "-" (hyphen) *(default)*<BR> `1
 SetOption65|`0` = disable dimmer slider control<BR>`1` = enable dimmer slider control *(default)*<a id="SetOption66"></a>
 SetOption66|`0` = Tuya dimmer range range 1 - 100 *(default)*<BR>`1` = Tuya dimmer range 1 - 255<a id="SetOption67"></a>
 SetOption67|`0` = disable Sonoff iFan03 buzzer<BR>`1` = enable Sonoff iFan03 buzzer *(default)*<a id="SetOption68"></a>
-SetOption68|`0` = Treat [PWM](#pwm) as a single light *(default)*<BR>`1` = Treat [PWM](#pwm) as separate channels. In this mode, use [`Power<x>`](#power) to turn lights on and off, and [`Channel<x>`](#channel) to change the value of each channel.<BR>[`Color`](#color) still works to set all channels at once.<BR>Note: a change will trigger a restart.
-SetOption69|Some Tuya dimmers don't work very well when dimmed less than 10%. By default Tuya dimmers won't dim below 10%<BR>`0` = Disable Tuya Dimmer 10% limit<BR>`1` = Enable Tuya dimmer 10% limit *(default)*
+SetOption68|`0` = Treat [PWM](#pwm) as a single light *(default)*<BR>`1` = Treat [PWM](#pwm) as separate channels. In this mode, use [`Power<x>`](#power) to turn lights on and off, and [`Channel<x>`](#channel) to change the value of each channel.<BR>[`Color`](#color) still works to set all channels at once.<BR>Note: a change will trigger a restart.<a id="SetOption69"></a>
+SetOption69|`0` = Disable Tuya Dimmer 10% lower limit<BR>`1` = Enable Tuya Dimmer 10% lower limit *(default)*<BR>By default Tuya dimmers won't dim below 10% because some don't function very well when dimmed below 10%.
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
  
