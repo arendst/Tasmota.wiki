@@ -12,7 +12,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Sonoff Pow R2**](https://blakadder.github.io/templates/sonoff_Pow_R2.html)
 - [**Sonoff PSA**](Sonoff-PSA)
 - [**Sonoff RF**](https://blakadder.github.io/templates/sonoff_RF.html)
-- [**Sonoff RF Bridge 433**](https://blakadder.github.io/templates/sonoff_RF_bridge.html)
+- [**Sonoff RF Bridge 433**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-RF-Bridge-433)
 - [**Sonoff S20 Smart Socket**](https://blakadder.github.io/templates/sonoff_S20.html)<img src="https://user-images.githubusercontent.com/5904370/53279217-8c561680-370f-11e9-8150-59acedcb8f37.png" align="right"/> 
 - [**Sonoff S26 Smart Socket**](https://blakadder.github.io/templates/sonoff_S26.html)
 - [**Sonoff S31**](https://blakadder.github.io/templates/sonoff_S31.html)
