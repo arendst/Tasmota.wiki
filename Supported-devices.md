@@ -31,7 +31,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
 - [**Geekcreit 2CH**](https://blakadder.github.io/templates/geekcreit_2ch.html)
 - [**Gosund SP1**](Gosund-SP1)<img src="https://user-images.githubusercontent.com/5904370/53279089-f968ac80-370d-11e9-8464-ce9d1c9c679c.jpg" width="250" align="right" />
-- [**H801 LED Controller**](https://blakadder.github.io/templates/h801.html)
+- [**H801 LED Controller**](https://github.com/arendst/Sonoff-Tasmota/wiki/H801)
 - [**HuaFan Smart Socket**](https://blakadder.github.io/templates/huafan_qinlu.html)
 - [**Luminea LED Controller**](https://blakadder.github.io/templates/luminea_zx-2844.html)
 - [**MagicHome LED Controller (ESP-12S/ESP-2M)**](MagicHome-LED-strip-controller)
