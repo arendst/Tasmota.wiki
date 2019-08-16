@@ -55,7 +55,7 @@ To change the mode of a switch or button use the [`SwitchMode`](Commands#switchm
 
 ```Default Tasmota switch mode (toggle)```
 
-Sends toggle command on switch press (closing the circuit). 
+Sends toggle command on switching the switch (closing or opening the circuit). 
 
 **`SwitchMode 1`**
 
