@@ -25,7 +25,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Arilux LC02**](Arilux-LC02)
 - [**Armtronix Dimmers**](Armtronix-Dimmers)
 - [**Blitzwolf BW-SHP2**](blitzwolf-SHP2)
-- [**Blitzwolf BW-SHP4**](blitzwolf-SHP4)
+- [**Blitzwolf BW-SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
 - [**Blitzwolf BW-SHP6**](blitzwolf-SHP6)
 - [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
 - [**Geekcreit 2CH**](geekcreit-2ch)
