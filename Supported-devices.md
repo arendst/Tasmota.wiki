@@ -17,7 +17,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Sonoff S26 Smart Socket**](Sonoff-S26-Smart-Socket)
 - [**Sonoff S31**](sonoff-S31)
 - [**Sonoff SC**](sonoff-SC)
-- [**Sonoff Slampher**](slampher)
+- [**Sonoff Slampher**](https://blakadder.github.io/templates/slampher.html)
 - [**Sonoff SV**](sonoff-SV)
 - [**Sonoff T1**](Sonoff-T1)
 - [**Sonoff Touch EU**](sonoff-touch-eu)
