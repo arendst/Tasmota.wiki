@@ -25,6 +25,7 @@
 - [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I<sup>2</sup>C I/O Expander
 - [**MPR121**](MPR121) I<sup>2</sup>C Proximity Capacitive Touch Sensor Controller
 - [**Nova Fitness SDS011**](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) Laser Dust Sensor
+- [**PAJ7620**](PAJ7620) Gesture & Proximity Detection Sensor
 - [**PCA9685**](PCA9685) 16-channel, 12-bit PWM I<sup>2</sup>C-bus LED controller
 - [**PN532**](PN532) NFC/RFID controller
 - [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
