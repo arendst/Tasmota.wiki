@@ -14,7 +14,7 @@ This is just a small part of [supported devices](https://blakadder.github.io/tem
 - [**Sonoff RF**](sonoff-RF)
 - [**Sonoff RF Bridge 433**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-RF-Bridge-433)
 - [**Sonoff S20 Smart Socket**](sonoff-S20)<img src="https://user-images.githubusercontent.com/5904370/53279217-8c561680-370f-11e9-8150-59acedcb8f37.png" align="right"/> 
-- [**Sonoff S26 Smart Socket**](sonoff-S26)
+- [**Sonoff S26 Smart Socket**](Sonoff-S26-Smart-Socket)
 - [**Sonoff S31**](sonoff-S31)
 - [**Sonoff SC**](sonoff-SC)
 - [**Sonoff Slampher**](slampher)
