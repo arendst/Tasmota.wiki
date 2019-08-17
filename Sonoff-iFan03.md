@@ -1,1 +1,3 @@
 Just received unit and didnt see a page for it so here it goes. Please feel free to enhance. 
+
+![](https://github.com/tim-dcl/BRUH3-Home-Assistant-Configuration/blob/master/IMG_20190817_155847511_HDR.jpg)
