@@ -1,4 +1,4 @@
-This is just a small part of [supported devices](https://blakadder.github.io/templates). All the devices listed come with a guide on flashing and using it with Tasmota.
+All the devices listed come with a guide on flashing and using it with Tasmota.
 
 - [**Sonoff 4CH**](Sonoff-4CH)<img src="https://user-images.githubusercontent.com/5904370/53279262-400ad680-370f-11e9-8449-742fbfac5908.png" align="right" />
 - [**Sonoff 4CH Pro**](Sonoff-4CH-Pro)
