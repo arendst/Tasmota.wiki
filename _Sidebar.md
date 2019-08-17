@@ -25,7 +25,6 @@
 **Device Configuration**<br>
 [**Supported Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/supported-devices)<br>
 [**Templates Repository**](https://blakadder.github.io/templates/)<br>
-[**Flashing Guides**](supported-devices)<br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 [**Status LEDs**](Status-LED)<br>
 [**Sensors**](Supported-Sensors)<br>
