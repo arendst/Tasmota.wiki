@@ -515,7 +515,7 @@ The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer
 <a id="KNX_CB"></a>KNX_CB\<x\> | Setup Group Address to Receive Data/Commands <BR>`1` = return configuration of CB\<x\><BR>`<option>, <area>, <line>, <member>` to set configuration of CB\<x\><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<option>` = [see table below for OPTION list](#knxJSON)<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<area>, <line>, <member>` = KNX Address to Receive Data/Commands		
 						
 OPTION
-<a id="knxJSON"></a>|	OPTION Value|	OPTION|	OPTION Value
+<a id="knxJSON"></a>	OPTION Value|	OPTION|	OPTION Value
 :---|	---|	:---|	---
 1|	Relay 1|	17|	TEMPERATURE
 2|	Relay 2|	18|	HUMIDITY
