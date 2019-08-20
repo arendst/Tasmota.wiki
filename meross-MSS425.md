@@ -1,3 +1,5 @@
+# Be aware: there seem to exist different versions of this model. I just bought one (MSS425EEU-R) isn't built on esp8266 but on mediatek! So it is not suited for tasmota in every version!  
+
 # meross Power Strip
 This power strip was selling on [Amazon](https://www.amazon.com/meross-Protector-Compatible-Assistant-Individually/dp/B07DXSJP8H/ref=sr_1_21?ie=UTF8&qid=1539543509&sr=8-21&keywords=wifi+smart+power+strip) for about $17 when I bought it. The ESP module is mounted on the side vertically on board. It's another Tuya TYWE3S, 1MB. For more information on the Tuya TYWE3S, see [this page](https://github.com/arendst/Sonoff-Tasmota/wiki/TYWE3S). I soldered pins on and bent them down to get everything back in the case.
 
