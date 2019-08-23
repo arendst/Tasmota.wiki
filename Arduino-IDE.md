@@ -5,7 +5,7 @@ If you did not used Arduino IDE until now, use Platformio or VSC for building Ta
 For these IDEs Setup is much easier and Tasmota project is already configured for.
 
 ## Download Arduino IDE
-- Download Arduino IDE from https://www.arduino.cc/en/Main/Software
+- Download Arduino IDE from https://www.arduino.cc/en/main/software
 
 I prefer a *dedicated standalone version* of the IDE allowing easy ESP8266 file manipulation and library management. This can be achieved by downloading the Arduino IDE ZIP file for non admin install.
 
