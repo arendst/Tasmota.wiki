@@ -41,7 +41,7 @@ If you have set a password for web user interface access, this must be included 
 ```
 http://<ip>/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
-#### Sending commands with Console in web UI
+### Sending commands with Console in web UI
 **Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial bridge. 
 
 ### Sending commands over serial bridge
