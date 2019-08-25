@@ -44,7 +44,7 @@ All the devices listed come with a guide on flashing and using it with Tasmota.
 - [**Shelly 1**](shelly-1)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [**Shelly 1PM**](shelly-1PM)
 - [**Shelly 2**](shelly-2)
-- [**Shelly 2.5**](shelly-25)
+- [**Shelly 2.5**](shelly-2.5)
 - [**SK03 Outdoor Smart Plug**](SK03-Outdoor-Smart-Plug)
 - [**Teckin SP10 Smart Socket**](Teckin-sp10)
 - [**YTF IR Bridge**](ytf-ir-bridge)
