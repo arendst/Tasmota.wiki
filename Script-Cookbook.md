@@ -25,7 +25,7 @@ t:mt=0
 i:count=0  (i:means auto counter)  
 hello=&quot;hello world&quot;  
 string=&quot;xxx&quot;  
-url=&quot;[192.168.178.86]&quot;  
+url=&quot;[_IP_]&quot;  
 hum=0  
 temp=0  
 timer=0  
@@ -191,7 +191,7 @@ if upsecs%60==0
 then  
 ahum/=tcnt  
 atemp/=tcnt  
-=>WebSend [_IP_]/update?key=PYUZMVWCICBW492&field1=%atemp%&field2=%ahum%  
+=>WebSend [_IP_]/update?key=_token_&field1=%atemp%&field2=%ahum%  
 tcnt=0  
 atemp=0  
 ahum=0   
