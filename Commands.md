@@ -457,8 +457,8 @@ Software Serial Bridge can use any other GPIO to be selected with command ``GPIO
 
 <a id="tb-serial">Command		 | Parameters
 :---		 | :---
-<a id="Baudrate"></a>Baudrate|`1` = set hardware serial bridge to default baud rate of 115200 bps<BR>`<value>` = set baud rate
-<a id="SBaudrate"></a>SBaudrate|`1` = set software serial bridge to default baud rate of 9600 bps<BR>`<value>` = set baudrate
+<a id="Baudrate"></a>Baudrate|`1` = set hardware serial bridge to default baud rate of 115200 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 1200. The maximum baud rate possible is 306000.
+<a id="SBaudrate"></a>SBaudrate|`1` = set software serial bridge to default baud rate of 9600 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 1200. The maximum baud rate possible is 306000.
 <a id="SerialDelimiter"></a>SerialDelimiter|`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character<a> </a>`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter
 <a id="SerialSend"></a>SerialSend|`<value>` = disable serial logging and send text to serial port ending with `\n`
 <a id="SerialSend2"></a>SerialSend2|`<value>` = disable serial logging and send text to serial port
