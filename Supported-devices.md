@@ -8,6 +8,7 @@ All the devices listed come with a guide on flashing and using it with Tasmota.
 - [**Sonoff Dual**](sonoff-dual)
 - [**Sonoff Dual R2**](sonoff-dual-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
+- [**Sonoff iFan03**](Sonoff-iFan03)
 - [**Sonoff Pow**](sonoff-pow)
 - [**Sonoff Pow R2**](sonoff-Pow-R2)
 - [**Sonoff PSA**](Sonoff-PSA)
