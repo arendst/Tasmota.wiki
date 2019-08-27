@@ -487,7 +487,7 @@ Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; 
 [Back To Top](#top)
 
 ------------------------------------------------------------------------------
-#### Auto-off Motion Sense Light
+#### Auto-off Motion Sense Switch
 Example works fine on a Wemos D1 Mini. Used as night light with motion sensor or as ambient light on floor or kitchen.
 I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0 (voltage divider with 10k ohm resistor)
 
