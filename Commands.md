@@ -455,7 +455,11 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
  
-Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) or GPIO13 (Tx) and GPIO15 (Rx) pins of your device. Software Serial Bridge can use any other GPIO to be configured as components `Serial Tx` and `Serial Rx`or `SerBr Tx` and `SerBr Rx`. Expect possible communication errors when additional sensors are configured. You must disable serial logging (`SerialLog 0`).  
+Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) or GPIO13 (Tx) and GPIO15 (Rx) pins of your device. Software Serial Bridge can use any other GPIO to be configured as components `Serial Tx` and `Serial Rx`or `SerBr Tx` and `SerBr Rx`. You must disable serial logging (`SerialLog 0`).  
+
+Information received by Tasmota over the serial bridge is captured automatically. A `{"SSerialReceived":{"Data":"<string>"}}` message will be posted. You can use [a rule](Rule-Cookbook#switch-relays-via-serial-interface) to process the string which will be contained in `SSerialReceived#Data`.
+
+Expect possible communication errors when additional sensors are configured.  
 
 <a id="tb-serial">Command		 | Parameters
 :---		 | :---
