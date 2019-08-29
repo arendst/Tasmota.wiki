@@ -1,0 +1,93 @@
+**Hager EHZ363 (SML)**
+
+\>D
+
+\>B
+=>sensor95 r
+
+\>M 1
++1,3,s,0,9600,SML
+
+1,77070100010800ff@1000,Total consumption,KWh,Total_in,4  
+1,77070100020800ff@1000,Total Feed,KWh,Total_out,4  
+1,77070100100700ff@1,Current consumption,W,Power_curr,0  
+1,77070100000009ff@#,Meter Nr,,Meter_number,0  
+\#  
+
+**Hager EHZ161 (OBIS)**
+
+\>D
+
+\>B
+=>sensor95 r
+
+\>M 1
++1,3,o,0,9600,OBIS
+
+1,1-0:1.8.1*255(@1,Total consumption,KWh,Total_in,4  
+1,1-0:2.8.1*255(@1,Total Feed,KWh,Total_out,4  
+1,=d 2 10 @1,Current consumption,W,Power_curr,0  
+1,1-0:0.0.0*255(@#),Meter Nr,, Meter_number,0  
+\#  
+
+
+**COMBO Meter (Water,Gas,SML)**
+
+\>D
+
+\>B
+=>sensor95 r
+
+\>M 3
++1,1,c,0,10,H20  
++2,4,c,0,50,GAS  
++3,3,s,0,9600,SML  
+
+1,1-0:1.8.0*255(@10000,Water reading,cbm,Count,4  
+2,=h==================  
+2,1-0:1.8.0*255(@100,Gas reading,cbm,Count,3  
+3,77070100010800ff@1000,Total consumption,KWh,Total_in,3  
+3,=h==================  
+3,77070100100700ff@1,Current consumption,W,Power_curr,2  
+3,=h -------------------------------  
+3,=m 10+11+12 @100,Currents L1+L2+L3,A,Curr_summ,2  
+3,=m 13+14+15/#3 @100,Voltage L1+L2+L3/3,V,Volt_avg,2  
+3,=h==================  
+3,77070100240700ff@1,Consumption P1,W,Power_p1,2  
+3,77070100380700ff@1,Consumption P2,W,Power_p2,2  
+3,770701004c0700ff@1,Consumption P3,W,Power_p3,2  
+3,=h -------------------------------  
+3,770701001f0700ff@100,Current L1,A,Curr_p1,2  
+3,77070100330700ff@100,Current L2,A,Curr_p2,2  
+3,77070100470700ff@100,Current L3,A,Curr_p3,2  
+3,=h -------------------------------  
+3,77070100200700ff@100,Voltage L1,V,Volt_p1,2  
+3,77070100340700ff@100,Voltage L2,V,Volt_p2,2  
+3,77070100480700ff@100,Voltage L3,V,Volt_p3,2  
+3,=h==================  
+3,77070100000009ff@#,Service ID,,Meter_id,0  
+3,=h--------------------------------  
+\#  
+
+
+**WOLF CSZ 11/300 Heater**
+
+\>D  
+
+\>B  
+=>sensor95 r  
+
+\>M 1  
++1,3,e,0,2400,EBUS  
+
+1,xxxx0503xxxxxxxxxxxxxxxxss@1,Outside temperature,C,Outsidetemp,0  
+1,xxxx5014xxxxxxxxxxuu@1,Romm temperature,C,Roomtemp,0  
+1,xxxx0503xxxxxxxxxxxxxxuu@1,Warmwater,C,Warmwater,0  
+1,xxxx0503xxxxxxxxxxuu@1,Boiler,C,Boiler,0  
+1,03fe0503xxxxxxxxxxxxuu@1,Returns,C,Returns,0  
+1,03fe0503xxxxuu@1,Status,,Status,0  
+1,03fe0503xxxxxxuu@b3:1,Burner on,,Burner,0  
+1,xxxx5017xxxxxxuuuu@16,Solar collektor,C,Collector,1  
+1,xxxx5017xxxxxxxxxxuuuu@16,Solar storage,C,Solarstorage,1  
+1,xxxx5017xxuu@b0:1,Solar pump on,,Solarpump,0  
+\#  
