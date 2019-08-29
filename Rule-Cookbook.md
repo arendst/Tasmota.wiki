@@ -665,7 +665,6 @@ Turn on light at dusk until your nighttime and again in the morning before dawn.
 What if the sun sets after your nighttime, as in during the summer? Then the timer will turn off the light at "night", but then the Sunset timer will turn it on again, so it stays on all night.  
 ```
 Rule1
-Rule1
 on Time#Initialized do event chkSun endon
 on Time#Minute=%sunset% do event chkSun endon
 on Time#Minute=%mem2% do event chkSun endon
