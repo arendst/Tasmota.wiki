@@ -11,6 +11,7 @@
 - [Solar heater control](#solar-heater-control)
 - [Energy Saving Smart Switch](#energy-saving-smart-switch)
 - [Time-delayed Auto-off Switch](#Time-delayed-Auto-off-Switch)
+  - [Time-delay After Switch Off](#Time-delay-After-Switch-Off)
   - [Auto-off Motion Sense Switch](#Auto-off-Motion-Sense-Switch)
 - [Controlling Timers Enabled from a switch](#controlling-timers-enable-from-a-switch)
 - [Toggle a Relay only when holding the button for 2 seconds](#toggle-a-relay-only-when-holding-the-button-for-2-seconds)
@@ -487,6 +488,33 @@ Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; 
 [Back To Top](#top)
 
 ------------------------------------------------------------------------------
+
+#### Time-delay After Switch Off
+**Rule:**
+```
+on switch1#state=1 do backlog
+  power1 on;
+  ruletimer1 0
+endon
+on switch1#state=0 do
+  ruletimer1 300
+endon
+on rules#timer=1 do
+  power1 0
+endon
+```
+`backlog switchmode1 1; rule1 1`
+
+**Legend:**  
+`ruletimer1 300` sets a 5 minute timer. After that time, fan will be switched off. If during the defined 5 minutes (or in general - when timer is counting) you the switch on, the timer will be canceled.
+
+`switchmode1 1` sets the switch in follow mode (LOW=off, HIGH=on)  
+If you have inverted switch (LOW=on, HIGH=off) then use `switchmode1 2` 
+
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
+
 #### Auto-off Motion Sense Switch
 Example works fine on a Wemos D1 Mini. Used as night light with motion sensor or as ambient light on floor or kitchen.
 I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0 (voltage divider with 10k ohm resistor)
