@@ -42,10 +42,10 @@
 - [**PCA9685**](PCA9685) 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - PMS5003-7003  Particle Concentration sensor (Serial)
 - [**PN532**](PN532) NFC/RFID controller
-- [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
+- [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
 - [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)  Microwave Radar Presence detection
 - [**RDM6300**](Wemos-D1-Mini-and-RDM6300) 125Khz RFID Module
-- RF  RF Sensor receiver (GPIO)
+- RF Sensor receiver (GPIO)
 - SCD30  CO2 sensor (I<sup>2</sup>C)
 - SDM120  Modbus Energy Meter (Serial)
 - SDM630  Modbus Energy Meter (Serial)
