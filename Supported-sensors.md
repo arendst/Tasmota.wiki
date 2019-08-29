@@ -37,7 +37,7 @@
 - MLX90614  MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - MPU6050  3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
-- [P1-Energy-Meter](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
+- [**P1 Energy Meter**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
 - [**PAJ7620**](PAJ7620) Gesture & Proximity Detection Sensor
 - [**PCA9685**](PCA9685) 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - PMS5003-7003  Particle Concentration sensor (Serial)
@@ -54,7 +54,7 @@
 - SHT1x  Temperature and Humidity sensor (I<sup>2</sup>C)
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) Humidity & Temperature Sensor
 - SI114x  UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
-- [**SML,OBIS,EBUS,RAW,COUNTER**](SML,OBIS,EBUS,RAW,COUNTER-interface) interface (Serial)
+- [**Smart Meter Interface (SML,OBIS,EBUS,RAW,COUNTER)**] (Serial)
 - SolaX X1  SolaX X1 inverter (Serial)
 - SPS30  Particulate Matter (PM) sensor (I<sup>2</sup>C)
 - TM1638  8 Switch, LED and 7 Segment Unit sensor (GPIO)
