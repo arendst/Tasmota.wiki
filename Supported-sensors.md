@@ -18,7 +18,7 @@
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right" />
 - DS18x20  Temperature sensor (GPIO)
 - [**DS3231**](DS3231---External-RTC) I<sup>2</sup>C Real-Time-Clock
-- HM16/HM17  Bluetooth iBeacon reader (Serial)
+- [**HM16/HM17**](iBeacon-driver)  Bluetooth iBeacon reader (Serial)
 - HR-E  Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
 - [**HC-SR501**](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor) PIR Motion Sensor
