@@ -17,7 +17,7 @@
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right" />
 - DS18x20  Temperature sensor (GPIO)
-- [**DS3231**](DS3231---External-RTC) I<sup>2</sup>C Real-Time-Clock
+- [**DS3231**](DS3231---External-RTC) Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver)  Bluetooth iBeacon reader (Serial)
 - HR-E  Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
@@ -27,19 +27,19 @@
 - INA219  High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
 - [**IR Remote Control**](https://github.com/altelch/SonoffIR) DIY
 - K30, K70, S8  CO2 sensor (I<sup>2</sup>C) 
-- [**LM75AD**](LM75AD)  I<sup>2</sup>C Temperature Sensor
+- [**LM75AD**](LM75AD)  Temperature Sensor (I<sup>2</sup>C)
 - MAX31855  Thermocouple Sensor (SPI)
 - MAX31865  RTD Temperature Sensor Amplifier (SPI)
 - MAX44009  Ambient Light Sensor (I<sup>2</sup>C)
-- [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I<sup>2</sup>C I/O Expander
+- [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I/O Expander (I<sup>2</sup>C)
 - [**MGC3130**](MGC3130) 3D Tracking and Gesture Controller
 - [**MH-Z19B**](MH-Z19B) CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
 - MLX90614  MLX IR Temperature sensor (I<sup>2</sup>C)
-- [**MPR121**](MPR121) I<sup>2</sup>C Proximity Capacitive Touch Sensor Controller
+- [**MPR121**](MPR121) Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - MPU6050  3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
 - [P1-Energy-Meter](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
 - [**PAJ7620**](PAJ7620) Gesture & Proximity Detection Sensor
-- [**PCA9685**](PCA9685) 16-channel, 12-bit PWM I<sup>2</sup>C-bus LED controller
+- [**PCA9685**](PCA9685) 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - PMS5003-7003  Particle Concentration sensor (Serial)
 - [**PN532**](PN532) NFC/RFID controller
 - [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
