@@ -13,7 +13,7 @@
 - [Time-delayed Auto-off Switch](#Time-delayed-Auto-off-Switch)
   - [Time-delay After Switch Off](#Time-delay-After-Switch-Off)
   - [Auto-off Motion Sense Switch](#Auto-off-Motion-Sense-Switch)
-- [Controlling Timers Enabled from a switch](#controlling-timers-enable-from-a-switch)
+- [Controlling Timers Enabled from a switch](#controlling-timers-enabled-from-a-switch)
 - [Toggle a Relay only when holding the button for 2 seconds](#toggle-a-relay-only-when-holding-the-button-for-2-seconds)
 - Using Sunrise and Sunset
   - [Make sure light is on at night](#make-sure-light-is-on-at-night)
