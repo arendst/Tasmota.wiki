@@ -54,7 +54,7 @@
 - SHT1x  Temperature and Humidity sensor (I<sup>2</sup>C)
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) Humidity & Temperature Sensor
 - SI114x  UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
-- [**SML,OBIS,EBUS,RAW,COUNTER**](SML-SML,OBIS,EBUS,RAW,COUNTER-interface) interface (Serial)
+- [**SML,OBIS,EBUS,RAW,COUNTER**](SML,OBIS,EBUS,RAW,COUNTER-interface) interface (Serial)
 - SolaX X1  SolaX X1 inverter (Serial)
 - SPS30  Particulate Matter (PM) sensor (I<sup>2</sup>C)
 - TM1638  8 Switch, LED and 7 Segment Unit sensor (GPIO)
