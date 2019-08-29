@@ -1,49 +1,64 @@
-**Hager EHZ363 (SML)**
+<a id="top"></a>
+- [Hager EHZ363 (SML)](#Hager-EHZ363-SML)
+- [Hager EHZ161 (OBIS)](#Hager-EHZ161-OBIS)
+- [COMBO Meter (Water,Gas,SML)](#COMBO-Meter-WaterGasSML)
+- [WOLF CSZ 11/300 Heater](#WOLF-CSZ-11300-Heater)
+------------------------------------------------------------------------------
 
-\>D
+#### Hager EHZ363 (SML)
 
-\>B
+>`>D`  
+
+>`>B`  
 =>sensor95 r
 
-\>M 1
-+1,3,s,0,9600,SML
-
-1,77070100010800ff@1000,Total consumption,KWh,Total_in,4  
+>`>M 1`  
++1,3,s,0,9600,SML  
+>
+>1,77070100010800ff@1000,Total consumption,KWh,Total_in,4  
 1,77070100020800ff@1000,Total Feed,KWh,Total_out,4  
 1,77070100100700ff@1,Current consumption,W,Power_curr,0  
 1,77070100000009ff@#,Meter Nr,,Meter_number,0  
 \#  
 
-**Hager EHZ161 (OBIS)**
 
-\>D
+[Back To Top](#top)
 
-\>B
+------------------------------------------------------------------------------
+
+#### Hager EHZ161 (OBIS)
+
+>`>D`  
+
+>`>B`  
 =>sensor95 r
 
-\>M 1
-+1,3,o,0,9600,OBIS
-
-1,1-0:1.8.1*255(@1,Total consumption,KWh,Total_in,4  
+>`>M 1`  
++1,3,o,0,9600,OBIS  
+>
+>1,1-0:1.8.1*255(@1,Total consumption,KWh,Total_in,4  
 1,1-0:2.8.1*255(@1,Total Feed,KWh,Total_out,4  
 1,=d 2 10 @1,Current consumption,W,Power_curr,0  
 1,1-0:0.0.0*255(@#),Meter Nr,, Meter_number,0  
 \#  
 
+[Back To Top](#top)
 
-**COMBO Meter (Water,Gas,SML)**
+------------------------------------------------------------------------------
 
-\>D
+#### COMBO Meter (Water,Gas,SML)
 
-\>B
+>`>D`  
+
+>`>B`  
 =>sensor95 r
 
-\>M 3
+>`>M 3`  
 +1,1,c,0,10,H20  
 +2,4,c,0,50,GAS  
 +3,3,s,0,9600,SML  
-
-1,1-0:1.8.0*255(@10000,Water reading,cbm,Count,4  
+>
+>1,1-0:1.8.0*255(@10000,Water reading,cbm,Count,4  
 2,=h==================  
 2,1-0:1.8.0*255(@100,Gas reading,cbm,Count,3  
 3,77070100010800ff@1000,Total consumption,KWh,Total_in,3  
@@ -69,18 +84,21 @@
 3,=h--------------------------------  
 \#  
 
+[Back To Top](#top)
 
-**WOLF CSZ 11/300 Heater**
+------------------------------------------------------------------------------
 
-\>D  
+#### WOLF CSZ 11/300 Heater
 
-\>B  
-=>sensor95 r  
+>`>D`  
 
-\>M 1  
+>`>B`  
+=>sensor95 r
+
+>`>M 1`  
 +1,3,e,0,2400,EBUS  
-
-1,xxxx0503xxxxxxxxxxxxxxxxss@1,Outside temperature,C,Outsidetemp,0  
+>
+>1,xxxx0503xxxxxxxxxxxxxxxxss@1,Outside temperature,C,Outsidetemp,0  
 1,xxxx5014xxxxxxxxxxuu@1,Romm temperature,C,Roomtemp,0  
 1,xxxx0503xxxxxxxxxxxxxxuu@1,Warmwater,C,Warmwater,0  
 1,xxxx0503xxxxxxxxxxuu@1,Boiler,C,Boiler,0  
@@ -91,3 +109,7 @@
 1,xxxx5017xxxxxxxxxxuuuu@16,Solar storage,C,Solarstorage,1  
 1,xxxx5017xxuu@b0:1,Solar pump on,,Solarpump,0  
 \#  
+
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
