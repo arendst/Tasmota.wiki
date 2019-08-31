@@ -71,9 +71,9 @@ ZJ-WFMN-A V1.1 (RGB version with RF)
 
 ZJ-WFMN-C V1.1 (monochrome version)
 
-| Field | Value | Function |
-|---|---|---|
-|Module type|18 Generic| 
+| Field | Value |
+|---|---|
+|Module type|18 Generic|
 |D6 GPIO12|37 PWM1|
 
 With all that done, one of the critical things I needed to do so I could set the colors was to run the command to set `SetOption15` to `1`. For me, this was sending the MQTT command (you will need to adjust for your config):
