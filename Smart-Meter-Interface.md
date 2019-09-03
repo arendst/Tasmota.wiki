@@ -7,6 +7,7 @@
 - asci OBIS telegrams emitted from many smart meters and also from P1 meter interface  
 - binary SML OBIS telegram emitted from many smart meters  
 - binary EBUS telegram emitted by many heaters and heat pumps  (e.g. Vaillant, Wolf)
+- binary MODBUS telegram used by many power meters
 - binary RAW telegram decodes all kinds of binary data eg EMS heater bus
 - counter interface (uses Tasmota counter storage) for e.g. reed contacts either in polling or IRQ mode
 
