@@ -9,6 +9,8 @@ Two Teckin SP23s (marked V1.2) [bought from Amazon UK in January 2019](https://w
 
 Two additional Teckin SP23s were purchased from the same link in July 2019 and successfully flashed using Tuya-Convert. Upgrading to Tasmota 6.6 and using BlitzWolf SHP configuration was problematic - LED's did not show power status - but downgrading to 6.3 and using BlitzWolf SHP2 as above gave perfect performance. The units were not disassembled so there was no way of determining board version.  
 
+A set of 4 Teckin SP23s were bought from here: https://www.amazon.co.uk/gp/product/B07QN5XY89 (Sept 2019) and they flashed without issues using tuya-convert. I have upgraded to sonoff.bin 6.6.0 and they seem to work ok (LED flashing blue when ON) with the template published here: https://blakadder.github.io/templates/teckin-sp23.html
+
 ## How to flash
 
 ### OTA Flashing
