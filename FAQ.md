@@ -1,43 +1,45 @@
 ### Installation
- 1. [Cannot enter flash mode](#A1)
- 2. [Flashing issues](#A2)
- 3. [Firmware update with file upload not working](Upgrading#upgrade-by-file-upload)
- 4. [Device is hot! or There was white smoke!](#A4)
- 5. [Sonoff 4CH V2 / Sonoff Dual V2 won't flash](#A5)
- 6. [Flashing fails on MacOS High Sierra](#A6)
+ - [Cannot enter flash mode](#Cannot-enter-flash-mode)
+ - [Flashing issues](#Flashing-issues)
+ - [Firmware update with file upload not working](Upgrading#upgrade-by-file-upload)
+ - [Device is hot to the touch](#Device-is-hot-to-the-touch)
+ - [There was white smoke and the device doesn't work anymore!](#There-was-white-smoke-and-the-device-doesnt-work-anymore)
+ - [Sonoff 4CH V2 / Sonoff Dual V2 won't flash](#Sonoff-4CH-V2--Sonoff-Dual-V2-wont-flash)
+ - [Flashing fails on MacOS High Sierra](#Flashing-fails-on-MacOS-High-Sierra)
 ### Wi-Fi
- 1. [Cannot connect to Wi-Fi](#B1)
- 2. [Entered wrong Wi-Fi information](#B2)
- 3. [Device often reconnects to Wi-Fi](#B3)
- 4. [Wi-Fi stops working](#B4)
- 4. [Control device from outside my network](https://github.com/arendst/Sonoff-Tasmota/issues/5352)
+ - [Cannot connect to Wi-Fi](#Cannot-connect-to-Wi-Fi)
+ - [I entered the wrong Wi-Fi information](#I-entered-the-wrong-Wi-Fi-information)
+ - [Device disconnects from Wi-Fi often](#Device-disconnects-from-Wi-Fi-often)
+ - [Wi-Fi stops working](#Wi-Fi-stops-working)
+ - [Control device from outside my network](../issues/5352)
 ### MQTT
- 1. [Cannot connect to my MQTT broker](#C1)
- 2. [Frequent MQTT reconnects](#C2)
- 3. [What's Topic, GroupTopic and FallBack Topic](https://github.com/arendst/Sonoff-Tasmota/wiki/Tips#topic-grouptopic-and-fallback-topic)
+ - [Cannot connect to my MQTT broker](#Cannot-connect-to-my-MQTT-broker)
+ - [Frequent MQTT reconnects](#Frequent-MQTT-reconnects)
+ - [What's Topic, GroupTopic and FallBack Topic](Tips#topic-grouptopic-and-fallback-topic)
 
 ### Device
- 1. [How do I configure this unknown device](Configuration-Procedure-for-New-Devices)
- 2. [Relay clicks/LED flashes at 1 sec interval](#D2)
- 3. [Status LED blinking](#D3)
- 4. [Random (ghost) switching](#D4)
- 5. [Device resets to defaults every minute or so](Button-usage#pressing-the-button-for-over-40-seconds)
- 6. [Cannot find my device in Modules](#D6) 
- 7. [Device keeps restarting after changing config over MQTT](#D7)
- 8. [Can you add this unsupported sensor to Tasmota](D8)
- 9. [Frequent status updates in console and MQTT](#D9)
- 10. [Web interface asks for password](#D10)
- 11. [Power monitoring shows wrong values](#D11)
- 12. [Power monitoring resets Energy Today mid-day](https://github.com/arendst/Sonoff-Tasmota/issues/5571)
- 13. [Sensors don't show values](#D13)
- 14. [Timers trigger at wrong time](#D14)
- 15. [Autodiscovery in Home Assistant doesn't work](#D15)
- 16. [Why is my changed config not loaded?](#D16)
- 17. [How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?](#D17)
- 18. [What is an Arduino core?](#D18)
- 19. [Config problems](#D19)
+ - [How do I configure this unknown device](Configuration-Procedure-for-New-Devices)
+ - [Relay clicks and LED flashes at 1 second intervals](#Relay-clicks-and-LED-flashes-at-1-second-intervals)
+ - [Status LED blinking](#Status-LED-blinking)
+ - [My device randomly switches on and off. Do I have ghosts in my house?](#My-device-randomly-switches-on-and-off-Do-I-have-ghosts-in-my-house)
+ - [Device resets to defaults every minute or so](Button-usage#pressing-the-button-for-over-40-seconds)
+ - [Cannot find my device in Modules](#Cannot-find-my-device-in-Modules) 
+ - [Device keeps restarting after changing config over MQTT](#Device-keeps-restarting-after-changing-config-over-MQTT)
+ - [Can you add this unsupported sensor to Tasmota](#Can-you-add-this-unsupported-sensor-to-Tasmota)
+ - [Tasmota is sending a lengthy status update (`STATUS` - `STATUS11`) every 5 seconds. What's going on?](#Tasmota-is-sending-a-lengthy-status-update-STATUS---STATUS11-every-5-seconds-Whats-going-on)
+ - [Web interface asks for password](#Web-interface-asks-for-password)
+ - [Power monitoring shows wrong values](#Power-monitoring-shows-wrong-values)
+ - [Power monitoring resets Energy Today mid-day](../issues/5571)
+ - [Sensors don't show values](#Sensors-dont-show-values)
+ - [Timers trigger at wrong time](#Timers-trigger-at-wrong-time)
+ - [Autodiscovery in Home Assistant doesn't work](#Autodiscovery-in-Home-Assistant-doesnt-work)
+ - [Why is my changed configuration not loaded?](#Why-is-my-changed-configuration-not-loaded)
+ - [How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?](#How-do-I-invert-the-output-of-the-green-LED-on-the-Sonoff-basic-so-the-LED-is-on-when-the-relay-is-off)
+ - [What is an Arduino core?](#What-is-an-Arduino-core)
+ - [Configuration problems](#Configuration-problems)
 
 ### [I cannot find an answer to my problem here](#I-cannot-find-an-answer-here)
+
 ## Installation
 <a id="A1"></a>
 ### Cannot enter flash mode
@@ -100,9 +102,9 @@ DD-WRT also has Wi-Fi Multi-Media (WMM) enabled by default.  Disabling WMM can r
 
 <a id="B2"></a>
 ### I entered the wrong Wi-Fi information
-Every device with a button can initiate Wi-Fi AP configuration mode with 4 short presses of the button. 
+If you have a device with a button and it is configured as a component in the Tasmota settings, you can try pressing the button to force the device into [Wi-Fi configuration mode](Button-usage) with 4 short presses of the button. 
 
-If you flashed a light bulb or any device without a built-in button and entered wrong Wi-Fi password you now have a device that won't connect to your Wi-Fi and you have no button to force [Wi-Fi Configuration](Button-usage).
+If you flashed a light bulb or any device without a built-in button and entered wrong Wi-Fi password you now have a device that won't connect to your Wi-Fi and you have no button to force it into Wi-Fi configuration mode.
 
 To solve this you can try creating a new Wi-Fi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your Tasmota flashed device connect to it. 
 
@@ -110,8 +112,19 @@ Now simply connect to the same AP and open the web UI, triple check your ssid an
 
 If you are unsure what SSID you have entered, you can try to find that with special Wi-Fi sniffing tools. For example [Nirsoft WifiChannelMonitor](https://www.nirsoft.net/utils/wifi_channel_monitor.html) can show your mistakenly configured SSID name.
 
+If these methods don't work, it may still be possible to save the device without opening it to perform a serial flash:  
+1. Search in your browser history for 192.168.4.1 (or whatever address you used for configuring it)
+2. There should be an entry similar to this:  
+   `http://192.168.4.1/wi?s1=<mySSID>&p1=<myPassword>-********&s2=&p2=********&h=hostName&save=`  
+   - `s1` is your first AP SSID
+   - `p1` is the first AP password
+   - `s2` and `p2` are the same parameters but for the second AP
+   - `h` is the hostname given to the device by the Tasmota configuration
+3. After getting the incorrectly entered configuration from this URL, configure an access point with these settings as described above
+4. Access your device and set the correct Wi-Fi credentials
+
 <a id="B3"></a>
-### Wi-Fi reconnects
+### Device disconnects from Wi-Fi often
 
 First thing to try when having Wi-Fi issues:
 
@@ -180,7 +193,7 @@ For MQTT disconnections with Arduino core v2.5.2, please try command:
 
 ## Device
 <a id="D2"></a>
-### Relay clicks and LED flashes at 1 sec intervals
+### Relay clicks and LED flashes at 1 second intervals
 This indicates that your device did not get flashed properly. In this case it will toggle all it's pins at 1 sec intervals. A flash erase and a new flash is required.
 <a id="D3"></a>
 ### Status LED blinking
@@ -232,10 +245,8 @@ Long answer: There is not enough time in our coders lives to take requests, if y
 Turn off [TasmoAdmin](TasmoAdmin)! It is polling your device with `STATUS 0` command with a HTTP request every 5 seconds which causes the status updates and unneccessary stress load on the device. In some cases it might even interfere with normal device operation.
 
 <a id="D10"></a>
-### I modified the Web Admin password (`Configure Other`) and now I cannot access the web interface.
-You have set up a password for the web interface. You can login with the username `admin` and the password you entered.
-
-However, if you don't remember that password there are a few options you can try to gain access to the web interface again.
+### Web Interface Asks for Password
+You modified the Web Admin password (`Configure Other`) and now you cannot access the web interface. You have set up a password for the web interface. You can login with the username `admin` and the password you entered. However, if you don't remember that password there are a few options you can try to gain access to the web interface again.
 
 1. Reset the password using the [`WebPassword`](Commands#webpassword) command.
 
@@ -280,7 +291,7 @@ Binary sonoff-basic.bin (which comes packaged with Tuya Convert) does not suppor
 Make sure its enabled in Tasmota it with `SetOption19 1` and you configured the  Home Assistant MQTT integration with Discovery enabled.
 
 <a id="D16"></a>
-### Why is my changed config not loaded?
+### Why is my changed configuration not loaded?
 If you have flashed a precompiled binary, be aware that all the configuration made after the flash (Wi-Fi, MQTT, topics, names, rules, etc) will be lost in a factory firmware reset.
 
 **In short**: The CFG_HOLDER is the place where the config is stored on your device. The device checks if a config is saved in this CFG_HOLDER (value from the my_user_config.h) and always loads this if exists.
@@ -318,7 +329,7 @@ On every start the device compares the header of FCA with the CFG_HOLDER from yo
 [`LedState`](Commands#ledstate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic.
 
 <a id="D18"></a>
-### What is this Arduino Core
+### What is an Arduino Core
 
 Arduino Core (open source) are the core libraries for ESP8266/ESP8285 chips to make them Arduino Framework Compatible. This Core is programmed on top of the Espressif SDK (closed source). 
 
@@ -375,7 +386,7 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - If the Wi-Fi router has auto channel, channel switching is not reliably  managed by this core. Use Fixed Channels in the router instead.
 
 <a id="D19"></a>
-### Config problems 
+### Configuration problems 
 
 Can cause boot loops, items to not appear, wrong config values, etc
 
