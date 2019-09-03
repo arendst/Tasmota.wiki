@@ -3,7 +3,7 @@
 - [Hager EHZ161 (OBIS)](#Hager-EHZ161-OBIS)
 - [COMBO Meter (Water,Gas,SML)](#COMBO-Meter-WaterGasSML)
 - [WOLF CSZ 11/300 Heater](#WOLF-CSZ-11300-Heater)
-- [MODBUS Device](#MODBUS-Device)
+- [SDM530 (MODBUS)](#MODBUS-Device)
 - [Hager EHZ363 (SML) with daily values](#Hager-EHZ363-SML-with-daily-values)
 ------------------------------------------------------------------------------
 
