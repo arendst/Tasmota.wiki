@@ -10,7 +10,7 @@ These switches and dimmers are based on [Tuya TYWE3S Wi-Fi PCB](https://docs.tuy
 
 TYWE3S module mostly takes care of Wifi and software features while the MCU controls the actual hardware ( buttons, relays, dimmer, power measurement, etc). MCU is interfaced to TYWE3S using Serial interface which connects to Pins Rx and Tx.
 
-The easiest way to identify if your switch or dimmer uses MCU is by using a continuity tested (multimeter) and see if any of Rx and Tx pins on TYWE3S connects to any other chip and then check the datasheet of that chip to see if it is a MCU.
+The easiest way to identify if your switch or dimmer uses MCU is by using a continuity tester (multimeter, ohmmeter) and see if any of Rx and Tx pins on TYWE3S connects to any other chip and then check the datasheet of that chip to see if it is a MCU.
 
 ## Flashing - Preparation
 
