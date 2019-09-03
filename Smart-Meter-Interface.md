@@ -39,7 +39,7 @@ next is defining the type of interface for each meter, seperated by commas
 - the source GPIO pin of signal => here 3 => RX pin
 - the type of meter => `o`=obis ASCI type of coding, `s`=sml binary smart message coding, `c`=counter type, `e`=ebus binary coding, `m`=modbus binary coding,`r`=raw binary coding (any binary telegram).
 - flag => 0=counter without pullup, 1=with pullup 
-- parameter => on `o,s,e,r` type serial baud rate, on type `c` positive value means counter poll interval, negative value irq driven counters with this debounce time (milliseconds)
+- parameter => on `o,s,e,m,r` type serial baud rate, on type `c` positive value means counter poll interval, negative value irq driven counters with this debounce time (milliseconds)
 - MQTT JSON prefix up to 7 chars,this prefix is also shown in WEBUI
 - in case of interactive telegram comma separated 
 
