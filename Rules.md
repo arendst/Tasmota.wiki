@@ -116,6 +116,7 @@ Trigger           | When it occurs |
 |IrReceived#Data=801| whenever an IR signal for a RC5 remote control button 1 is received|
 |IrReceived#Data=0x00FF9867|whenever an IR signal with hex code 0x00FF9867 is received|
 |RfReceived#RfKey=4| whenever the [RF Bridge](Sonoff-RF-Bridge-433) receives a recognized RfKey 4 signal
+|RfReceived#Data=0xE8329E|whenever an RF signal with hex code 0xE8329E is received|
 
 [Back To Top](#top)
 
