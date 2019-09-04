@@ -100,12 +100,10 @@ Executed when a Tasmota MQTT `RESULT` message is received, e.g., on `POWER` chan
 Executed on restart. p vars are saved automatically after this call  
 
 >`>W`  
-The lines in this section are shown in the WEBUI main page. Requires compiling with `#define USE_SCRIPT_WEB_DISPLAY`. For example, show calculated values  
-   =>  absolute Humidity: {m} %ahum%
+The lines in this section are shown in the WEBUI main page. Requires compiling with `#define USE_SCRIPT_WEB_DISPLAY`.  
 
 >`>J`  
-The lines in this section are published via MQTT every `TelePeriod`. Requires compiling with `#define USE_SCRIPT_JSON_EXPORT`. For example, publish calculated values  
-   =>  ,"ahumidty":%ahum%
+The lines in this section are published via MQTT every `TelePeriod`. Requires compiling with `#define USE_SCRIPT_JSON_EXPORT`.  
 
 If a variable does not exist, `???` is displayed for commands  
 
