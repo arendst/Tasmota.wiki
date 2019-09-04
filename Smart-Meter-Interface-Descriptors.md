@@ -173,7 +173,7 @@ pi_m=pin
 po_m=pout  
 svars  
 endif  
-
+>
 >; on teleperiod calculate current daily values from midnight  
 if upsecs%tper==0  
 then  
@@ -193,7 +193,7 @@ Tageseinspeisung: {m} %po_d% kWh
 >; meter definition  
 >`>M 1`  
 +1,3,s,0,9600,SML  
-  
+>  
 >1,77070100010800ff@1000,Verbrauch,KWh,Total_in,4  
 1,77070100020800ff@1000,Einspeisung,KWh,Total_out,4  
 1,77070100100700ff@1,Aktueller Verbrauch,W,Power_curr,0  
