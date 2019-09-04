@@ -50,6 +50,7 @@ Purchased from here: https://amzn.to/2lTz1e4
 ![Internal](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_03.jpg)
 ![Internal](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_04.jpg)
 
+### Pins
 ![Pins](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_06.JPG)
 
 ### Module Configuration
