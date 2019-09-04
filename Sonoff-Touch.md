@@ -33,13 +33,6 @@ As the Sonoff Touch is based on the ESP8285 using Flash Mode DOUT you will have 
 Appropriate settings are available in the PlatformIO configuration file provided with this firmware.
 Even though the settings _seem_ to refer to the wrong chip, the upload script will detect the chip type and flash it in an appropriate manner, see [below](#Flashing_the_ESP-8285)
 
-### Flashing the ESP-8285
-Where most Sonoffs are ESP8266 based the Sonoff Touch and Sonoff 4CH are based on the ESP8285.
-
-Starting with version 3.9.12 the OTA or Upload code will now check if one of the above modules is selected and patch the uploaded default ESP8266 code with FlashChipMode DIO to the ESP8285 FlashChipMode DOUT before it is copied to it's final destination.
-
-After first restart make sure to select either module Sonoff Touch or Sonoff 4CH **before any OTA or Upload** action.
-
 ### Control ON/OFF Leds on Sonoff Touch solution
 Soldering the switch LED where the Wifi LED is and than you can control the LED.
 When you use the command Ledpower ON.
