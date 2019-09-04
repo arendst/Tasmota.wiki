@@ -50,15 +50,7 @@ Purchased from here: https://amzn.to/2lTz1e4
 ![Internal](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_03.jpg)
 ![Internal](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_04.jpg)
 
-
-### Flashing
-GPIO0 Needs to be grounded in order to get into programing mode.
-1. erase_flash
-2. flash tasmota_minimal
-3. flash tasmota_full
-
-
-![Pins](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_06.jpg)
+![Pins](https://github.com/byrnes-patrick/smartswitch/blob/master/Switch_SS118_06.JPG)
 
 ### Module Configuration
 
