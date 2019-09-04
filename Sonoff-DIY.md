@@ -93,8 +93,6 @@ This procedure is recommended for MacOS.
 ## Post Installation
 Once the firmware upload completes and the device restarts, the usual "sonoff-xxxx" SSID should now be available. It is recommend that you upgrade to the firmware and Core variant that is needed for your device and use case (e.g., `sonoff.bin`). Once the desired firmware is on the device, continue the regular Tasmota setup process.
 
-The S1+S2 contacts can be used by setting GPIO4 to Switch1(09) 
-
 ### Video tutorials
 - [Andreas Spiess](https://youtu.be/fzEDFmB0UYU?t=239)
 - [DrZzs](https://www.youtube.com/watch?v=9fkYBWvwn4A)
