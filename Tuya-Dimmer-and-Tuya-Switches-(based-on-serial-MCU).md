@@ -75,9 +75,9 @@ GPIO | Component
 
 8. Follow the process below depending on switch or dimmer.
 
-### Function IDs
+### DP IDs
 
-As mentioned earlier, the hardware is controlled by MCU and TYWE3S sends commands to MCU over serial to control the hardware. Each hardware function has a function ID which can be different for different models even for same manufacturer. We need to identify the function ids for each of the functions.
+As mentioned earlier, the hardware is controlled by MCU and TYWE3S sends commands to MCU over serial to control the hardware. Each hardware function has a DP ID which can be different for different models even for same manufacturer. We need to identify the dp ids for each of the hardware.
 
 To do that, 
 
@@ -120,14 +120,14 @@ To do that,
 
 We need to configure 3 functions of dimmer
 
-1. Dimming Function ID
+1. Dimming DP ID
 2. Dimming Range
 3. Power metering if supported.
 4. Dimming less than 10%
 
-#### Dimming Function ID
+#### Dimming DP ID
 
-Dimming function ID is controlled by [SetOption34](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#Setoption34)
+Dimming DP ID is controlled by [SetOption34](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#Setoption34)
 Generally this is `2` or `3`. The easiest is to try both
 
 1. Goto console and type `SetOption34 2`
