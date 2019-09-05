@@ -30,6 +30,7 @@
 [**Sensors**](Supported-Sensors)<br>
 [**Lights**](Lights)<BR>
 [**Displays**](Displays)<br>
+[**TuyaMCU**](TuyaMCU)<BR>
 <br>
 **Useful Topics**<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
