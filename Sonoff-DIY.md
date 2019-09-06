@@ -91,7 +91,11 @@ This procedure is recommended for MacOS.
 - Ping the device for about 30 seconds until it has rebooted
 
 ## Post Installation
-Once the firmware upload completes and the device restarts, the usual "sonoff-xxxx" SSID should now be available. It is recommend that you upgrade to the firmware and Core variant that is needed for your device and use case (e.g., `sonoff.bin`).
+Once the firmware upload completes and the device restarts, the usual "sonoff-xxxx" SSID should now be available.
+
+>**_Some users have reported that upgrading via OTA from sonoff-basic.bin to another binary has resulted in an unresponsive device which has required a wired flash to recover. A suggested, but untested, workaround is to perform a `Reset 5` to wipe any flash remnants BEFORE performing an OTA flash for the first time._**
+
+It is recommend that you upgrade to the firmware and Core variant that is needed for your device and use case (e.g., `sonoff.bin`).
 
 Once the desired firmware is on the device, continue the regular Tasmota setup process. Use the [Sonoff Mini template](https://blakadder.github.io/templates/sonoff_mini.html) to assign the device components to the GPIO pins.
 
