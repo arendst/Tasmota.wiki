@@ -56,7 +56,7 @@ After reboot of the device the displays temperature, humidity and pressure measu
 
 An example of the SENSOR json:
 
-```json
+```yaml
 {
     "Time": "2019-09-05T20:04:18",
     "Epoch": 1567706658,
