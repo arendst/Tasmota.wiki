@@ -90,7 +90,7 @@ Features that are not available in any release build have to be enabled in sourc
 | HX711             | - | - | - | x | x | x | x |
 | RF_FLASH          | - | - | - | x | x | x | - |
 | TX20_WIND_SENSOR  | - | - | - | x | x | x | x |
-| RC_SWITCH         | - | - | - | x | x | x | x |
+| RC_SWITCH         | - | - | - | - | - | - | - |
 | RF_SENSOR         | - | - | - | - | - | x | - |
 | SM16716           | - | x | x | x | x | x | x |
 | DISPLAY           | - | - | - | - | - | - | x |
