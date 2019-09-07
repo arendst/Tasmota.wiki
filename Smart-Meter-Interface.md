@@ -6,7 +6,7 @@ To use this interface, connect the meter to available device GPIO pins. These GP
 components in the Tasmota Template or Module. If the interface detects that a meter descriptor GPIO conflicts with a Tasmota GPIO setting, the interface will generate a "duplicate GPIO defined" error in the log and the meter descriptor will be ignored.  
 
 The Smart Meter Interface provides a means to connect many kinds of meters to Tasmota. **The following types of meter protocols are supported:**  
-- ascii OBIS telegrams emitted from many smart meters and also from P1 meter interface  
+- ASCII OBIS telegrams emitted from many smart meters and also from P1 meter interface  
 - binary SML OBIS telegram emitted from many smart meters  
 - binary EBUS telegram emitted by many heaters and heat pumps  (e.g., Vaillant, Wolf)
 - binary MODBUS telegram used by many power meters
@@ -63,7 +63,7 @@ Each meter typically provides multiple metrics (voltage, power, humidity, etc.) 
 `<M>,<decoder>@<scale>,<label>,<UoM>,<var>,<precision>`  
 - `<M>` - meter number to which this decoder belongs  
 - `<decoder>` - decoding specification. Decode OBIS as ASCII; SML, EBUS, RAW as HEX ASCII
-  - OBIS: ascii OBIS code terminated with `(` character which indicates the start of the meter value  
+  - OBIS: ASCII OBIS code terminated with `(` character which indicates the start of the meter value  
   - SML: SML binary OBIS as hex terminated with `0xFF` indicating start of SML encoded value  
   - EBUS,RAW: hex values of EBUS,RAW block to compare  
     - `xx` means ignore value  
