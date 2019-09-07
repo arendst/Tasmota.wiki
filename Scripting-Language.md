@@ -103,7 +103,9 @@ Executed on restart. p vars are saved automatically after this call
 The lines in this section are shown in the WEBUI main page. Requires compiling with `#define USE_SCRIPT_WEB_DISPLAY`.  
 
 >`>J`  
-The lines in this section are published via MQTT every `TelePeriod`. Requires compiling with `#define USE_SCRIPT_JSON_EXPORT`.  
+
+>`>M`  
+[Smart Meter Interface](smart-meter-interface).  
 
 If a variable does not exist, `???` is displayed for commands  
 
