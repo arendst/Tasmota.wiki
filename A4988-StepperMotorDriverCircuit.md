@@ -16,10 +16,10 @@ You will have to compile your own version of Tasmota. To enable the support for 
 **Sonoff-Tasmota/sonoff/my_user_config.h** uncomment the line:<BR>
 `//USE_A4988_STEPPER`<BR>
 ## What might this be good for?
-I was using Tasmota for quite a while, when the cheap feeding-automat for my cats broke. It was never precise - concerning the ammount of nutrition it gave to them - and not reliable, as the torque of the moving-mechanism inside was not big enough to spin the separator- / protioning-wheel through the food reliably. Additionaly the batteries where almost always empty when i needed them.
-Born was the wish to install a high-torque stepper-motor (with shifting gear), power it with 220V and to controll it over WiFi from my Smarthome-controller (ioBroker). But my favourite Firmware Tasmota offered no way to do this. 
-Now it does :-) 
-I took a WeMoD1 mini, a A4988 driver, 2 powersupplies (5V&12V), fiddled it into the housing of the feeder and **BOOM!** - here is the TasmotaSmartCatFeeder at costs of less then 50€ !
+I was using Tasmota for quite a while, when the cheap feeding-automat for my cats broke. It was a fancy plastic-thingy whith voice-recording-function & programmable to feed several times a day after playing back your voice (cats don't give a sh$7 for your voice - they come when they hear the food falling into the bowl). It was never precise - concerning the ammount of nutrition it gave to them - and not reliable, as the torque of the moving-mechanism inside was not big enough to spin the separator-/protioning-wheel through the food reliably. Additionaly the batteries where always empty on the day after departure - grumpy cats when commin home da hooman...
+Born was the wish to install a high-torque stepper-motor (with shifting gear), power it with 220V and to controll it over WiFi from my Smarthome-controller (ioBroker). But my favourite Firmware Tasmota offered no way to do this.<BR> 
+Now it does :-)<BR> 
+I took a WeMoD1 mini, a A4988 driver, 2 powersupplies (5V&12V), fiddled all this into the housing of the feeder and **BOOM!** - here is the TasmotaSmartCatFeeder at costs of less then 50€ !
 
 Virtually everything which has to be moved or rotated can be done now using this cheap components. No matter if it might be a window, door, shutter, cat or dog flap, Solarpanel which follows the sun, mooving spotlight, PTZ-camera or whatsoever.
  
