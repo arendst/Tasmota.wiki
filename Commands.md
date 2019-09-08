@@ -16,6 +16,7 @@
 * [**Domoticz**](#domoticz)
 * [**KNX IP Protocol**](#knx)
 * [**Displays**](#displays)
+* [**A4988**](#A4988)
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
