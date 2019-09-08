@@ -11,12 +11,15 @@ The 5 implemented input-connectors of the A4988 can be allocated to a free GPIO 
 **A4988 MS3 (175)**<BR>
 
 As a minimum-configuration the A4988-pins "DIR" & "STEP" should be connected by 2 wires to the Tasmota-devices GPIO's. In such a configuration the motor will be permanently powered and microstepping will be set to 1/1 (full steps).<BR>
-
+## How to enable A4988-support?
+You will have to compile your own version of Tasmota. To enable the support for the circuit in the file<BR>
+**Sonoff-Tasmota/sonoff/my_user_config.h** uncomment the line:<BR>
+`//USE_A4988_STEPPER`<BR>
 ## What might this be good for?
-I was using Tasmota for quite a while, when the cheap feeding-automat for my cats broke. It was never precise concerning the ammount of nutrition it gave to my cats and not reliable, as the torque of the moving-mechanism inside was not big enough to spin the separator- / protioning-wheel through the food and the batteries where almost always empty when i needed them.
+I was using Tasmota for quite a while, when the cheap feeding-automat for my cats broke. It was never precise - concerning the ammount of nutrition it gave to them - and not reliable, as the torque of the moving-mechanism inside was not big enough to spin the separator- / protioning-wheel through the food reliably. Additionaly the batteries where almost always empty when i needed them.
 Born was the wish to install a high-torque stepper-motor (with shifting gear), power it with 220V and to controll it over WiFi from my Smarthome-controller (ioBroker). But my favourite Firmware Tasmota offered no way to do this. 
 Now it does :-) 
-I took a WeMoD1 mini, a A4988 driver, 2 powersupplies (5V&12V), fiddled it into the housing of the feeder and BOOM - here is the SmartFeeder at costs of less then 50€ !
+I took a WeMoD1 mini, a A4988 driver, 2 powersupplies (5V&12V), fiddled it into the housing of the feeder and **BOOM!** - here is the TasmotaSmartCatFeeder at costs of less then 50€ !
 
 Virtually everything which has to be moved or rotated can be done now using this cheap components. No matter if it might be a window, door, shutter, cat or dog flap, Solarpanel which follows the sun, mooving spotlight, PTZ-camera or whatsoever.
  
