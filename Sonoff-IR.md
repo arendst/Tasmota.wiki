@@ -1,6 +1,10 @@
 # IR Remote "Full protocols" version
 
-See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information. Edit the [`IRremoteESP8266.h`](../tree/development/lib/) header in the `IRremoteESP8266-x.x.x/src` folder to disable (i.e., set to `false`) any unneeded/unwanted protocols and compile your own firmware. Every protocol included consumes program memory and increases the time to decode the IR signal. The air conditioner protocols are the most expensive memory-wise.
+The default Sonoff version includes support for IR send/receive for a limited set of protocols, see [Tasmota Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#irremote). Tasmota uses the [IRremoteESP8266 library](https://github.com/crankyoldgit/IRremoteESP8266) that supports numerous protocols. Each protocol consumes some program memory, especially air conditioner protocols (up to 81k of Flash size).
+
+There are now two Tasmota flavors that provided almost all IRremoteESP8266 protocols, which means disabling some other features to keep code size reasonable. `Sonoff-IR` is pre-packaged for IR blasters, like [Eachen IR Bridge](https://blakadder.github.io/templates/eachen_SANT-IR_01.html) or [YTF IR Bridge](https://blakadder.github.io/templates/ytf_ir_bridge.html).
+
+> Choose the preconfigured `sonoff-ir` binary if you are using an IR blaster. If you want to customize your own version, choose `sonoff-ircustom`. The later is required because it trigger a special compilation flag for IRremoteESP8266.
 
 
 <a id="tb-irremote">Command|Parameters
