@@ -565,7 +565,7 @@ DisplayFont<a id="DisplayFont"></a>|Specify the current font<BR>`0` use classic 
 DisplayWidth<a id="DisplayWidth"></a>|Specify the display width in pixels *(SSD1306 only)*
 DisplayHeight<a id="DisplayHeight"></a>|Specify the display height in pixels *(SSD1306 only)*
 
-### [A4988](StepperMotorDriverCircuit)
+### [A4988](A4988StepperMotorDriverCircuit)
 
 
 <a id="A4988">Command|Parameters
