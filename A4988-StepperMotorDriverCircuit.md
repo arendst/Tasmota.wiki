@@ -1,6 +1,6 @@
 # The A4988
-The A4988 circuit was developed to easily control stepper-motors like "NEMA 17" and siblings
-Detailed information about the Circuit please<a href="http://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx?la=en">find in the datasheet.</a><BR> 
+The A4988 circuit was developed to easily control stepper-motors like "NEMA 17" and siblings.
+Detailed information about the Circuit please <a href="http://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx?la=en">find in the datasheet.</a><BR> 
 The driverboard has several connectors for powering the controller (3.3-5.0 V), input (+/-) & output (1a/1b/2a/2b) for motor (up to 35V/2A), and to controll the circuit (in order at the controlling-side of the board:<BR>**DIR** for direction of rotation<BR>**STEP** initiating a step<BR>**SLP** for Sleep [not implemented in Tasmota]<BR>**RST** for Reset [not implemented in Tasmota]<BR>**MS3**<BR>**MS2** for setting the microstepping 1/1 to 1/16th<BR>**MS1**<BR>EN for en-/disabling the powersupply for the motor).<BR>
 The 5 implemented input-connectors of the A4988 can be allocated to a free GPIO of the Tasmota-devicein the settings-page of Tasmota Web-Frontend, where the pns are named:<BR>#
 **A4988 DIR (170)**<BR>
