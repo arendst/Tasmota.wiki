@@ -14,7 +14,7 @@ SLP|Sleep (not implemented)
 RST|Reset (not implemented)
 MS1|Microstep increment select
 MS2|Microstep increment select
-MS2|Microstep increment select
+MS3|Microstep increment select
 EN|Enable the power supply for the motor
   
 There are six corresponding GPIO [components](Components) for this Tasmota driver. These should be configured to free GPIO pins of the device using a [Template](Templates) or [Module](Modules):  
