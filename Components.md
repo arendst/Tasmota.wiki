@@ -17,7 +17,7 @@ Read more about adding specific [sensors](supported-sensors) or adding component
 
 ### Components List
 |#|Name|Description
-|-:|:-:|:-
+|-:|:-:|-
 |1|DHT11|DHT11 sensor|
 |2|AM2301|AM230X, DHT21 and DHT22 sensor|
 |3|SI7021|Only for Sonoff Si7021, not the i2c version|
