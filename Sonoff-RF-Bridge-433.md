@@ -74,7 +74,7 @@ Instead, they must be sent as a command.
 
 Example using MQTT:
 ```
-cmnd/sonoffRFBridge/Backlog RfRaw AAB0210314016703F924180101011001100110010101100110011001010110010101100255; RfRaw 0]
+cmnd/sonoffRFBridge/Backlog RfRaw AAB0210314016703F924180101011001100110010101100110011001010110010101100255; RfRaw 0
 ```
 Refer to [issue #3973](https://github.com/arendst/Sonoff-Tasmota/issues/3973) for further information.
 
