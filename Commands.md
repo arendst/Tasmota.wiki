@@ -369,7 +369,7 @@ Width1<a id="Width1"></a>|`0..4` = set LED group width *(only in `Scheme 6 - 12`
 Width2<a id="Width2"></a>|`0..32` = set width of the seconds clock hand *(only in `Scheme 5`)*
 Width3<a id="Width3"></a>|`0..32` = set width of the minutes clock hand *(only in `Scheme 5`)*
 Width4<a id="Width4"></a>|`0..32` = set width of the hour clock hand *(only in `Scheme 5`)*
-See also|[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels<BR>[`SetOption68`](#Setoption68) - PWM Channel control
+See also|[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels<BR>[`SetOption68`](#Setoption68) - PWM Channel control
 
 ### [Sonoff RF Bridge](Sonoff-RF-Bridge-433)
 
