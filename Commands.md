@@ -389,7 +389,7 @@ See also|[`SetOption28`](#SetOption28) - Set RF received data format
 
 See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information.  
 
-A specialized version of Tasmota can be compiled which supports all of the IR protocols available in the `IRremoteESP8266` library. [`IRremoteESP8266.h`](../tree/development/lib/) header in the `IRremoteESP8266-x.x.x/src` folder to disable (i.e., set to `false`) any unneeded/unwanted protocols and compile your own firmware. Every protocol included consumes program memory and increases the time to decode the IR signal. The air conditioner protocols are the most expensive memory-wise.
+A [specialized version of Tasmota](Tasmota-IR) can be compiled which supports almost all of the IR protocols available in the [`IRremoteESP8266` library](https://github.com/crankyoldgit/IRremoteESP8266).
 
 
 <a id="tb-irremote">Command|Parameters
@@ -399,7 +399,6 @@ IRhvac<a id="IRhvac"></a>|Send HVAC IR remote control code as JSON payload<Br>`{
 |See also|[`SetOption29`](#SetOption29)  - Set IR received data format<BR>[`SetOption38`](#SetOption38)  - Set IR received protocol sensitivity<BR>[`SetOption58`](#SetOption58) - [IR Raw data in JSON payload](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
 
 ### SetOption overview
-
 
 <a id="tb-setoption">Command|Parameters
 :---:|:---
