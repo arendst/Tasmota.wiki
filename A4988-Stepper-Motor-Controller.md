@@ -1,0 +1,37 @@
+Use an A4988 circuit to easily control stepper-motors like "NEMA 17" and siblings. Detailed information about the circuit can be found in the [datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx?la=en).  
+
+## Enable A4988 support  
+To enable this feature, add `#define USE_A4988_STEPPER` to your `user_config_override.h` file and compile your own firmware.  
+
+## Connecting the motor controller
+The driverboard has several connectors: powering the controller (3.3-5.0 V), input (+/-) & output (1a/1b/2a/2b), the motor (up to 35V/2A), and to control the circuit (in order at the control side of the board):  
+
+Connector | Description
+:-:|-
+DIR|Direction of rotation
+STEP|Initiate stepping
+SLP| Sleep (not implemented)
+RST| Reset (not implemented)
+MS3|
+MS2|Set microstep increment 1/1 to 1/16th
+MS1|
+EN|Enable the power supply for the motor
+  
+There are six corresponding GPIO components for this Tasmota driver. These should be configured to free GPIO pins of the device using a Template or Module:  
+`A4988 DIR (170)`  
+`A4988 STP (171)` (step)  
+`A4988 ENA (172)` (enable)  
+`A4988 MS1 (173)`  
+`A4988 MS2 (174)`  
+`A4988 MS3 (175)`  
+
+The minimal configuration for the A4988 are the `DIR` and `STEP` signals. In such a configuration the motor will be permanently powered and microstepping will be set to 1/1 (full steps).  
+
+## Use cases  
+The cheap auto-feeder for my cats broke. It was a fancy plastic-thingy with voice-recording-function & programmable to feed several times a day after playing back your voice (cats don't give a sh$7 for your voice - they come when they hear the food falling into the bowl). It was never precise - a concern for the amount of nutrition it gave the cats. And it was not reliable, as the torque of the internal moving mechanism was insufficient to spin the separator/proportioning wheel through the food reliably. In addition, the batteries were always drained in a day meaning very grumpy cats when we returned!  
+
+Thus the wish to install a high-torque stepper-motor (with shifting gear) was born. I could power it with mains instead of relying on a battery, control it over WiFi from my smarthome automation hub. Tasmota now offers a way to do this!  
+
+The **"TasmotaSmartCatFeeder"** circuit consists of a WeMos D1 mini, a A4988 controller, and two power supplies (5V&12V). This all fits into the housing of the feeder and costs less than 50€!  
+
+Virtually everything which has to be moved or rotated can be done now using these cheap components. It can be a window, door, shutter, cat or dog flap, a solar panel which follows the sun, a moving spotlight, PTZ-camera, or whatever.  
