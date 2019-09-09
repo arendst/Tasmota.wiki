@@ -188,7 +188,7 @@ Tageseinspeisung: {m} %po_d% kWh
 
 >; transmit these values with MQTT  
 >`>J`  
-"daily_consumption":%pi_d%,"daily_feed":%po_d%  
+,"daily_consumption":%pi_d%,"daily_feed":%po_d%  
 
 >; meter definition  
 >`>M 1`  
