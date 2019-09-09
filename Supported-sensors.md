@@ -3,6 +3,7 @@
 ## Adding sensors
 *(written for D1 mini but majority of information applies to other devices)*<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="250" align="right" />
 
+- [A4988 Stepper Motor Controller](A4988-Stepper-Motor-Controller)
 - ADS1x15  A/D Converter (I<sup>2</sup>C)
 - [**AM312**](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor) PIR Motion Sensor
 - [**Broadcom Avago APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
