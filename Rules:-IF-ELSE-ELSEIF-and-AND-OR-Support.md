@@ -33,7 +33,7 @@ Note: All the commands executed _**within an IF block**_ are performed via `Back
 IF statement supports 3 formats:  
 - `IF (<condition>) <statement-list> ENDIF`  
 - `IF (<condition>) <statement-list> ELSE <statement-list> ENDIF`  
-- `IF (<condition>) <statement-list> [ELSEIF (<condition>) <statement-list> ]* ELSE <statement-list> ENDIF`  
+- `IF (<condition>) <statement-list> [ELSEIF (<condition>) <statement-list> ] ELSE <statement-list> ENDIF`  
 
 `<condition>` is a logical expression, for example:  
 - `VAR1 >= 10`  
