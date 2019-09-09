@@ -16,7 +16,7 @@
 * [**Domoticz**](#domoticz)
 * [**KNX IP Protocol**](#knx)
 * [**Displays**](#displays)
-* [**A4988/Motors**](#A4988)
+* [**Stepper Motors**](#A4988)
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
@@ -565,15 +565,14 @@ DisplayFont<a id="DisplayFont"></a>|Specify the current font<BR>`0` use classic 
 DisplayWidth<a id="DisplayWidth"></a>|Specify the display width in pixels *(SSD1306 only)*
 DisplayHeight<a id="DisplayHeight"></a>|Specify the display height in pixels *(SSD1306 only)*
 
-### [A4988/Motors](A4988-StepperMotorDriverCircuit)
-
+### [Stepper Motors](A4988-Stepper-Motor-Controller)
 
 <a id="A4988">Command|Parameters
 |:--- |:---
-MOTOR<a id="MOTOR"></a>|prefix (must be followed by 1 whitespace) for one of the following commands<BR>Commands should be pairs of "commandName":value, separated by commas and all together they should be enclosed in curved brackets (JSON)<BR>eg: MOTOR {"setRPM":60,"doTurn":1.5}
-setMIS<a id="setMIS"></a>|`1,2,4,8,16` Set microstepping to 1/1 (full steps) ... 1/16
-setSPR<a id="setSPR"></a>|`integer` Set steps the given motor needs for one revolution (depends on motor & microstepping)<BR>Most common motors need 200 (full) steps for one revolution (1.8°/step)
-setRPM<a id="setRPM"></a>|`1..300` Set revolutions per minute (roughly) due to the way of implementation not very precise. <BR>If  value is to high for the combination of chosen MIS and SPR, motor will not turn but make a wheepy noise - you'll have to experiment a little bit to find the optimal combination for your usecase.
-doMove<a id="doMove"></a>|`integer` Move the motor the given steps(values>0:clockwise, values<0:counterclockwise)
-doRotate<a id="doRotate"></a>|`integer` Rotate the motor the given degrees(values>0:clockwise, values<0:counterclockwise)
-doTurn<a id="setMIS"></a>|`float` Spin the motor the given times(values>0:clockwise, values<0:counterclockwise)
+MOTOR<a id="MOTOR"></a>|Mandatory prefix (must be followed by one space) followed by one or more of the stepper motor commands below<BR>Commands must be JSON name/value pairs separated by commas and enclosed in braces<BR>e.g., `MOTOR {"setRPM":60,"doTurn":1.5}`
+setMIS<a id="setMIS"></a>|`1,2,4,8,16` Set micro stepping increment - 1/1 (full steps) to 1/16
+setSPR<a id="setSPR"></a>|`integer` Set the number of steps the given motor needs for one revolution (depends on motor and micro stepping)<BR>Most common motors need 200 (full) steps for one revolution (1.8°/step)
+setRPM<a id="setRPM"></a>|`1..300` Set revolutions per minute (roughly). Due to the method of implementation this is not very precise.<BR>If the value is to high for the combination of chosen MIS and SPR, the motor will not turn but make a whining noise. You will have to experiment some to find the optimal combination for your use case.
+doMove<a id="doMove"></a>|`integer` Move the motor the given number of steps (positive values: clockwise, negative values: counterclockwise)
+doRotate<a id="doRotate"></a>|`integer` Rotate the motor the given number of degrees (positive values: clockwise, negative values: counterclockwise)
+doTurn<a id="setMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
