@@ -570,9 +570,9 @@ DisplayHeight<a id="DisplayHeight"></a>|Specify the display height in pixels *(S
 
 <a id="tb-stepperMotors">Command|Parameters
 |:--- |:---
-MotorMIS<a id="setMIS"></a>|`1,2,4,8,16` Set micro stepping increment - 1/1 (full steps) to 1/16
-MotorSPR<a id="setSPR"></a>|`integer` Set the number of steps the given motor needs for one revolution (depends on motor and micro stepping)<BR>Most common motors need 200 (full) steps for one revolution (1.8°/step)
-MotorRPM<a id="setRPM"></a>|`1..300` Set revolutions per minute (roughly). Due to the method of implementation this is not very precise.<BR>If the value is to high for the combination of chosen MIS and SPR, the motor will not turn but make a whining noise. You will have to experiment some to find the optimal combination for your use case.
-MotorMove<a id="doMove"></a>|`integer` Move the motor the given number of steps (positive values: clockwise, negative values: counterclockwise)
-MotorRotate<a id="doRotate"></a>|`integer` Rotate the motor the given number of degrees (positive values: clockwise, negative values: counterclockwise)
-MotorTurn<a id="setMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
+MotorMIS<a id="MotorMIS"></a>|`1,2,4,8,16` Set micro stepping increment - 1/1 (full steps) to 1/16
+MotorSPR<a id="MotorSPR"></a>|`integer` Set the number of steps the given motor needs for one revolution (depends on motor and micro stepping)<BR>Most common motors need 200 (full) steps for one revolution (1.8°/step)
+MotorRPM<a id="MotorRPM"></a>|`1..300` Set revolutions per minute (roughly). Due to the method of implementation this is not very precise.<BR>If the value is to high for the combination of chosen MIS and SPR, the motor will not turn but make a whining noise. You will have to experiment some to find the optimal combination for your use case.
+MotorMove<a id="MotorMove"></a>|`integer` Move the motor the given number of steps (positive values: clockwise, negative values: counterclockwise)
+MotorRotate<a id="MotorRotate"></a>|`integer` Rotate the motor the given number of degrees (positive values: clockwise, negative values: counterclockwise)
+MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
