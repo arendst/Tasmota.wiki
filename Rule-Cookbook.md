@@ -38,6 +38,7 @@
 - [IR Forward](#ir-forward)
 - [Garage Door Opener](#Garage-Door-Opener)
 - [Remote Control Button Multi-press](#Remote-Control-Button-Multi-press)
+- [Two-way light switches without MQTT](#two-way-light-switches-without-mqtt)
 ------------------------------------------------------------------------------
 
 #### Use long press action on a switch
