@@ -79,6 +79,12 @@ This procedure is recommended for MacOS, but also works for Linux.
   20:19:31.957  Add        2   5 local.               _ewelink._tcp.       eWeLink_1000988699  
 ~~~~
 
+~~~~
+  $ avahi-browse -t _ewelink._tcp --resolve
+  + wlp3s0 IPv4 eWeLink_1000988699 _ewelink._tcp local
+  = wlp3s0 IPv4 eWeLink_1000988699 _ewelink._tcp local hostname = [eWeLink_1000988699.local] address = [192.168.1.109] port = [8081] txt = ["data1={"switch":"off","startup":"off","pulse":"off","pulseWidth":500,"rssi":-47}" "seq=1" "apivers=1" "type=diy_plug" "id=1000988699" "txtvers=1"]
+~~~~
+
 
 ### Flash the firmware and confirm
 - Test with /zeroconf/info POST:  
