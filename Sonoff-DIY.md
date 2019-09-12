@@ -123,3 +123,6 @@ Once the desired firmware is on the device, continue the regular Tasmota setup p
 - [Andreas Spiess](https://youtu.be/fzEDFmB0UYU?t=239)
 - [DrZzs](https://www.youtube.com/watch?v=9fkYBWvwn4A)
 - [Paul Hibbert](https://www.youtube.com/watch?v=BUfWytrzrJ4&t=93s)
+
+### More info:
+ - [Michel Deslierres](https://www.sigmdel.ca/michel/ha/sonoff/sonoff_mini_en.html)
