@@ -155,7 +155,7 @@ Status<a id="Status"></a>|` ` = show abbreviated [status information](JSON-Statu
 SysLog<a id="SysLog"></a>|**1.0.7**<BR>`0` = disable syslog logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show error, info and more debug messages<BR>`5` = show all messages
 Template<a id="Template"></a>|**6.5.0**<BR>Show current [Template](Templates)<BR>`0` = create template from active module<BR>`1..71` = create template from a supported module<BR>`255` = merge current module and template settings into new template<BR>`{ ... }` = store template in a [JSON payload](Templates#explanation-of-template-properties)<BR>After setting a template using this command, you can activate the template by selection Module `0`, i.e., send the command `Module 0`
 Time<a id="Time"></a>|**6.6.0.1**<BR>`0` = enable NTP *(default)*<BR>**6.6.0.10**<BR>`1` = format JSON message timestamp in ISO format<BR>`2` = format JSON message timestamp in both ISO and Epoch format<BR>`3` = format JSON message timestamp in Epoch format<BR>**6.6.0.1**<BR>`<value>` = disable NTP and set UTC time as epoch value if greater than `1451602800` (January 1, 2016)
-TimeSTD<BR>TimeDST<a id="TimeSTD"></a><a id="TimeDST"></a>|Set policies for the beginning of daylight saving time (DST) and return back to standard time (STD)<BR>`0` = reset parameters to firmware defaults<BR>`H`,`W`,`M`,`D`,`h`,`T`<BR>   `H` = hemisphere (`0` = northern hemisphere / `1` = southern hemisphere)<BR>   `W` = week (`0` = last week of month, `1..4` = first .. fourth)<BR>   `M` = month (`1..12`)<BR>   `D` = day of week (`1..7` `1` = sunday `7` = saturday)<BR>   `h` = hour (`0..23`)<BR>   `T` = timezone (`-780..780`) (offset from UTC in **MINUTES** - 780min/60min=13hrs)<BR>_Example:_ `TIMEDST 1,1,10,1,2,660`
+TimeSTD<BR>TimeDST<a id="TimeSTD"></a><a id="TimeDST"></a>|**5.14.0**<BR>Set policies for the beginning of daylight saving time (DST) and return back to standard time (STD)<BR>`0` = reset parameters to firmware defaults<BR>`H`,`W`,`M`,`D`,`h`,`T`<BR>   `H` = hemisphere (`0` = northern hemisphere / `1` = southern hemisphere)<BR>   `W` = week (`0` = last week of month, `1..4` = first .. fourth)<BR>   `M` = month (`1..12`)<BR>   `D` = day of week (`1..7` `1` = sunday `7` = saturday)<BR>   `h` = hour (`0..23`)<BR>   `T` = timezone (`-780..780`) (offset from UTC in **MINUTES** - 780min/60min=13hrs)<BR>_Example:_ `TIMEDST 1,1,10,1,2,660`
 Timezone<a id="Timezone"></a>|**1.0.5**<BR>`-13..13` = set timezone offset from UTC in **HOURS**<BR>`99` = use timezone configured with `TimeDST` and `TimeSTD`
 TuyaMCU<a id="TuyaMCU"></a>|**6.6.0.10**<BR> ` ` = show current TuyaMCU FunctionId and DpId mapping<BR> `<functionId>,<dpId>` = Set TuyaMCU FunctionId and DpId mapping<BR> Details for FunctionId and DpId [here](https://github.com/arendst/Sonoff-Tasmota/wiki/TuyaMCU)
 Upgrade<a id="Upgrade"></a>|**1.0.5**<BR>`1` = download firmware from `OtaUrl` and restart<BR>**5.2.3**<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version
@@ -195,7 +195,7 @@ ButtonTopic<a id="ButtonTopic"></a>|**3.2.2a**<BR>`<value>` = set MQTT button to
 FullTopic<a id="FullTopic"></a>|**5.0.5**<BR>`1` = reset MQTT fulltopic to firmware default (`MQTT_FULLTOPIC`) and restart<BR>`<value>` = set MQTT fulltopic (100 chars max) using optional %topic% and %prefix% and restart
 GroupTopic<a id="GroupTopic"></a>|`1` = reset MQTT group topic to firmware default (`MQTT_GRPTOPIC`) and restart<BR>`<value>` = set MQTT group topic (32 chars max) and restart
 MqttClient<a id="MqttClient"></a>|`1` = reset MQTT client to firmware config (`MQTT_CLIENT_ID`) and restart<BR>`<value>` = set MQTT client (32 chars max) and restart.<BR>You can use wildcard `%06X` to replace with last six characters of MAC address.
-MqttFingerprint<a id="MqttFingerprint"></a>|*TLS needs to be enabled in firmware for this command*<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)
+MqttFingerprint<a id="MqttFingerprint"></a>|**5.13.1**<BR>*TLS needs to be enabled in firmware for this command*<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)
 MqttHost<a id="MqttHost"></a>|**5.9.0**<BR>`0` = clear MQTT host field and allow mDNS to find MQTT host<BR>**1.0.7**<BR>`1` = reset MQTT host to firmware default (`MQTT_HOST`) and restart<BR>`<value>` = set MQTT host (32 chars max) and restart
 MqttPassword<a id="MqttPassword"></a>|`0` = clear MQTT password<BR>`1` = reset MQTT password to firmware default (`MQTT_PASS`) and restart<BR>`<value>` = set MQTT password (32 chars max) and restart
 MqttPort<a id="MqttPort"></a>|`1` = reset MQTT port to firmware default (`MQTT_PORT`) and restart<BR>`<value>` = set MQTT port between 2 and 32766 and restart
@@ -256,10 +256,10 @@ Timer1 {"Arm":1,"Mode":2,"Time":"-2:23","Window":0,"Days":"11TW11S","Repeat":1,"
 
 <a id="tb-timers">Command|Parameters
 :---|:---
-Latitude<a id="Latitude"></a>|`<value>` = set latitude
-Longitude<a id="Longitude"></a>|`<value>` = set longitude
+Latitude<a id="Latitude"></a>|**5.13.1**<BR>`<value>` = set latitude
+Longitude<a id="Longitude"></a>|**5.13.1**<BR>`<value>` = set longitude
 Timers<a id="Timers"></a>|**5.13.0**<BR>Timers control<BR>**6.2.0**<BR>`0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-Timer\<x\><a id="Timer"></a>|**5.13.0**<BR>Parameters for Timer\<x\> where x = `1..16`<BR>**6.2.0**`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](#timerJSON) with names and values of data pairs from the [table below](#timerJSON)
+Timer\<x\><a id="Timer"></a>|**5.13.0**<BR>Parameters for Timer\<x\> where x = `1..16`<BR>**6.2.0**<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](#timerJSON) with names and values of data pairs from the [table below](#timerJSON)
 
 <a id="timerJSON"></a>JSON Name|JSON Value
 :---|:---
@@ -313,8 +313,8 @@ EnergyReset<a id="EnergyReset"></a>|Show Energy Total, Yesterday and Today
 EnergyReset1<a id="EnergyReset1"></a>|**5.10.0**<BR>`0..42500` = ((p)re)set Energy Today in Wh
 EnergyReset2<a id="EnergyReset2"></a>|**5.10.0**<BR>`0..42500` = ((p)re)set Energy Yesterday in Wh
 EnergyReset3<a id="EnergyReset3"></a>|**5.10.0**<BR>`0..42500000` = ((p)re)set Energy Total in Wh
-FreqRes<a id="FreqRes"></a>|Frequency sensor resolution<BR>`0..3` = maximum number of decimal places
-FrequencySet<a id="FrequencySet"></a>|`<value>` = [calibrate](power-monitoring-calibration) frequency to a target value in Hz
+FreqRes<a id="FreqRes"></a>|**6.2.1.3**<BR>Frequency sensor resolution<BR>`0..3` = maximum number of decimal places
+FrequencySet<a id="FrequencySet"></a>|**6.2.1.6**<BR>`<value>` = [calibrate](power-monitoring-calibration) frequency to a target value in Hz
 MaxPower<a id="MaxPower"></a>|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
 MaxPowerHold<a id="MaxPowerHold"></a>|`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
 MaxPowerWindow<a id="MaxPowerWindow"></a>|`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
@@ -415,7 +415,7 @@ SetOption13<a id="SetOption13"></a>|**5.4.0**<BR>Allow immediate action on singl
 SetOption15<a id="SetOption15"></a>|**5.9.0**<BR>Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
 SetOption16<a id="SetOption16"></a>|**5.9.0**<BR>Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 SetOption17<a id="SetOption17"></a>|Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
-SetOption18<a id="SetOption18"></a>|Set status of signal light paired with [CO<sub>2</sub> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
+SetOption18<a id="SetOption18"></a>|**5.11.0**<BR>Set status of signal light paired with [CO<sub>2</sub> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
 SetOption19<a id="SetOption19"></a>|**5.12.0**<BR>[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING*** On version 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption59)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)
 SetOption20<a id="SetOption20"></a>|**5.12.0**<BR>Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
 SetOption21<a id="SetOption21"></a>|**5.12.0**<BR>Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
