@@ -258,8 +258,8 @@ Timer1 {"Arm":1,"Mode":2,"Time":"-2:23","Window":0,"Days":"11TW11S","Repeat":1,"
 :---|:---
 Latitude<a id="Latitude"></a>|`<value>` = set latitude
 Longitude<a id="Longitude"></a>|`<value>` = set longitude
-Timers<a id="Timers"></a>|Timers control<BR> `0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](#timerJSON) with names and values of data pairs from the [table below](#timerJSON)
+Timers<a id="Timers"></a>|**5.13.0**<BR>Timers control<BR>**6.2.0**<BR>`0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
+Timer\<x\><a id="Timer"></a>|**5.13.0**Parameters for Timer\<x\> where x = `1..16`<BR>**6.2.0**`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](#timerJSON) with names and values of data pairs from the [table below](#timerJSON)
 
 <a id="timerJSON"></a>JSON Name|JSON Value
 :---|:---
