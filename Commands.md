@@ -207,7 +207,7 @@ Prefix2<a id="Prefix2"></a>|`1` = reset MQTT status prefix to firmware default (
 Prefix3<a id="Prefix3"></a>|`1` = Reset MQTT telemetry prefix to firmware default (`PUB_PREFIX2`) and restart<BR>`<value>` = set MQTT telemetry prefix (10 chars max) and restart
 Publish<a id="Publish"></a>|**5.13.0**<BR>`<topic> <payload>` = MQTT publish any topic and optional payload
 Publish2<a id="Publish2"></a>|**6.2.0**<BR>`<topic> <payload>` = MQTT publish any topic and optional payload with retain flag
-SensorRetain<a id="SensorRetain"></a>`0` = disable use of sensor MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on message `tele/%topic%/SENSOR`
+SensorRetain<a id="SensorRetain"></a>|`0` = disable use of sensor MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on message `tele/%topic%/SENSOR`
 StateText1<a id="StateText1"></a>|`<value>` = set `OFF` state text (10 chars max)
 StateText2<a id="StateText2"></a>|`<value>` = set `ON` state text (10 chars max)
 StateText3<a id="StateText3"></a>|`<value>` = set `TOGGLE` state text (10 chars max)
