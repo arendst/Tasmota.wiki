@@ -39,6 +39,7 @@ _Sorry for the horrible pics.. will replace_
 
 * Some Application-Interesting Pin Allocations
 ![Some Pin Allocation](http://www.logicmetaworks.com/robin/GIT/sonoff-tasmota/images/img-pinalloc.jpeg)
+
 *Trace for 2 (Touch-)Button Switch Kingart is confirmed works well with this Parameters
 
 The Power-Relay board is reasonably simple as well.  
