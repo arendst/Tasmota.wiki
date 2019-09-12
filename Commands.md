@@ -484,7 +484,8 @@ SSerialSend3<a id="SSerialSend3"></a>|**6.5.0**<BR>`<value>` = replace escape ch
 SSerialSend4<a id="SSerialSend4"></a>|`<value>` = send binary data to software serial port. Data in serial response messages is encoded as hex strings.
 SSerialSend5<a id="SSerialSend5"></a>|**6.5.0**<BR>`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
 
-### MP3 Player **6.6.0**
+### mp3-player 
+**6.6.0**
 
 The MP3 Player driver is based on the one from DFRobot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the identical Serial Control Command structure can be used.
 
@@ -566,7 +567,8 @@ DisplayFont<a id="DisplayFont"></a>|Specify the current font<BR>`0` use classic 
 DisplayWidth<a id="DisplayWidth"></a>|**6.6.0.2**<BR>Specify the display width in pixels *(SSD1306 only)*
 DisplayHeight<a id="DisplayHeight"></a>|**6.6.0.2**<BR>Specify the display height in pixels *(SSD1306 only)*
 
-### [Stepper Motors](A4988-Stepper-Motor-Controller) **6.6.0.12**
+### [Stepper Motors](A4988-Stepper-Motor-Controller) 
+**6.6.0.12**
 
 <a id="tb-stepperMotors">Command|Parameters
 |:--- |:---
