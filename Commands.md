@@ -470,19 +470,19 @@ Expect possible communication errors when additional sensors are configured.
 
 <a id="tb-serial">Command|Parameters
 :---|:---
-Baudrate<a id="Baudrate"></a>|`1` = set hardware serial bridge to default baud rate of 115200 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 300. The maximum baud rate possible is 19,660,500.
-SBaudrate<a id="SBaudrate"></a>|`1` = set software serial bridge to default baud rate of 9600 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 300. The maximum baud rate possible is 19,660,500.
-SerialDelimiter<a id="SerialDelimiter"></a>|`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character<a> </a>`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter
-SerialSend<a id="SerialSend"></a>|`<value>` = disable serial logging and send text to serial port ending with `\n`
+Baudrate<a id="Baudrate"></a>|**5.13.0**<BR>`1` = set hardware serial bridge to default baud rate of 115200 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 300. The maximum baud rate possible is 19,660,500.
+SBaudrate<a id="SBaudrate"></a>|**5.13.0**`1` = set software serial bridge to default baud rate of 9600 bps<BR>`<value>` = set baud rate. The set rate will be a multiple of 300. The maximum baud rate possible is 19,660,500.
+SerialDelimiter<a id="SerialDelimiter"></a>|**5.13.0**`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character<a> </a>`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter
+SerialSend<a id="SerialSend"></a>|**5.13.0**`<value>` = disable serial logging and send text to serial port ending with `\n`
 SerialSend2<a id="SerialSend2"></a>|`<value>` = disable serial logging and send text to serial port
-SerialSend3<a id="SerialSend3"></a>|`<value>` = disable serial logging, replace escape characters and send text to serial port
-SerialSend4<a id="SerialSend4"></a>|`<value>` = disable serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
-SerialSend5<a id="SerialSend5"></a>|`<value>` = disable serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
-SSerialSend<a id="SSerialSend"></a>|`<value>` = send text to software serial port ending with `\n`
+SerialSend3<a id="SerialSend3"></a>|**6.5.0**<BR>`<value>` = disable serial logging, replace escape characters and send text to serial port
+SerialSend4<a id="SerialSend4"></a>|**6.2.0**<BR>`<value>` = disable serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
+SerialSend5<a id="SerialSend5"></a>|**6.3.0**<BR>`<value>` = disable serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
+SSerialSend<a id="SSerialSend"></a>|**5.13.0**`<value>` = send text to software serial port ending with `\n`
 SSerialSend2<a id="SSerialSend2"></a>|`<value>` = send text to software serial port
-SSerialSend3<a id="SSerialSend3"></a>|`<value>` = replace escape characters and send text to software serial port
+SSerialSend3<a id="SSerialSend3"></a>|**6.5.0**<BR>`<value>` = replace escape characters and send text to software serial port
 SSerialSend4<a id="SSerialSend4"></a>|`<value>` = send binary data to software serial port. Data in serial response messages is encoded as hex strings.
-SSerialSend5<a id="SSerialSend5"></a>|`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
+SSerialSend5<a id="SSerialSend5"></a>|**6.5.0**<BR>`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
 
 ### MP3 Player
 
