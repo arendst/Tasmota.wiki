@@ -96,7 +96,7 @@ with the '=' char at the beginning of a line you may do some special decoding
 - `=m` perform arithmetic (`+,-,*,/`) on the metric. Use `#` before a number to designate a constant value  
   example:  
   `=m 3+4+5/#3` add result of decoder entry 3,4,5 and divided by 3 (i.e., average)  
-- `=d` calculate difference between metric values decoded at time interval  
+- `=d` calculate difference between metric values decoded at time intervals  
   example:  
   `=d 3 10` calculate 10 second interval difference of decoder entry 3  
 - `=h` html text (up to 30 chars)  
