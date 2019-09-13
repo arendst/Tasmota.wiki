@@ -10,12 +10,12 @@ Connector | Description
 :-:|-
 DIR|Direction of rotation
 STEP|Initiate stepping
-SLP|Sleep (bridge to RST)
-RST|Reset (bridge to SLP)
 MS1|Microstep increment select
 MS2|Microstep increment select
 MS3|Microstep increment select
 EN|Enable the power supply for the motor
+SLP|Sleep (bridge to RST)
+RST|Reset (bridge to SLP)
   
 There are six corresponding GPIO [components](Components) for this Tasmota driver. These should be configured to free GPIO pins of the device using a [Template](Templates) or [Module](Modules):  
 `A4988 DIR (170)`  
