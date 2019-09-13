@@ -1,4 +1,4 @@
-This Device is based on a Tuya Wi-Fi Module. Refer to ["Tuya Dimmer and Tuya Switches"](Tuya-Dimmer-and-Tuya-Switches) for details.  
+This Device is based on a Tuya Wi-Fi Module. Refer to ["MCU Based Tuya Dimmers and Switches"](MCU-Based-Tuya-Dimmers-and-Switches) for details.  
 
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_0788.JPG)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_1946.JPG)
