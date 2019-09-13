@@ -1,3 +1,4 @@
+This Device is based on a Tuya Wi-Fi Module. Refer to ["Tuya Dimmer and Tuya Switches"](Tuya-Dimmer-and-Tuya-Switches) for details.  
 
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_0788.JPG)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_1946.JPG)
@@ -43,3 +44,9 @@ The procedure is similar to above, additionally NRST must be connected to GND du
 #### Optional configuration (recommended)
 
 [`LedState 0`](Commands#ledstate) Only use the green LED for Wi-Fi/MQTT connectivity status.  
+
+### Product Links:
+
+- [AIGLEN](https://www.aliexpress.com/item/WiFi-LED-Dimmer-Switch-220V-110V-Dimming-Panel-Switch-Connected-To-Alexa-Google-Home-Voice-Control/32859257784.html)
+- [ALLOMN](https://www.amazon.de/Lichtschalter-Fernbedienung-Timing-Funktion-%C3%9Cberlastschutz-Neutralleitung/dp/B07BKY1N9S)
+- [MakeGood](https://www.aliexpress.com/item/32663017309.html?spm=a2g0o.productlist.0.0.2cb63c95dOaB98&algo_pvid=0b6ae362-b37d-43dc-8aa2-2f26263b8d20&algo_expid=0b6ae362-b37d-43dc-8aa2-2f26263b8d20-21&btsid=bfb628ab-6c5b-4236-94f4-b57775d95fee&ws_ab_test=searchweb0_0,searchweb201602_6,searchweb201603_55)
