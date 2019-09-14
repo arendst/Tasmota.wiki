@@ -20,7 +20,7 @@ Before using Zigbee, you need to understand a few concepts. To make then simpler
 |**PanID**<BR>(Personal Area Network IDentifier)<BR>This parameter is unique in a Zigbee network. The PanId is a 16 bits integer.<BR>*Default: 0x1A63*|SSID (name of the Wifi network)|
 |**Channel**<BR>*Default: 11*|Wifi Channel|
 |**Encryption Key**<BR>128 bits encryption key.<BR>*default: 0x0D0C0A08060402000F0D0B0907050301*|Wifi password|
-|**Pairing**<BR>By default the coordinator does not accept new devices unless put in pairing mode. When in pairing mode, it will accept pairing request from any device within range.|WPS|
+|**Pairing**<BR>By default the coordinator does not accept new devices unless put in pairing mode. When in pairing mode, it will accept pairing request from any device within range.<BR>*Default: pairing disabled*|WPS|
 
 Due to memory constraints of the CC2530, you can pair only 16 devices to a coordinator ([See details](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator)).
 
