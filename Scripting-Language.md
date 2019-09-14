@@ -12,7 +12,7 @@ To use, you must compile your own firmware. Add the following compiler directive
 #endif  
 ```
 
-**Optional Features**
+### Optional Features
 
 These features are enabled by adding the following `#define` compiler directive parameters and then compiling the firmware. These parameters are explained further below in the article.
 
