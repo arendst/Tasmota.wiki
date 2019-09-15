@@ -18,7 +18,9 @@ Before using Zigbee, you need to understand a few concepts. To make then simpler
 |---|---|
 |**Zigbee coordinator**<BR>The coordinator is responsible for selecting the channel, PAN ID, security policy, and stack profile for a network. Tasmota will act as a coordinator.<BR>You can have multiple coordinators as long as they have different PanIds.|Wifi Access Point.|
 |**PanID**<BR>(Personal Area Network IDentifier)<BR>This parameter is unique in a Zigbee network. The PanId is a 16 bits integer.<BR>*Default: 0x1A63*|SSID (name of the Wifi network)|
-|**Channel**<BR>*Default: 11*|Wifi Channel|
+|**ShortAddr**<BR>Address of the device on the Zigbee network. This address is randomly assigned when the devices first connects to the coordinator. Coordinator has address 0x0000.<BR>You need to track which device has which address, there is no "Friendly Name" mechanism currently, this could be added in the future.|IP address|
+|**IEEEAddr**<BR>Device hardware address, 64 bits, it is unique per device and factory assigned.|MAC address|
+|**Channel** 11-26<BR>*Default: 11*|Wifi Channel|
 |**Encryption Key**<BR>128 bits encryption key.<BR>*default: 0x0D0C0A08060402000F0D0B0907050301*|Wifi password|
 |**Pairing**<BR>By default the coordinator does not accept new devices unless put in pairing mode. When in pairing mode, it will accept pairing request from any device within range.<BR>*Default: pairing disabled*|WPS|
 
