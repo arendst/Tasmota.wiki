@@ -43,6 +43,140 @@ I recommend to use the following:
 
 <img src="https://user-images.githubusercontent.com/49731213/64920989-ec043400-d7bd-11e9-8f5c-74ece5c4e26c.jpg" width="240">
 
+## Running Z2T
+
+Z2T is still in early phase, logging is set to verbose mode to ease any reporting or debugging. It should become less verbose in the future.
+
+Pre-requisites:
+
+- Have your CC2530 flashed with adequate firmware
+- Connect CC2530 and ESP8266
+- Compile Tasmota with `#define USE_ZIGBEE` either in `sonoff/my_user_config.h` or `sonoff/user_config_override.h`
+- Use a custom template `Module 0` with **Zigbee Tx (165)** and **Zigbee Rx (166)** assigned to the corresponding GPIOs.
+
+After the Tasmota boot, Z2T will wait for 15 seconds before initializing CC2530. This time allows for Wifi and MQTT connection (hopefully).
+
+Normal boot looks like:
+
+```
+12:48:05 MQT: tele/sonoff/Zigbee_home/INFO3 = {"RestartReason":"External System"}
+12:48:12 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":1,"message":"Booting"}}
+12:48:12 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"410000"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"4180020200020603"}
+12:48:14 ZIG: checking device configuration
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2108000F00"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"6108000155"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2102"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"61020200020603901534010200000000"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":50,"MajorRel":2,"MinorRel":6,"MaintRel":3,"Revision":20190608}}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"260483"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"6604008302631A"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"26042D"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"6604002D08CCCCCCCCCCCCCCCC"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"260484"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"660400840400080000"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"260462"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"660400621001030507090B0D0F00020406080A0C0D"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"260463"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"660400630100"}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":3,"message":"Configured, starting coordinator"}}
+12:48:14 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"25406400"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"654000"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"45C009"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2700"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"6700006FF09D19004B12000000070901208F"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":1,"AssocDevicesList":["0x8F20"]}}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250200000000"}
+12:48:15 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"650200"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"4582000000000000408F000050A0000100A00000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250500000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"650500"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"4585000000000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2400010401050000000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"640000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"24000B0401050000000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"640000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250500000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"650500"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"45850000000000020B01"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"25360200000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"653600"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"45CB00"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"45B6000000"}
+12:48:16 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":0,"message":"Started"}}
+12:48:16 ZIG: zigbee device ready, listening...
+```
+
+When you first run your CC2530, you will see additional steps to configure the device:
+
+```
+12:52:47 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":1,"message":"Booting"}}
+12:52:47 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"410000"}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"4180020200020603"}
+12:52:49 ZIG: checking device configuration
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2108000F00"}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"61080200"}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":2,"message":"Reseting configuration"}}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2605030102"}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"660500"}
+12:52:49 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"410000"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"4180020200020603"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"26058302631A"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"660500"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"26052D08CCCCCCCCCCCCCCCC"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"660500"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2605840400080000"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"660500"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2605870100"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"660500"}
+12:52:51 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2605621001030507090B0D0F00020406080A0C0D"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:51","ZigbeeZNPReceived":"660500"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2605630100"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"660500"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"210901010020FFFFFFFFFFFFFFFF5A6967426565416C6C69616E636530390000000000000000"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"610900"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"26058F0101"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"660500"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2107000F01000100"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"610709"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2109000F000155"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"610900"}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":3,"message":"Configured, starting coordinator"}}
+12:52:52 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"25406400"}
+12:52:53 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:53","ZigbeeZNPReceived":"654001"}
+12:52:53 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:53","ZigbeeZNPReceived":"45C008"}
+12:52:53 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:53","ZigbeeZNPReceived":"45C008"}
+12:52:54 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:54","ZigbeeZNPReceived":"45C008"}
+12:52:54 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:54","ZigbeeZNPReceived":"45C008"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"45C009"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2700"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"6700006FF09D19004B12000000070900"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":0}}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250200000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"650200"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"4582000000000000408F000050A0000100A00000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250500000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"650500"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"4585000000000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"2400010401050000000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"640000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"24000B0401050000000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"640000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"250500000000"}
+12:52:55 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"650500"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"45850000000000020B01"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeZNPSent":"25360200000000"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"653600"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"45CB00"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"45B6000000"}
+12:52:56 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"code":0,"message":"Started"}}
+12:52:56 ZIG: zigbee device ready, listening...
+```
+
+You can also force a complete reconfiguration of your CC2530 with the following command, and reboot:
+
+```ZigbeeZNPSend 2112000F0100```
+
 ## Hardware preparation
 
 Z2T requires a TI CC2530 based boards, flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk).
