@@ -42,3 +42,103 @@ More specifically, it requires `Z-Stack_Home_1.2`, Type `Default` (not `Source R
 |**[CC2530 with external antenna](https://www.aliexpress.com/item/33007098493.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906209-c0ad1680-d6e3-11e9-8703-71ea36c5be72.jpg" width="240"><BR>or<BR><img src="https://user-images.githubusercontent.com/49731213/64913622-eec24300-d743-11e9-9416-0b19a4cbc3c4.jpg" width="240">|Better range.|
 |**[CC2530 with external antenna and CC2591 RF frontend](https://www.aliexpress.com/item/4000118023903.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906219-f0f4b500-d6e3-11e9-8cd0-e135af531718.jpg" width="240">|Best range.<BR>Please note you need a specific firmware for CC2591 frontend.|
 
+## How to Flash CC2530
+
+There are many tutorials on how to flash a CC2530, they usually require you to buy a [CC_DEBUGGER](https://fr.aliexpress.com/item/32869263224.html). You can use an ESP8266 to flash the CC2530, so you don't need to buy a CC_DEBUGGER.
+
+Flashing with a Wemos D1 Mini or equivalent is well described in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html), using `CCLib`.
+
+To simplify the process, here is a ready to use fork of CCLib: [https://github.com/s-hadinger/CCLib](https://github.com/s-hadinger/CCLib)
+
+For the flashing process, you need to configure and connect 4 GPIO:
+
+
+- `GPIO4` connected to `CC_DC` aka `P2_2` or `Debug Clock`
+- `GPIO5` connected to `CC_RST`
+- `GPIO12`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
+- `GPIO14`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
+
+Note: `GPIO12` and `GPIO14` are shorted, this is normal!
+
+> Initially CCLib was meant to use 5V Arduino devices and required a level shifter with resistors. When using ESP8266, you can just short both pins. (there should be a way to save a GPIO by patching CCLib, I just don't have time to look at it)
+
+
+For convenience, ready to use firmwares are provided, just unzip them and select the right one: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
+
+Make sure you have Python 2.7 installed and install pyserial 3.0.1: `pip install pyserial==3.0.1`
+
+Before flashing, check the connectivity:
+
+```python Python/cc_info.py -p <serial_port>```
+
+Example of result:
+
+```
+INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+
+Chip information:
+      Chip ID : 0xa524
+   Flash size : 16 Kb
+    Page size : 2 Kb
+    SRAM size : 1 Kb
+          USB : No
+
+Device information:
+ IEEE Address : 000000000000
+           PC : 0000
+
+Debug status:
+ [ ] CHIP_ERASE_BUSY
+ [ ] PCON_IDLE
+ [X] CPU_HALTED
+ [ ] PM_ACTIVE
+ [ ] HALT_STATUS
+ [X] DEBUG_LOCKED
+ [X] OSCILLATOR_STABLE
+ [ ] STACK_OVERFLOW
+
+Debug config:
+ [ ] SOFT_POWER_MODE
+ [ ] TIMERS_OFF
+ [ ] DMA_PAUSE
+ [ ] TIMER_SUSPEND
+```
+
+To flash the firmware, use the following command: (flashing takes \~1 hours)
+
+```python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex```
+
+```
+INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+
+Chip information:
+      Chip ID : 0xa524
+   Flash size : 256 Kb
+    Page size : 2 Kb
+    SRAM size : 8 Kb
+          USB : No
+Sections in Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex:
+
+ Addr.    Size
+-------- -------------
+ 0x0000   8176 B 
+ 0x1ff6   10 B 
+ 0x3fff0   1 B 
+ 0x2000   239616 B 
+
+This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
+
+Flashing:
+ - Chip erase...
+ - Flashing 4 memory blocks...
+ -> 0x0000 : 8176 bytes 
+    Progress 100%... OK
+ -> 0x1ff6 : 10 bytes 
+    Progress 100%... OK
+ -> 0x3fff0 : 1 bytes 
+    Progress 100%... OK
+ -> 0x2000 : 239616 bytes 
+    Progress 100%... OK
+
+Completed
+```
