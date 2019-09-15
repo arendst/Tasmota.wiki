@@ -12,7 +12,7 @@ Z2T is a lightweight Zigbee solution running on an ESP82xx Wi-Fi chip. Hence it 
 
 ## Zigbee primer
 
-Before using Zigbee, you need to understand a few concepts. To make it simpler, I tried to compare them to their Wi-Fi equivalent (or sort of).
+Before using Zigbee, you need to understand a few concepts. Here is a simplified comparison to the Wi-Fi equivalent (sort of).
 
 |Zigbee concept|Wi-Fi equivalent|
 |---|---|
