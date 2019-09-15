@@ -222,6 +222,35 @@ Example, [Xiamoi Lumi Weather](https://www.aliexpress.com/item/32876734250.html)
 <img src="https://user-images.githubusercontent.com/49731213/64921315-3a1b3680-d7c2-11e9-94a1-32e6ac6d4e72.jpg"  width="140">
 
 
+First put Tasmota into Pairing Mode with `ZigbeePermitJoin` command above. Press 5 seconds on the Lumi Weather button to do the pairing. You will see message as follows:
+
+This device publishes sensor values roughly every hour or when a change occurs. You can also force an update pressing the device's button. It sends two kinds of message, either 3x standard Zigbee messages, or a single proprietary message containing all sensor values.
+
+Examples:
+
+```
+MQT: tele/sonoff/Zigbee_home/RESULT = {"0x8F20":{"Humidity":23.47}}
+MQT: tele/sonoff/Zigbee_home/RESULT = {"0x8F20":{"Temperature":59.85}}
+MQT: tele/sonoff/Zigbee_home/RESULT = {"0x8F20":{"Pressure":1005,"PressureUnit":"hPa"}}
+MQT: tele/sonoff/Zigbee_home/RESULT = {"0x8F20":{"Temperature":23.47,"Humidity":58.97,"Pressure":1005.8,"PressureUnit":"hPa","Voltage":3.005,"Battery":100}}
+MQT: tele/sonoff/Zigbee_home/RESULT = {"0x8F20":{"ModelId":"lumi.weather"}}
+```
+
+`"0x8F20"` is the ShortAddress of the sensor.
+
+Here are the supported values:
+
+
+|Field name|Value|
+|---|---|
+|`Humidity`|Humidity in percentage (float)|
+|`Pressure` and `PressureUnit`|Atmospheric pressure (float) and unit (string)<BR>Currently only `hPa` (aka mbar) is supported|
+|`Temperature`|Temperature in Celsius (float)|
+|`Voltage`|Battery voltage (float)|
+|`Battery`|Battery charge in percentage (integer)|
+|`ModelId`|Model name of the Zigbee device (string)<BR>Ex: `lumi.weather`|
+
+
 
 ## Hardware preparation
 
