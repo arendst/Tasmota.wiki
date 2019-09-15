@@ -30,7 +30,7 @@ There is an alternative firmware allowing for Zigbee routers to create a mesh ne
 
 Z2T requires a TI CC2530 based boards, flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk).
 
-**You don't need to buy a CC_DEBUGGER** (usually ~$20). See below to see how to flash CC2530 with ESP8266
+**You don't need to buy a CC_DEBUGGER** (usually ~$10). See below to see how to flash CC2530 with ESP8266
 
 **You cannot use any CC2531 based device with Tasmota**, CC2531 only supports USB communication and not Serial.
 
