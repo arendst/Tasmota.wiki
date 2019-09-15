@@ -30,6 +30,8 @@ There is an alternative firmware allowing for Zigbee routers to create a mesh ne
 
 Z2T requires a TI CC2530 based boards, flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk).
 
+**You cannot use any CC2531 based device with Tasmota**, CC2531 only supports USB communication and not Serial.
+
 More specifically, it requires `Z-Stack_Home_1.2`, Type `Default` (not `Source Routing`). Latest CC2530 firmwares can be downloaded [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
 
 |Device	|Specificities|
