@@ -308,8 +308,8 @@ Debug config:
  [ ] TIMER_SUSPEND
 ```
 
-To flash the firmware, use the following command: (flashing takes \~1 hours)  
-`python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex`
+Flashing the CC2530 **takes \~1 hour**. To flash the firmware, use the following command:  
+```python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex```
 
 ```
 INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
