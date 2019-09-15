@@ -28,6 +28,21 @@ Due to memory constraints of the CC2530, you can pair only 16 devices to a coord
 
 There is an alternative firmware allowing for Zigbee routers to create a mesh network and go beyond 16 devices. This is currently not tested nor supported by Z2T. It may be added later.
 
+## Connection between ESP8266 and CC2530
+
+Connection uses 115200 baud serial connection, hence you need to configure 2 GPIOs: Zigbee TX + Zigbee RX.
+
+It is best to use Hadrware Serial (GPIO1 + GPIO3) for high speed serial. Since TasmotaSerial 2.4.x, PR #6377, software serial is reliable enough to allow any GPIO to be used.
+
+If you set up your ESP8266 as described in the flashing section, GPIO4, GPIO5, GPIO12, GPIO14 are already used.
+
+I recommend to use the following:
+
+- `GPIO13` for `Zigbee RX (166)` connected to `CC_TXD` aka `P0_3`
+- `GPIO15` for `Zigbee TX (165)` connected to `CC_RXD` aka `P0_2`
+
+<img src="https://user-images.githubusercontent.com/49731213/64920989-ec043400-d7bd-11e9-8f5c-74ece5c4e26c.jpg" width="240">
+
 ## Hardware preparation
 
 Z2T requires a TI CC2530 based boards, flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk).
