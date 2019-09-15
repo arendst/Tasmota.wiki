@@ -177,6 +177,52 @@ You can also force a complete reconfiguration of your CC2530 with the following 
 
 ```ZigbeeZNPSend 2112000F0100```
 
+
+## Using Z2T
+
+### Z2T Status
+
+How to make sure Z2T started correctly? Z2T sends several `ZigbeeStatus` to inform the MQTT host about initialization:
+
+Ex: ```{"ZigbeeStatus":{"code":1,"message":"Booting"}}```
+
+- `code` contains a numeric code about the status message
+  - `0`: initialization complete, **Z2T is running normally**
+  - `1`: booting
+  - `2`: resetting CC2530 configuration
+  - `3`: starting Zigbee coordinator
+  - `20`: disabling Permit Join
+  - `21`: allowing Permit Join for 60 seconds
+  - `22`: allowing Permit Join until next boot
+  - `50`: reporting CC2530 firmware version
+  - `51`: reporting CC2530 device information and associated devices
+  - `98`: error, unsupported CC2530 firmware
+  - `99`: general error, **Z2T was unable to start**
+- `message` (optional) a human-readble message
+- other fields depending on the reporting message (code=50 or code=51)
+
+### Permit Join
+
+By default and for security reasons, the Zigbee coordinator does not accept new devices. To allow the pairing of new devices, use one of the following commands:
+
+- `ZigbeePermitJoin 1`: enables pairing for 60 seconds
+- `ZigbeePermitJoin 99`: enables pairing until next boot
+
+Then put your device into pairing mode, usually pressing a button for more than 5 seconds.
+
+To stop pairing, use:
+
+- `ZigbeePermitJoin 0`
+
+### Reading sensors
+
+Sensors messages are published in MQTT when they are received from the Zigbee device. There is currently no debouncing nor cache, contrary to Zigbee2MQTT.
+
+Example, [Xiamoi Lumi Weather](https://www.aliexpress.com/item/32876734250.html)
+<img src="https://user-images.githubusercontent.com/49731213/64921315-3a1b3680-d7c2-11e9-94a1-32e6ac6d4e72.jpg"  width="140">
+
+
+
 ## Hardware preparation
 
 Z2T requires a TI CC2530 based boards, flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk).
