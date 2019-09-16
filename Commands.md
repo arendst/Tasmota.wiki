@@ -317,9 +317,7 @@ FrequencySet<a id="FrequencySet"></a>|**6.2.1.6**<BR>`<value>` = [calibrate](pow
 MaxPower<a id="MaxPower"></a>|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
 MaxPowerHold<a id="MaxPowerHold"></a>|`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
 MaxPowerWindow<a id="MaxPowerWindow"></a>|`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
-ModuleAddress<a id="ModuleAddress"></a>|**6.6.0.12**<BR>`Addr1{, Addr2 or ModuleAddress 3
-
-The number is the last octet of the PZEM004T serial address or the Modbus slave address on any other PZEM energy monitorinf sensor.
+ModuleAddress<a id="ModuleAddress"></a>|**6.6.0.12**<BR>Set the address of the PZEM module(s)<BR>`Addr1{, Addr2{, Addr3}}`<BR>Only specify the last octet of the PZEM-004T serial address, or the MODBUS slave address on any other PZEM energy monitoring sensor.
 PowerDelta<a id="PowerDelta"></a>|**5.13.0**<BR>`0` = disable reporting on power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
 PowerHigh<a id="PowerHigh"></a>|`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
 PowerLow<a id="PowerLow"></a>|`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
