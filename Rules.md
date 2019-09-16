@@ -15,8 +15,9 @@ Rules perform actions based on triggers (e.g., switch state change, temperature 
 ## Rule Syntax
 
 **Nested rules are not supported.**  
-
+<!---
 ["IF/ELSE/ELSEIF" and "AND/OR" support](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules:-IF-ELSE-ELSEIF-and-AND-OR-Support)
+--->
 
 Every rule needs to follow this syntax:
 
