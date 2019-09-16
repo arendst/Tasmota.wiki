@@ -1,3 +1,6 @@
+> :warning: :warning: :warning: EXPERIMENTAL :warning: :warning: :warning:  
+**This feature is still under development**
+
 By default, Both EXPRESSION and IF support is disabled. In order to enable IF support, please add these lines in `user_config_override.h`:  
 - `#define USE_EXPRESSION` // Add support for expression evaluation in rules (+3k2 code, +64 bytes mem)  
 - `#define SUPPORT_IF_STATEMENT` // Add support for IF statement in rules (+4k2 code, -332 bytes mem)  
