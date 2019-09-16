@@ -24,7 +24,8 @@ Before using Zigbee, you need to understand a few concepts. Here is a simplified
 |**Encryption Key**<BR>128-bit encryption key.<BR>*default: 0x0D0C0A08060402000F0D0B0907050301*|Wi-Fi password|
 |**Pairing**<BR>By default the coordinator does not accept new devices unless put in pairing mode. When in pairing mode, it will accept pairing requests from any device within range.<BR>*Default: pairing disabled*|WPS|
 
-Due to memory constraints of the CC2530, you can only pair 16 devices to a coordinator ([See details](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator)).
+Due to memory constraints of the CC2530, you can only pair 16 devices to a coordinator ([See details](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator)). **You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
+
 
 There is an alternative firmware allowing for Zigbee routers to create a mesh network and go beyond 16 devices. This is currently not tested nor supported by Z2T. It may be added later.
 
@@ -207,7 +208,7 @@ To stop pairing, use:
 - `ZigbeePermitJoin 0`
 
 ### Reading sensors
-Sensor messages are published in MQTT when they are received from the Zigbee device. Unlike Zigbee2MQTT, there is currently no debouncing nor caching.
+Sensor messages are published via MQTT when they are received from the Zigbee device. Unlike Zigbee2MQTT, there is currently no debouncing nor caching.
 
 Example: [Xiamoi Lumi Weather](https://www.aliexpress.com/item/32876734250.html)
 <img src="https://user-images.githubusercontent.com/49731213/64921315-3a1b3680-d7c2-11e9-94a1-32e6ac6d4e72.jpg"  width="140">
@@ -228,11 +229,12 @@ MQT: tele/<topic>/RESULT = {"0x8F20":{"ModelId":"lumi.weather"}}
 ```
 `0x8F20` is the ShortAddress of the sensor.  
 
-Supported values:
+Supported values:  
+
 |Field name|Value|
 |---|---|
 |`Humidity`|Humidity in percentage (float)|
-|`Pressure` and `PressureUnit`|Atmospheric pressure (float) and unit (string)<BR>Currently only `hPa` (a.k.a mbar) is supported|
+|`Pressure` and `PressureUnit`|Atmospheric pressure (float) and unit (string)<BR>Currently only `hPa` (A.K.A. mbar) is supported|
 |`Temperature`|Temperature in Celsius (float)|
 |`Voltage`|Battery voltage (float)|
 |`Battery`|Battery charge in percentage (integer)|
@@ -241,7 +243,7 @@ Supported values:
 ## Hardware preparation
 **You don't need to buy a CC_DEBUGGER** (usually ~$10). See below for instructions on flashing the CC2530 using a ESP8266.  
 
-**You cannot use any CC2531 based device with Tasmota** - The CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
+**You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
 
 Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). More specifically, it requires `Z-Stack_Home_1.2`, of type `Default` (not `Source Routing`). The latest CC2530 firmware files are available for download [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
 
@@ -253,9 +255,9 @@ Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen
 
 ## How to Flash the CC2530
 
-There are many tutorials on how to flash a CC2530, they usually require you to buy a [CC_DEBUGGER](https://fr.aliexpress.com/item/32869263224.html). You can use a ESP8266 to flash the CC2530 so you don't need to buy a CC_DEBUGGER. Flashing with a Wemos D1 Mini or equivalent is described in detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html), using `CCLib`.
+There are many tutorials on how to flash a CC2530. They usually require you to buy a [CC_DEBUGGER](https://fr.aliexpress.com/item/32869263224.html). You can use a ESP8266 to flash the CC2530 so you don't need to buy a CC_DEBUGGER. Flashing with a Wemos D1 Mini or equivalent and `CCLib` is described in detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).
 
-To simplify the process, a ready to use fork of CCLib is available on [https://github.com/s-hadinger/CCLib](https://github.com/s-hadinger/CCLib)
+To simplify the process, a ready to use fork of CCLib is available on [https://github.com/s-hadinger/CCLib](https://github.com/s-hadinger/CCLib).
 
 For the flashing process, you need to configure and connect 4 GPIO:  
 - `GPIO4` connected to `CC_DC` aka `P2_2` or `Debug Clock`
@@ -263,10 +265,10 @@ For the flashing process, you need to configure and connect 4 GPIO:
 - `GPIO12`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
 - `GPIO14`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
 
-Note: `GPIO12` and `GPIO14` are shorted, this is normal!  
-> Initially CCLib was meant to use 5V Arduino devices and required a level shifter with resistors. When using ESP8266, you can just short both pins.
+Note: `GPIO12` and `GPIO14` are shorted - this is normal!  
+> Initially CCLib was meant for use with 5V Arduino devices and required a level shifter with resistors. When using an ESP8266, you can short both pins.
 >
-> In the future, there should be a way to save a GPIO by patching CCLib
+> In the future, there should be a way to avoid one of these GPIO connections by patching CCLib.
 
 For convenience, ready to use firmware binaries are provided. Unzip them and select the right one: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
 
