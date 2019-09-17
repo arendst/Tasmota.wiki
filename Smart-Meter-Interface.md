@@ -21,11 +21,11 @@ This interface provides a means of specifying these definitions through [meter d
   
 ## Descriptor Syntax
 Declare a script `>B` (boot) section to inform the interface to read the meter descriptor(s)
-> `>B`
+> `>B`  
 =>[sensor53](Commands#sensor53) r
 
 Declare a script `>M` section with the number of connected meters (n = `1..5`)
-> `>M <n>`
+> `>M <n>`  
 
 ### Meter Declaration
 `+<M>,<rxGPIO>,<type>,<flag>,<parameter>,<jsonPrefix>{,<txGPIO>,<txPeriod>,<cmdTelegram>}`  
@@ -39,9 +39,10 @@ Declare a script `>M` section with the number of connected meters (n = `1..5`)
   - `e` = EBus binary coding  
   - `m` = MODBus binary coding  
   - `r` = Raw binary coding (any binary telegram)  
-- `<flag>` - counter flag  
-  - 0=without pullup  
-  - 1=with pullup   
+- `<flag>` - options flag  
+  - 0=counter without pullup  
+  - 1=counter with pullup   
+  - 16=enable median filter for that meter (not for counters)     
 - `<parameter>` - parameters according to meter type  
   - for `o,s,e,m,r`: serial baud rate  
   - for `c`:  
@@ -68,9 +69,11 @@ Each meter typically provides multiple metrics (voltage, power, humidity, etc.) 
     - `xx` means ignore value  
     - `ss` = extract this signed byte  
     - `uu` = extract this unsigned byte  
-    - `uuuu` = extract this unsigned word  
+    - `uuuu` = extract this unsigned word 
+    - `uuuuuuuu` = extract this unsigned long word  
     - `ssss` = extract this signed word  
     - `ffffffff` = extract this float value  
+    - `FFffFFff` = extract this revers float value  
     - decoding a 0/1 bit is indicated by a `@` character followed by `bx:` (x = `0..7`) extracting the corresponding bit from a byte.  
       e.g., 1,xxxx5017xxuu@b0:1,Solarpump,,Solarpump,0  
     - in the case of MODBus, `ix:` designates the index (x = `0..n`) referring to the requested block in the transmit section of the meter definition
