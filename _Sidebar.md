@@ -2,13 +2,13 @@
 [**What's New!**](What's-New)  
 [**Contributing**](Contributing)  
   
-#### Features  
+**Features**  
 [**Commands**](Commands)  
 [**Rules**](Rules)  
 [**Scripting**](Scripting-Language)  
 [**Smart Home Integrations**](Integrations)   
   
-#### Installation  
+**Installation**  
 [**Prerequisites**](Prerequisites)  
 [**Hardware Preparation**](Hardware-Preparation)  
 [**Flashing**](Flashing)  
@@ -16,7 +16,7 @@
 [**MQTT**](MQTT)  
 [**Upgrading**](Upgrading)  
 
-#### Device Configuration  
+**Device Configuration**  
 [**Templates**](Templates)  
 [**Templates Repository**](https://blakadder.github.io/templates/)  
 [**Modules**](Modules)  
@@ -29,7 +29,7 @@
 [**Lights**](Lights)<BR>
 [**Displays**](Displays)  
   
-#### Useful Topics  
+**Useful Topics**  
 [**FAQ**](FAQ)  
 [**Tutorials**](Tutorials)  
 [**Theo's Tips**](Theo's-Tasmota-Tips)  
@@ -42,11 +42,11 @@
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
   
-#### For Developers  
+**For Developers**  
 [**JSON Status Responses**](JSON-Status-Responses)  
 [**Sensor API**](Sensor-API)  
 [**Time Proportioned Output Fork**](Time-Proportioned-Output-support)  
 [**PID Control Fork**](PID-Control-with-Sonoff-Devices)  
   
-#### Cool Projects  
+**Cool Projects**  
 [**LEGO Nightstand Switch**](https://jeff.noxon.cc/2018/11/21/lego-nightstand-light-switch/)  
