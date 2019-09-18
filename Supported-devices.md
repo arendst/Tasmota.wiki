@@ -1,4 +1,4 @@
-All the devices listed come with a guide on flashing and using it with Tasmota.
+Most ESP82xx based devices are able to run Tasmota. The devices listed below come with a guide on flashing and using it with Tasmota. An additional [repository of Tasmota configuration templates](https://blakadder.github.io/templates) for a vast number of other devices is available. 
 
 - [**Sonoff 4CH**](Sonoff-4CH)<img src="https://user-images.githubusercontent.com/5904370/53279262-400ad680-370f-11e9-8449-742fbfac5908.png" align="right" />
 - [**Sonoff 4CH Pro**](Sonoff-4CH-Pro)
