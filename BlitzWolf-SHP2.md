@@ -1,5 +1,12 @@
-* Product Page: [https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html](https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html)
-or sold under this brand [gosund-sp1](https://www.gosund.store/)
+The BlitzWolf BW-SHP2, HomeCube SP1, and Teckin SP22 are basically the same device barring the branding.  
+
+:warning: :warning: :warning:  
+September 2019 - Recent versions of the Tecking SP22 have been redesigned with a Tuya Wi-Fi module based on the Realtek RTL8710BN. Since these are not ESP82xx based, Tasmota will not function on these newer version of the device.  
+:warning: :warning: :warning:
+
+Product Page:
+- [BlitzWolf BW-SHP2](https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html)
+- [Gosund-SP1](https://www.gosund.store/)
 
 ## OTA install 
 Since SHP2 is one of those Tuya based devices this OTA Tasmota installation method works just fine:
