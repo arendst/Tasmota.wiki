@@ -56,3 +56,4 @@ All the devices listed come with a guide on flashing and using it with Tasmota.
     - [**Flashing**](Wemos-D1-Mini#flashing-wemos-with-tasmota)
     - [**Configuration**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
+- [**Zemismart ZM-L02E**](https://github.com/meinanolis/Zemismart-Switch-Modification)
