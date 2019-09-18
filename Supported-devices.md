@@ -39,8 +39,8 @@ Most ESP82xx based devices are able to run Tasmota. The devices listed below com
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](Tuya-Dimmer)
-- [**OBI Socket**](https://github.com/arendst/Sonoff-Tasmota/wiki/OBI-Wifi-Socket)
-- [**OBI Socket 2**](https://github.com/arendst/Sonoff-Tasmota/wiki/OBI-Socket-2)
+- [**OBI Socket**](OBI-Wifi-Socket)
+- [**OBI Socket 2**](OBI-Socket-2)
 - [**OBI Socket IP44 (Black)**](OBI-WiFi-Socket-IP44)
 - [**Shelly 1**](shelly-1)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [**Shelly 1PM**](shelly-1PM)
