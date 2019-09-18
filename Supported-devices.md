@@ -48,6 +48,7 @@ Most ESP82xx based devices are able to run Tasmota. The devices listed below com
 - [**Shelly 2.5**](shelly-2.5)
 - [**SK03 Outdoor Smart Plug**](SK03-Outdoor-Smart-Plug)
 - [**Teckin SP10 Smart Socket**](Teckin-sp10)
+- [**Teckin SP22**](Teckin-sp22)
 - [**YTF IR Bridge**](ytf-ir-bridge)
      - [**IR Codes Remotes**](Codes-for-IR-Remotes-(for-YTF-IR-Bridge))
 - [**WT003-EU 4 AC + 4 USB Outlet Tuya Power Strip EU**](../pull/4590)
