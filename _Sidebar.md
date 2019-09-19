@@ -22,14 +22,12 @@
 [**Modules**](Modules)  
 [**Supported Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/supported-devices)  
 [**Components**](Components)  
+[**Buttons and Switches**](Buttons-and-Switches)  
+[**Status LEDs**](Status-LED)  
 [**Connecting Peripherals**](Connecting-Peripheral-Devices)
   
 **Useful Topics**  
-[**FAQ**](FAQ)  
-[**Tutorials**](Tutorials)  
-[**Theo's Tips**](Theo's-Tasmota-Tips)  
-[**Various Tips**](Tips)  
-[**Troubleshooting**](Troubleshooting)  
+[**FAQ & Tips**](FAQ)  
 [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)  
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
