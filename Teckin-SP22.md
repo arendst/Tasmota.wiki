@@ -1,4 +1,6 @@
-# Warning:
+The [BlitzWolf BW-SHP2](BlitzWolf-SHP2), HomeCube SP1, and Teckin SP22 are basically the same device barring the branding.
+
+# :warning: Warning :warning:
 
 There are at least two Versions of the SP22 out.
 
