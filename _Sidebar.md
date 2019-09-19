@@ -24,6 +24,7 @@
 [**Components**](Components)  
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Status LEDs**](Status-LED)  
+[**Lights**](Lights)  
 [**Connecting Peripherals**](Connecting-Peripheral-Devices)
   
 **Useful Topics**  
