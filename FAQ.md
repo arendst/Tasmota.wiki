@@ -16,7 +16,6 @@
  - [Cannot connect to my MQTT broker](#Cannot-connect-to-my-MQTT-broker)
  - [Frequent MQTT reconnects](#Frequent-MQTT-reconnects)
  - [What's Topic, GroupTopic and FallBack Topic](Tips#topic-grouptopic-and-fallback-topic)
-
 ### Device
  - [How do I configure this unknown device](Configuration-Procedure-for-New-Devices)
  - [Relay clicks and LED flashes at 1 second intervals](#Relay-clicks-and-LED-flashes-at-1-second-intervals)
@@ -37,6 +36,10 @@
  - [How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?](#How-do-I-invert-the-output-of-the-green-LED-on-the-Sonoff-basic-so-the-LED-is-on-when-the-relay-is-off)
  - [What is an Arduino core?](#What-is-an-Arduino-core)
  - [Configuration problems](#Configuration-problems)
+### [**Tutorials**](Tutorials)  
+### [**Theo's Tips**](Theo's-Tasmota-Tips)  
+### [**Various Tips**](Tips)  
+### [**Troubleshooting**](Troubleshooting)  
 
 ### [I cannot find an answer to my problem here](#I-cannot-find-an-answer-here)
 
