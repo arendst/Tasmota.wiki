@@ -12,7 +12,8 @@
 - [**BME280 (BMP085, BMP180, BMP280, BME280)**](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor) Temperature, Humidity and Pressure Sensor
    - [Sonoff Basic Wiring](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [**BME680**](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor) Temperature, Humidity, Pressure and Gas Sensor
-- CCS811  Gas and Air Quality sensor (I<sup>2</sup>C)
+- [**CC2530**](Zigbee) Zigbee Adapter (Serial)
+- **CCS811**  Gas and Air Quality sensor (I<sup>2</sup>C)
 - [**CHIRP**](CHIRP-soil-moisture-sensor) soil moisture sensor
 - [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
