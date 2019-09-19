@@ -216,6 +216,18 @@ Example: [Xiamoi Lumi Weather](https://www.aliexpress.com/item/32876734250.html)
 1. Put Z2T into pairing mode using the `ZigbeePermitJoin` command as described above
 2. Press the Lumi Weather button for 5 seconds to pair the devices. You will see a message as follows:  
 
+```
+20:02:26 MQT: tele/sonoff/Zigbee_home/RESULT = {"ZigbeeStatus":{"Status":30,"IEEEAddr":"00158D00036B50AE","ShortAddr":"0x8F20","PowerSource":false,"ReceiveWhenIdle":false,"Security":false}}
+```
+
+|Field name|Value|
+|---|---|
+|`Status`|`"Status"=30` indicates a device connecting or reconnecting. This is the opportunity to match IEEEAddress and short address|
+|`IEEEAddr`|Long unique address of the device, factory set. Equivalent to a MAC address, but encoded on 64 bits|
+|`ShortAddr`|Short address randomly assigned to the device on this Zigbee network, 16 bits|
+|`PowerSource`|`true`: the device connected on a power source, `false`: the device runs on battery|
+|`ReceiveWhenIdle`|`true` the device can receive commands when idle, `false` the device is not listening when idle, commands should be sent when the device reconnects|
+|`Security`|Security capability (didn't find what it means, to be completed)|
 
 This device publishes sensor values roughly every hour or when a change occurs. You can also force an update pressing the device's button. It sends two kinds of messages, either 3x standard Zigbee messages, or a single proprietary message containing all sensor values.  
 
