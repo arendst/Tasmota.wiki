@@ -1,6 +1,7 @@
 [**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)  
 [**What's New!**](What's-New)  
 [**Contributing**](Contributing)  
+[**FAQ & Tips**](FAQ)  
   
 **Features**  
 [**Commands**](Commands)  
@@ -28,7 +29,6 @@
 [**Connecting Peripherals**](Connecting-Peripheral-Devices)
   
 **Useful Topics**  
-[**FAQ & Tips**](FAQ)  
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
