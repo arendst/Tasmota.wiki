@@ -1,9 +1,5 @@
 # Troubleshooting Tools
 
-## Obtaining the IP address of a Tasmota device
-- The network name is be `<MQTT_TOPIC>-<last 4 decimal chars of MAC address>`. The default name is `sonoff-xxxx`.
-- Use the `Status 5` command
-
 ## Debugging
 ### Logs
 For debugging purposes you can use Level 4 or Level 5 logging to the `WebLog`, `SerialLog`, or remote `SysLog`.  
