@@ -29,7 +29,6 @@
   
 **Useful Topics**  
 [**FAQ & Tips**](FAQ)  
-[**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)  
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
