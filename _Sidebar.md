@@ -18,16 +18,11 @@
 
 **Device Configuration**  
 [**Templates**](Templates)  
-[**Templates Repository**](https://blakadder.github.io/templates/)  
+&nbsp;&nbsp;&nbsp;&nbsp;[**Templates Repository**](https://blakadder.github.io/templates/)  
 [**Modules**](Modules)  
 [**Supported Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/supported-devices)  
-[**TuyaMCU**](TuyaMCU)<BR>
 [**Components**](Components)  
-[**Buttons and Switches**](Buttons-and-Switches)  
-[**Status LEDs**](Status-LED)  
-[**Sensors**](Supported-Sensors)  
-[**Lights**](Lights)<BR>
-[**Displays**](Displays)  
+[**Connecting Peripherals**](Connecting-Peripheral-Devices)
   
 **Useful Topics**  
 [**FAQ**](FAQ)  
