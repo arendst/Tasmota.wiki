@@ -190,6 +190,7 @@ Ex: ```{"ZigbeeStatus":{"Status":1,"Message":"Booting"}}```
   - `20`: disabling Permit Join
   - `21`: allowing Permit Join for 60 seconds
   - `22`: allowing Permit Join until next boot
+  - `30`: Zigbee device connects or reconnects
   - `50`: reporting CC2530 firmware version
   - `51`: reporting CC2530 device information and associated devices
   - `98`: error, unsupported CC2530 firmware
