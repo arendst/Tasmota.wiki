@@ -60,7 +60,7 @@ Normal boot looks like:
 
 ```
 MQT: tele/<topic>/INFO3 = {"RestartReason":"External System"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":1,"message":"Booting"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":1,"Message":"Booting"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"410000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"4180020200020603"}
 ZIG: checking device configuration
@@ -68,7 +68,7 @@ MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2108000F00"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"6108000155"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2102"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"61020200020603901534010200000000"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":50,"MajorRel":2,"MinorRel":6,"MaintRel":3,"Revision":20190608}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":50,"MajorRel":2,"MinorRel":6,"MaintRel":3,"Revision":20190608}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"260483"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"6604008302631A"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"26042D"}
@@ -79,13 +79,13 @@ MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"260462"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"660400621001030507090B0D0F00020406080A0C0D"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"260463"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:14","ZigbeeZNPReceived":"660400630100"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":3,"message":"Configured, starting coordinator"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":3,"Message":"Configured, starting coordinator"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"25406400"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"654000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"45C009"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2700"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"6700006FF09D19004B12000000070901208F"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":1,"AssocDevicesList":["0x8F20"]}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":1,"AssocDevicesList":["0x8F20"]}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"250200000000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:15","ZigbeeZNPReceived":"650200"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"4582000000000000408F000050A0000100A00000"}
@@ -103,20 +103,20 @@ MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"25360200000000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"653600"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"45CB00"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:48:16","ZigbeeZNPReceived":"45B6000000"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":0,"message":"Started"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":0,"Message":"Started"}}
 ZIG: zigbee device ready, listening...
 ```
 
 When you first run your CC2530, you will see additional steps to configure the device:
 
 ```
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":1,"message":"Booting"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":1,"Message":"Booting"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"410000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"4180020200020603"}
 ZIG: checking device configuration
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2108000F00"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"61080200"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":2,"message":"Reseting configuration"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":2,"Message":"Reseting configuration"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2605030102"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:49","ZigbeeZNPReceived":"660500"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"410000"}
@@ -141,7 +141,7 @@ MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2107000F01000100"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"610709"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2109000F000155"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:52","ZigbeeZNPReceived":"610900"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":3,"message":"Configured, starting coordinator"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":3,"Message":"Configured, starting coordinator"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"25406400"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:53","ZigbeeZNPReceived":"654001"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:53","ZigbeeZNPReceived":"45C008"}
@@ -151,7 +151,7 @@ MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:54","ZigbeeZNPReceived":"45
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"45C009"}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"2700"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"6700006FF09D19004B12000000070900"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":0}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":51,"IEEEAddr":"00124B00199DF06F","ShortAddr":"0x0000","DeviceType":7,"DeviceState":9,"NumAssocDevices":0}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"250200000000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"650200"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:55","ZigbeeZNPReceived":"4582000000000000408F000050A0000100A00000"}
@@ -169,7 +169,7 @@ MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"25360200000000"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"653600"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"45CB00"}
 MQT: tele/<topic>/RESULT = {"Time":"2019-09-15T12:52:56","ZigbeeZNPReceived":"45B6000000"}
-MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"code":0,"message":"Started"}}
+MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":0,"Message":"Started"}}
 ZIG: zigbee device ready, listening...
 ```
 
@@ -181,8 +181,8 @@ You can also force a complete reconfiguration of your CC2530 with the following 
 ### Z2T Status
 
 YOu can inspect the log output to determine whether Z2T started correctly. Z2T sends several `ZigbeeStatus` messages to inform the MQTT host about initialization:  
-Ex: ```{"ZigbeeStatus":{"code":1,"message":"Booting"}}```
-- `code` contains a numeric code about the status message
+Ex: ```{"ZigbeeStatus":{"Status":1,"Message":"Booting"}}```
+- `Status` contains a numeric code about the status message
   - `0`: initialization complete, **Z2T is running normally**
   - `1`: booting
   - `2`: resetting CC2530 configuration
@@ -194,8 +194,8 @@ Ex: ```{"ZigbeeStatus":{"code":1,"message":"Booting"}}```
   - `51`: reporting CC2530 device information and associated devices
   - `98`: error, unsupported CC2530 firmware
   - `99`: general error, **Z2T was unable to start**
-- `message` (optional) a human-readable message
-- other fields depending on the message (code=50 or code=51)
+- `Message` (optional) a human-readable message
+- other fields depending on the message (Status=50 or Status=51)
 
 ### Permit Join
 By default, and for security reasons, the Zigbee coordinator does not automatically accept new devices. To pair new devices, use one of the following commands:  
