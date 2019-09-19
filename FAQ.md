@@ -1,3 +1,4 @@
+### [**Troubleshooting**](Troubleshooting)  
 ### Installation
  - [Cannot enter flash mode](#Cannot-enter-flash-mode)
  - [Flashing issues](#Flashing-issues)
@@ -36,10 +37,8 @@
  - [How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?](#How-do-I-invert-the-output-of-the-green-LED-on-the-Sonoff-basic-so-the-LED-is-on-when-the-relay-is-off)
  - [What is an Arduino core?](#What-is-an-Arduino-core)
  - [Configuration problems](#Configuration-problems)
+### [**Tips**](Tips)  
 ### [**Tutorials**](Tutorials)  
-### [**Theo's Tips**](Theo's-Tasmota-Tips)  
-### [**Various Tips**](Tips)  
-### [**Troubleshooting**](Troubleshooting)  
 
 ### [I cannot find an answer to my problem here](#I-cannot-find-an-answer-here)
 
