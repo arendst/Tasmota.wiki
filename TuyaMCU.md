@@ -58,31 +58,31 @@ To do that,
 3. Observe that after every 9-10 seconds you will see things like
 
 ```
-16:44:47 TYA: Heartbeat
-16:44:49 TYA: RX Packet: "55aa0107000501010001000f"
-16:44:49 TYA: FnId=0 is set for dpId=1
-16:44:49 TYA: RX Packet: "55aa01070005020100010010"
-16:44:49 TYA: FnId=0 is set for dpId=2
-16:44:49 TYA: RX Packet: "55aa01070005030100010011"
-16:44:49 TYA: FnId=0 is set for dpId=3
-16:44:49 TYA: RX Packet: "55aa01070005040100010012"
-16:44:49 TYA: FnId=0 is set for dpId=4
-16:44:49 TYA: RX Packet: "55aa0107000807020004000000001c"
-16:44:49 TYA: FnId=0 is set for dpId=7
-16:44:49 TYA: RX Packet: "55aa0107000808020004000000001d"
-16:44:49 TYA: FnId=0 is set for dpId=8
-16:44:49 TYA: RX Packet: "55aa0107000809020004000000001e"
-16:44:49 TYA: FnId=0 is set for dpId=9
-16:44:49 TYA: RX Packet: "55aa010700080a020004000000001f"
-16:44:49 TYA: FnId=0 is set for dpId=0
-16:44:49 TYA: RX Packet: "55aa0107000865020004000000007a"
-16:44:49 TYA: FnId=0 is set for dpId=101
-16:44:49 TYA: RX Packet: "55aa0107000866020004000000007b"
-16:44:49 TYA: FnId=0 is set for dpId=102
-16:44:49 TYA: RX Packet: "55aa0107000867020004000000007c"
-16:44:49 TYA: FnId=0 is set for dpId=103
-16:44:49 TYA: RX Packet: "55aa0107000868020004000009870d"
-16:44:49 TYA: FnId=0 is set for dpId=104
+TYA: Heartbeat
+TYA: RX Packet: "55aa0107000501010001000f"
+TYA: FnId=0 is set for dpId=1
+TYA: RX Packet: "55aa01070005020100010010"
+TYA: FnId=0 is set for dpId=2
+TYA: RX Packet: "55aa01070005030100010011"
+TYA: FnId=0 is set for dpId=3
+TYA: RX Packet: "55aa01070005040100010012"
+TYA: FnId=0 is set for dpId=4
+TYA: RX Packet: "55aa0107000807020004000000001c"
+TYA: FnId=0 is set for dpId=7
+TYA: RX Packet: "55aa0107000808020004000000001d"
+TYA: FnId=0 is set for dpId=8
+TYA: RX Packet: "55aa0107000809020004000000001e"
+TYA: FnId=0 is set for dpId=9
+TYA: RX Packet: "55aa010700080a020004000000001f"
+TYA: FnId=0 is set for dpId=0
+TYA: RX Packet: "55aa0107000865020004000000007a"
+TYA: FnId=0 is set for dpId=101
+TYA: RX Packet: "55aa0107000866020004000000007b"
+TYA: FnId=0 is set for dpId=102
+TYA: RX Packet: "55aa0107000867020004000000007c"
+TYA: FnId=0 is set for dpId=103
+TYA: RX Packet: "55aa0107000868020004000009870d"
+TYA: FnId=0 is set for dpId=104
 ```
 
 4. The function ids are printed as `TYA: FnId=0 is set for dpId=XXX` We will use these XXX ids in guide ahead
@@ -113,12 +113,12 @@ If not try id `3` and if even `3` doesn't work keep trying ids from all unknown 
 Once you have figured out the dimming function id, we need to find the maximum dimming range. Once dimming id is set, the logs will keep showing like
 
 ```
-16:50:55 TYA: Heartbeat
-16:50:55 TYA: RX Packet: "55aa03070005010100010011"
-16:50:55 TYA: RX Relay-1 --> MCU State: Off Current State:Off
-16:50:55 TYA: RX Packet: "55aa03070008020200040000000720"
-16:50:55 TYA: FnId=21 is set for dpId=2
-16:50:55 TYA: RX Dim State=7
+TYA: Heartbeat
+TYA: RX Packet: "55aa03070005010100010011"
+TYA: RX Relay-1 --> MCU State: Off Current State:Off
+TYA: RX Packet: "55aa03070008020200040000000720"
+TYA: FnId=21 is set for dpId=2
+TYA: RX Dim State=7
 ```
 
 Now using the hardware buttons increase the dimmer to its maximum and observe the log. The `Dim State=XXX` shows the current dimmer level reported by MCU. Once the dimmer is at max, use this number. Now we need to tell Tasmota to use this as maximum. This controlled by [SetOption43](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#Setoption43)
@@ -133,20 +133,21 @@ Some Tuya MCU devices support Power measurement support over serial. For this it
 
 Observe in console, the logs would show like
 
-```16:51:13 TYA: RX Packet: "55aa03070005010100010011"
-16:51:13 TYA: FnId=11 is set for dpId=1
-16:51:13 TYA: RX Device-1 --> MCU State: Off Current State:Off
-16:51:13 TYA: RX Packet: "55aa03070008020200040000000720"
-16:51:13 TYA: FnId=21 is set for dpId=2
-16:51:13 TYA: RX Dim State=7
-16:51:13 TYA: RX Packet: "55aa0307000803020004000000001a"
-16:51:13 TYA: FnId=0 is set for dpId=3
-16:51:13 TYA: RX Packet: "55aa0307000804020004000000251b"
-16:51:13 TYA: FnId=0 is set for dpId=4
-16:51:13 TYA: RX Packet: "55aa0307000805020004000000591c"
-16:51:13 TYA: FnId=0 is set for dpId=5
-16:51:13 TYA: RX Packet: "55aa03070008060200040000098fb5"
-16:51:13 TYA: FnId=0 is set for dpId=6
+```
+TYA: RX Packet: "55aa03070005010100010011"
+TYA: FnId=11 is set for dpId=1
+TYA: RX Device-1 --> MCU State: Off Current State:Off
+TYA: RX Packet: "55aa03070008020200040000000720"
+TYA: FnId=21 is set for dpId=2
+TYA: RX Dim State=7
+TYA: RX Packet: "55aa0307000803020004000000001a"
+TYA: FnId=0 is set for dpId=3
+TYA: RX Packet: "55aa0307000804020004000000251b"
+TYA: FnId=0 is set for dpId=4
+TYA: RX Packet: "55aa0307000805020004000000591c"
+TYA: FnId=0 is set for dpId=5
+TYA: RX Packet: "55aa03070008060200040000098fb5"
+TYA: FnId=0 is set for dpId=6
 ```
 
 In here we are interested in the 3 digits before last 2 digits for example
@@ -165,22 +166,22 @@ In here we are interested in the 3 digits before last 2 digits for example
 9. Once Power and Voltage are set the logs will start showing 
 
 ```
-16:51:13 TYA: RX Packet: "55aa03070005010100010011"
-16:51:13 TYA: FnId=11 is set for dpId=1
-16:51:13 TYA: RX Device-1 --> MCU State: Off Current State:Off
-16:51:13 TYA: RX Packet: "55aa03070008020200040000000720"
-16:51:13 TYA: FnId=21 is set for dpId=2
-16:51:13 TYA: RX Dim State=7
-16:51:13 TYA: RX Packet: "55aa0307000803020004000000001a"
-16:51:13 TYA: FnId=0 is set for dpId=3
-16:51:13 TYA: RX Packet: "55aa0307000804020004000000251b"
-16:51:13 TYA: FnId=0 is set for dpId=4
-16:51:13 TYA: RX Packet: "55aa0307000805020004000000591c"
-16:51:13 TYA: FnId=31 is set for dpId=5
-16:51:13 TYA: Rx ID=5 Active_Power=9
-16:51:13 TYA: RX Packet: "55aa03070008060200040000098fb5"
-16:51:13 TYA: FnId=33 is set for dpId=6
-16:51:13 TYA: Rx ID=6 Voltage=244.7
+TYA: RX Packet: "55aa03070005010100010011"
+TYA: FnId=11 is set for dpId=1
+TYA: RX Device-1 --> MCU State: Off Current State:Off
+TYA: RX Packet: "55aa03070008020200040000000720"
+TYA: FnId=21 is set for dpId=2
+TYA: RX Dim State=7
+TYA: RX Packet: "55aa0307000803020004000000001a"
+TYA: FnId=0 is set for dpId=3
+TYA: RX Packet: "55aa0307000804020004000000251b"
+TYA: FnId=0 is set for dpId=4
+TYA: RX Packet: "55aa0307000805020004000000591c"
+TYA: FnId=31 is set for dpId=5
+TYA: Rx ID=5 Active_Power=9
+TYA: RX Packet: "55aa03070008060200040000098fb5"
+TYA: FnId=33 is set for dpId=6
+TYA: Rx ID=6 Voltage=244.7
 ```
 
 10. To get current Id, Calculate `Current = Power / Voltage ( 9 / 244.7 ) = 0.0367`. `Multiply this by 1000 = 36.77.`
@@ -191,23 +192,23 @@ Now convert `36` to hex which is `0x24`. This is closest to `25` which is our cu
 12. Observe the logs should start showing
 
 ```
-16:51:13 TYA: RX Packet: "55aa03070005010100010011"
-16:51:13 TYA: FnId=11 is set for dpId=1
-16:51:13 TYA: RX Device-1 --> MCU State: Off Current State:Off
-16:51:13 TYA: RX Packet: "55aa03070008020200040000000720"
-16:51:13 TYA: FnId=21 is set for dpId=2
-16:51:13 TYA: RX Dim State=7
-16:51:13 TYA: RX Packet: "55aa0307000803020004000000001a"
-16:51:13 TYA: FnId=0 is set for dpId=3
-16:51:13 TYA: RX Packet: "55aa0307000804020004000000251b"
-16:51:13 TYA: FnId=32 is set for dpId=4
-16:51:13 TYA: Rx ID=4 Current=312
-16:51:13 TYA: RX Packet: "55aa0307000805020004000000591c"
-16:51:13 TYA: FnId=31 is set for dpId=5
-16:51:13 TYA: Rx ID=5 Active_Power=9
-16:51:13 TYA: RX Packet: "55aa03070008060200040000098fb5"
-16:51:13 TYA: FnId=33 is set for dpId=6
-16:51:13 TYA: Rx ID=6 Voltage=2447
+TYA: RX Packet: "55aa03070005010100010011"
+TYA: FnId=11 is set for dpId=1
+TYA: RX Device-1 --> MCU State: Off Current State:Off
+TYA: RX Packet: "55aa03070008020200040000000720"
+TYA: FnId=21 is set for dpId=2
+TYA: RX Dim State=7
+TYA: RX Packet: "55aa0307000803020004000000001a"
+TYA: FnId=0 is set for dpId=3
+TYA: RX Packet: "55aa0307000804020004000000251b"
+TYA: FnId=32 is set for dpId=4
+TYA: Rx ID=4 Current=312
+TYA: RX Packet: "55aa0307000805020004000000591c"
+TYA: FnId=31 is set for dpId=5
+TYA: Rx ID=5 Active_Power=9
+TYA: RX Packet: "55aa03070008060200040000098fb5"
+TYA: FnId=33 is set for dpId=6
+TYA: Rx ID=6 Voltage=2447
 ```
 
 13. Power and current should change on dimming high / low. Tasmota web gui should show power values now.
