@@ -1,7 +1,7 @@
 The BlitzWolf BW-SHP2, HomeCube SP1, and Teckin SP22 are basically the same device barring the branding.  
 
 :warning: :warning: :warning:  
-September 2019 - Recent versions of the Teckin SP22 have been redesigned with a Tuya Wi-Fi module based on the Realtek RTL8710BN. Since these are not ESP82xx based, Tasmota will not function on this newer version of the device.  
+September 2019 - Recent versions of the Teckin SP22 have been redesigned with a Tuya [WR2](https://docs.tuya.com/docDetail?code=K8uhkbx75kg7y) Wi-Fi module based on the Realtek RTL8710BN. Since these are not ESP82xx based, Tasmota will not function on this newer version of the device.  
 :warning: :warning: :warning:
 
 Product Page:
