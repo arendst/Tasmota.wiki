@@ -13,7 +13,7 @@ At the bottom of the lamp stand there is also a 'Reset' button, which can be pre
 
 ## Configuration
 
-Tasmota supports it directly as `Module "Mi Desk Lamp"`.
+Tasmota supports it directly as `Module "Mi Desk Lamp"`. Per default it's deactivated in the `my_user_config.h` you need to uncomment `#define ROTARY_V1` for it to appear as a module option in the UI.
 
 To configure it as `Generic`, here is the GPIO assignment:
 - GPIO02: Button (`GPIO_KEY1`)
