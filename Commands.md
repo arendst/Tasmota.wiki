@@ -308,7 +308,7 @@ CurrentHigh<a id="CurrentHigh"></a>|`0` = disable current high threshold *(defau
 CurrentLow<a id="CurrentLow"></a>|`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in milliamps
 CurrentSet<a id="CurrentSet"></a>|**5.12.0**<BR>`<value>` = [calibrate](power-monitoring-calibration) current to target value in mA
 EnergyRes<a id="EnergyRes"></a>|Energy sensor resolution<BR>`0..5` = maximum number of decimal places
-EnergyReset\<x><a id="EnergyReset"></a>|`0..42500` (for `3`, Total, upper limit is `4250000`) in Wh<BR>x = `1..5`<BR>`1` `<value>` = ((p)re)set values for Today<BR>`2` `<value>` = ((p)re)set values for Yesterday<BR>`3` `<value>` = ((p)re)set values for Total<BR>`4` `<standard>`{,`<off-peak>`} = ((p)re)set tariff period values for Totals **6.6.0.13**<BR>`5` `<standard>`{,`<off-peak>`} = ((p)re)set tariff period values for Exported **6.6.0.13**
+EnergyReset\<x><a id="EnergyReset"></a>|`0..42500` (for `3`, Total, upper limit is `4250000`) in Wh<BR>x = `1..5`<BR>`1` `<value>` = ((p)re)set values for Today<BR>`2` `<value>` = ((p)re)set values for Yesterday<BR>`3` `<value>` = ((p)re)set values for Total<BR>**6.6.0.13**<BR>`4` `<standard>`{,`<off-peak>`} = ((p)re)set tariff period values for Totals<BR>**6.6.0.13**<BR>`5` `<standard>`{,`<off-peak>`} = ((p)re)set tariff period values for Exported
 FreqRes<a id="FreqRes"></a>|**6.2.1.3**<BR>Frequency sensor resolution<BR>`0..3` = maximum number of decimal places
 FrequencySet<a id="FrequencySet"></a>|**6.2.1.6**<BR>`<value>` = [calibrate](power-monitoring-calibration) frequency to a target value in Hz
 MaxPower<a id="MaxPower"></a>|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
