@@ -308,10 +308,7 @@ CurrentHigh<a id="CurrentHigh"></a>|`0` = disable current high threshold *(defau
 CurrentLow<a id="CurrentLow"></a>|`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in milliamps
 CurrentSet<a id="CurrentSet"></a>|**5.12.0**<BR>`<value>` = [calibrate](power-monitoring-calibration) current to target value in mA
 EnergyRes<a id="EnergyRes"></a>|Energy sensor resolution<BR>`0..5` = maximum number of decimal places
-EnergyReset<a id="EnergyReset"></a>|Show Energy Total, Yesterday and Today
-EnergyReset1<a id="EnergyReset1"></a>|`0..42500` = ((p)re)set Energy Today in Wh
-EnergyReset2<a id="EnergyReset2"></a>|`0..42500` = ((p)re)set Energy Yesterday in Wh
-EnergyReset3<a id="EnergyReset3"></a>|`0..42500000` = ((p)re)set Energy Total in Wh
+EnergyReset\<x><a id="EnergyReset"></a>|`0..42500` (for `3`, Total, upper limit is `4250000`) in Wh<BR>x = `1..5`<BR>`1` `<value>` = ((p)re)set values for Today<BR>`2` `<value>` = ((p)re)set values for Yesterday<BR>`3` `<value>` = ((p)re)set values for Total<BR>`4` `<standard>`{,`<off-peak>`} = ((p)re)set values for Tariff Totals **6.6.0.13**<BR>`5` `<standard>`{,`<off-peak>`} = ((p)re)set values for Tariff Totals Produced **6.6.0.13**
 FreqRes<a id="FreqRes"></a>|**6.2.1.3**<BR>Frequency sensor resolution<BR>`0..3` = maximum number of decimal places
 FrequencySet<a id="FrequencySet"></a>|**6.2.1.6**<BR>`<value>` = [calibrate](power-monitoring-calibration) frequency to a target value in Hz
 MaxPower<a id="MaxPower"></a>|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
@@ -323,7 +320,7 @@ PowerHigh<a id="PowerHigh"></a>|`0` = disable power high threshold *(default)*<B
 PowerLow<a id="PowerLow"></a>|`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
 PowerSet<a id="PowerSet"></a>|**5.12.0**<BR>`<value>` = [calibrate](power-monitoring-calibration) power to a target value in W
 Status<a id="Status"></a>|`8` = show power usage<BR>`9` = show power thresholds
-Tariff\<x><a id="Tariff"></a>|**6.6.0.12**<BR>P1 Smart Meter tariff configuration<BR>`<hour>` = `0..23`<BR>x = `0` Disable tariff settings (_default_)<BR>x = `1` `STD,DST` Start hours (STD & DST) for off-peak tariff<BR>x = `2` `STD,DST` End hours (STD & DST) for off-peak tariff<BR>x = `9` `0/1`<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`0` = use Start/End hours also on weekends.<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`1` = use off-peak tariff all weekend.
+Tariff\<x><a id="Tariff"></a>|**6.6.0.12**<BR>P1 Smart Meter tariff configuration<BR>`<hour>` = `0..23`<BR>x = `0..2, 9`<BR>`0` Disable tariff settings (_default_)<BR>`1` `STD,DST` Start hours (STD & DST) for off-peak tariff<BR>`2` `STD,DST` End hours (STD & DST) for off-peak tariff<BR>`9` `0/1`<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`0` = use Start/End hours also on weekends.<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`1` = use off-peak tariff all weekend.
 VoltageHigh<a id="VoltageHigh"></a>|`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
 VoltageLow<a id="VoltageLow"></a>|`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
 VoltageSet<a id="VoltageSet"></a>|**5.12.0**<BR>`<value>` = [calibrate](power-monitoring-calibration) voltage to a target value in V
@@ -365,10 +362,7 @@ Speed<a id="Speed"></a>|`1..20` = set fade speed from fast `1` to very slow `20`
 Wakeup<a id="Wakeup"></a>|Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value
 WakeupDuration<a id="WakeupDuration"></a>|`1..3600` = set wake up duration in seconds
 White<a id="White"></a>|**6.4.0**<BR>`1..100` = set white channel brightness in single white channel lights (single W or RGBW lights)
-Width1<a id="Width1"></a>|`0..4` = set LED group width *(only in `Scheme 6 - 12`)*
-Width2<a id="Width2"></a>|`0..32` = set width of the seconds clock hand *(only in `Scheme 5`)*
-Width3<a id="Width3"></a>|`0..32` = set width of the minutes clock hand *(only in `Scheme 5`)*
-Width4<a id="Width4"></a>|`0..32` = set width of the hour clock hand *(only in `Scheme 5`)*
+Width\<x><a id="Width"></a>|x = `1..4`<BR>`1` - `0..4` = LED group width *([Scheme](#Scheme) `6..12` only)*<BR>`2` - `0..32` = seconds hand width *([Scheme](#Scheme) `5` only)*<BR>`3` - `0..32` = minutes hand width *([Scheme](#Scheme) `5` only)*<BR>`4` - `0..32` = hour hand width *([Scheme](#Scheme) `5` only)*
 See also|[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels<BR>[`SetOption68`](#Setoption68) - PWM Channel control
 
 ### [Sonoff RF Bridge](Sonoff-RF-Bridge-433)
