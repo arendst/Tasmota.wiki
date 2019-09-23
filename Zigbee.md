@@ -50,7 +50,7 @@ To simplify the process, a ready to use [fork of CCLib](https://github.com/s-had
 
 For the flashing process, you need four connections:  
 
-Tasmota<BR>Device|<BR>CC2530 Pin
+ESP<BR>Device|<BR>CC2530
 :--:|:--:
 <BR>GPIO4|CC_DC<BR>(A.K.A. P2_2 or Debug Clock)
 GPIO5|CC_RST
