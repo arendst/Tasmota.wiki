@@ -1,6 +1,5 @@
 # Zigbee to Tasmota (Z2T)
 
-
 > **:warning: Z2T is under construction :warning:**  
 Note: Zigbee to Tasmota is still **experimental** and changing rapidly. MQTT messages and commands may change based on feedback from users. Please do not use it for production yet.
 
@@ -24,40 +23,148 @@ Before using Zigbee, you need to understand a few concepts. Here is a simplified
 |**Encryption Key**<BR>128-bit encryption key.<BR>*default: 0x0D0C0A08060402000F0D0B0907050301*|Wi-Fi password|
 |**Pairing**<BR>By default the coordinator does not accept new devices unless put in pairing mode. When in pairing mode, it will accept pairing requests from any device within range.<BR>*Default: pairing disabled*|WPS|
 
-Due to memory constraints of the CC2530, you can only pair 16 devices to a coordinator ([See details](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator)). **You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
+## Pre-requisites:  
+1. Flash an ESP82xx with `CCLib_proxy.ino.bin`
+2. Connect the CC2530 and the ESP82xx
+3. Flash the CC2530 with adequate firmware
+4. Compile Tasmota with `#define USE_ZIGBEE` in `user_config_override.h`
+5. Flash an ESP82xx device with the firmware file from step 4
+6. Configure the Tasmota device using a custom template. Assign **`Zigbee Tx (165)`** and **`Zigbee Rx (166)`** to the corresponding GPIOs used for serial communication with the CC2530. For example:  
+  `{"NAME":"Z2T Coordinator","GPIO":[0,0,0,0,0,0,0,0,0,166,0,165,0],"FLAG":0,"BASE":18}`
 
+## Hardware preparation
+Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). More specifically, it requires `Z-Stack_Home_1.2`, of type `Default` (not `Source Routing`). The latest CC2530 firmware files are available for download [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
 
-There is an alternative firmware allowing for Zigbee routers to create a mesh network and go beyond 16 devices. This is currently not tested nor supported by Z2T. It may be added later.
+**You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
 
-## Connection between ESP8266 and CC2530
+|Device	|Notes|
+|---|---|
+|**[CC2530 with PCB antenna, DL-20](https://www.aliexpress.com/item/32904763478.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906161-0e754f00-d6e3-11e9-8947-ea77852994bf.jpg" width="240">|Compact and cheap, but with limited range.|
+|**[CC2530 with external antenna](https://www.aliexpress.com/item/33007098493.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906209-c0ad1680-d6e3-11e9-8703-71ea36c5be72.jpg" width="240"><BR>or<BR><img src="https://user-images.githubusercontent.com/49731213/64913622-eec24300-d743-11e9-9416-0b19a4cbc3c4.jpg" width="240">|Better range.|
+|**[CC2530 with external antenna and CC2591 RF front end](https://www.aliexpress.com/item/4000118023903.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906219-f0f4b500-d6e3-11e9-8cd0-e135af531718.jpg" width="240">|Best range.<BR>Please note you need a specific firmware for CC2591 frontend.|
 
+## Flashing the CC2530
+There are many tutorials on how to flash a CC2530. They usually require you to buy a [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html). You can use an ESP82xx device to flash the CC2530. **You don't need to buy a CC_DEBUGGER** (usually ~$10). Flashing with a Wemos D1 Mini or equivalent and `CCLib` is described in detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).
+
+To simplify the process, a ready to use [fork of CCLib](https://github.com/s-hadinger/CCLib) is available.
+
+For the flashing process, you need four connections:  
+
+Tasmota<BR>Device|<BR>CC2530 Pin
+:--:|:--:
+<BR>GPIO4|CC_DC<BR>(A.K.A. P2_2 or Debug Clock)
+GPIO5|CC_RST
+<BR>GPIO12|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
+<BR>GPIO14|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
+
+Note: GPIO12 and GPIO14 are shorted - this is normal!  
+> Initially CCLib was meant for use with 5V Arduino devices and required a level shifter with resistors. When using an ESP82xx, you can short both pins.
+>
+> In the future, there should be a way to avoid one of these GPIO connections by patching CCLib.
+
+For convenience, ready to use firmware binaries are provided. Unzip them and select the right one: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
+
+Make sure you have Python 2.7 installed
+Install pyserial 3.0.1: `pip install pyserial==3.0.1`
+
+Before flashing, check the connectivity:  
+`python Python/cc_info.py -p <serial_port>`  
+
+Example of result:
+```
+INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+
+Chip information:
+      Chip ID : 0xa524
+   Flash size : 16 Kb
+    Page size : 2 Kb
+    SRAM size : 1 Kb
+          USB : No
+
+Device information:
+ IEEE Address : 000000000000
+           PC : 0000
+
+Debug status:
+ [ ] CHIP_ERASE_BUSY
+ [ ] PCON_IDLE
+ [X] CPU_HALTED
+ [ ] PM_ACTIVE
+ [ ] HALT_STATUS
+ [X] DEBUG_LOCKED
+ [X] OSCILLATOR_STABLE
+ [ ] STACK_OVERFLOW
+
+Debug config:
+ [ ] SOFT_POWER_MODE
+ [ ] TIMERS_OFF
+ [ ] DMA_PAUSE
+ [ ] TIMER_SUSPEND
+```
+
+Flashing the CC2530 **takes \~1 hour**. To flash the firmware, use the following command:  
+`python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex`  
+```
+INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+
+Chip information:
+      Chip ID : 0xa524
+   Flash size : 256 Kb
+    Page size : 2 Kb
+    SRAM size : 8 Kb
+          USB : No
+Sections in Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex:
+
+ Addr.    Size
+-------- -------------
+ 0x0000   8176 B 
+ 0x1ff6   10 B 
+ 0x3fff0   1 B 
+ 0x2000   239616 B 
+
+This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
+
+Flashing:
+ - Chip erase...
+ - Flashing 4 memory blocks...
+ -> 0x0000 : 8176 bytes 
+    Progress 100%... OK
+ -> 0x1ff6 : 10 bytes 
+    Progress 100%... OK
+ -> 0x3fff0 : 1 bytes 
+    Progress 100%... OK
+ -> 0x2000 : 239616 bytes 
+    Progress 100%... OK
+
+Completed
+```
+
+## Connection between ESP82xx and CC2530
 The connection uses a 115200 baud serial connection. Hence you need to configure 2 GPIOs: `Zigbee TX` and `Zigbee RX`.
 
-It is best to use the hardware serial pins (GPIO1 & GPIO3) for high speed serial. However, TasmotaSerial version 2.4.x (PR #6377) improved the reliability of software serial. This allows any GPIO to be used.
+If you are using your ESP82xx device to flash the Zigbee adapter as described in the flashing section, GPIO4, GPIO5, GPIO12, GPIO14 are already in use. You may want to leave these connections in place in case you need to update the CC2530 firmware in the future. Otherwise, any of these GPIO can also be used.
 
-If you set up your ESP8266 as described in the flashing section, GPIO4, GPIO5, GPIO12, GPIO14 are already used.
+It is best to use the hardware serial pins (GPIO1/GPIO3 or GPIO13/GPIO15) for high speed serial. However, TasmotaSerial version 2.4.x (PR #6377) improved the reliability of software serial. This allows any GPIO to be used.
 
 Recommended connections:  
-- `GPIO13` for `Zigbee RX (166)` connected to `CC_TXD` aka `P0_3`
-- `GPIO15` for `Zigbee TX (165)` connected to `CC_RXD` aka `P0_2`
+
+Tasmota<BR>Device|Tasmota<BR>Component|<BR>CC2530 Pin
+:--:|:--:
+<BR>GPIO13|<BR>Zigbee RX (166)|CC_TXD<BR>(A.K.A. P0_3)
+<BR>GPIO15|<BR>Zigbee TX (165)|CC_RXD<BR>(A.K.A. P0_2)
 
 <img src="https://user-images.githubusercontent.com/49731213/64920989-ec043400-d7bd-11e9-8f5c-74ece5c4e26c.jpg" width="240">
 
 ## Running Z2T
+Due to memory constraints of the CC2530, you can only pair 16 devices to a coordinator ([See details](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator)). **You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
+
+There is an alternative firmware allowing for Zigbee routers to create a mesh network and go beyond 16 devices. This is currently not tested nor supported by Z2T. It may be added later.
 
 Z2T is still in its early phase. Logging is set to verbose mode to ease reporting or debugging. It should become less verbose in the future.
 
-Pre-requisites:  
-- Flash the CC2530 with adequate firmware
-- Connect the CC2530 and the ESP8266
-- Compile Tasmota with `#define USE_ZIGBEE` in `user_config_override.h`
-- Use a custom template with **`Zigbee Tx (165)`** and **`Zigbee Rx (166)`** assigned to the corresponding GPIOs.  
-  `{"NAME":"Z2T Coordinator","GPIO":[0,0,0,0,0,0,0,0,0,166,0,165,0],"FLAG":0,"BASE":18}`
-
 After the Tasmota device boots, Z2T will wait for 15 seconds before initializing the CC2530. This time allows for Wi-Fi and MQTT connection (hopefully).
 
-Normal boot looks like:
-
+Normal boot looks like:  
 ```
 MQT: tele/<topic>/INFO3 = {"RestartReason":"External System"}
 MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":1,"Message":"Booting"}}
@@ -108,7 +215,6 @@ ZIG: zigbee device ready, listening...
 ```
 
 When you first run your CC2530, you will see additional steps to configure the device:
-
 ```
 MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":1,"Message":"Booting"}}
 MQT: tele/<topic>/RESULT = {"ZigbeeZNPSent":"410000"}
@@ -180,7 +286,7 @@ You can also force a complete reconfiguration of your CC2530 with the following 
 
 ### Z2T Status
 
-YOu can inspect the log output to determine whether Z2T started correctly. Z2T sends several `ZigbeeStatus` messages to inform the MQTT host about initialization:  
+You can inspect the log output to determine whether Z2T started correctly. Z2T sends several `ZigbeeStatus` messages to inform the MQTT host about initialization:  
 Ex: ```{"ZigbeeStatus":{"Status":1,"Message":"Booting"}}```
 - `Status` contains a numeric code about the status message
   - `0`: initialization complete, **Z2T is running normally**
@@ -251,111 +357,3 @@ Supported values:
 |`Voltage`|Battery voltage (float)|
 |`Battery`|Battery charge in percentage (integer)|
 |`ModelId`|Model name of the Zigbee device (string)<BR>Ex: `lumi.weather`|
-
-## Hardware preparation
-**You don't need to buy a CC_DEBUGGER** (usually ~$10). See below for instructions on flashing the CC2530 using a ESP8266.  
-
-**You cannot use any CC2531 based device with Tasmota** - the CC2531 only supports USB communication. It does not support serial communications as required by Z2T.  
-
-Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). More specifically, it requires `Z-Stack_Home_1.2`, of type `Default` (not `Source Routing`). The latest CC2530 firmware files are available for download [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
-
-|Device	|Notes|
-|---|---|
-|**[CC2530 with PCB antenna, DL-20](https://www.aliexpress.com/item/32904763478.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906161-0e754f00-d6e3-11e9-8947-ea77852994bf.jpg" width="240">|Compact and cheap, but with limited range.|
-|**[CC2530 with external antenna](https://www.aliexpress.com/item/33007098493.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906209-c0ad1680-d6e3-11e9-8703-71ea36c5be72.jpg" width="240"><BR>or<BR><img src="https://user-images.githubusercontent.com/49731213/64913622-eec24300-d743-11e9-9416-0b19a4cbc3c4.jpg" width="240">|Better range.|
-|**[CC2530 with external antenna and CC2591 RF front end](https://www.aliexpress.com/item/4000118023903.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906219-f0f4b500-d6e3-11e9-8cd0-e135af531718.jpg" width="240">|Best range.<BR>Please note you need a specific firmware for CC2591 frontend.|
-
-## How to Flash the CC2530
-
-There are many tutorials on how to flash a CC2530. They usually require you to buy a [CC_DEBUGGER](https://fr.aliexpress.com/item/32869263224.html). You can use a ESP8266 to flash the CC2530 so you don't need to buy a CC_DEBUGGER. Flashing with a Wemos D1 Mini or equivalent and `CCLib` is described in detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).
-
-To simplify the process, a ready to use fork of CCLib is available on [https://github.com/s-hadinger/CCLib](https://github.com/s-hadinger/CCLib).
-
-For the flashing process, you need to configure and connect 4 GPIO:  
-- `GPIO4` connected to `CC_DC` aka `P2_2` or `Debug Clock`
-- `GPIO5` connected to `CC_RST`
-- `GPIO12`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
-- `GPIO14`connected to `CC_DD_I` aka `P2_1` or `Debug Data`
-
-Note: `GPIO12` and `GPIO14` are shorted - this is normal!  
-> Initially CCLib was meant for use with 5V Arduino devices and required a level shifter with resistors. When using an ESP8266, you can short both pins.
->
-> In the future, there should be a way to avoid one of these GPIO connections by patching CCLib.
-
-For convenience, ready to use firmware binaries are provided. Unzip them and select the right one: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
-
-Make sure you have Python 2.7 installed
-Install pyserial 3.0.1: `pip install pyserial==3.0.1`
-
-Before flashing, check the connectivity:  
-`python Python/cc_info.py -p <serial_port>`
-
-Example of result:
-```
-INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
-
-Chip information:
-      Chip ID : 0xa524
-   Flash size : 16 Kb
-    Page size : 2 Kb
-    SRAM size : 1 Kb
-          USB : No
-
-Device information:
- IEEE Address : 000000000000
-           PC : 0000
-
-Debug status:
- [ ] CHIP_ERASE_BUSY
- [ ] PCON_IDLE
- [X] CPU_HALTED
- [ ] PM_ACTIVE
- [ ] HALT_STATUS
- [X] DEBUG_LOCKED
- [X] OSCILLATOR_STABLE
- [ ] STACK_OVERFLOW
-
-Debug config:
- [ ] SOFT_POWER_MODE
- [ ] TIMERS_OFF
- [ ] DMA_PAUSE
- [ ] TIMER_SUSPEND
-```
-
-Flashing the CC2530 **takes \~1 hour**. To flash the firmware, use the following command:  
-```python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex```
-
-```
-INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
-
-Chip information:
-      Chip ID : 0xa524
-   Flash size : 256 Kb
-    Page size : 2 Kb
-    SRAM size : 8 Kb
-          USB : No
-Sections in Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex:
-
- Addr.    Size
--------- -------------
- 0x0000   8176 B 
- 0x1ff6   10 B 
- 0x3fff0   1 B 
- 0x2000   239616 B 
-
-This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
-
-Flashing:
- - Chip erase...
- - Flashing 4 memory blocks...
- -> 0x0000 : 8176 bytes 
-    Progress 100%... OK
- -> 0x1ff6 : 10 bytes 
-    Progress 100%... OK
- -> 0x3fff0 : 1 bytes 
-    Progress 100%... OK
- -> 0x2000 : 239616 bytes 
-    Progress 100%... OK
-
-Completed
-```
