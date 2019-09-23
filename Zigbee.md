@@ -52,10 +52,10 @@ For the flashing process, you need four connections:
 
 ESP<BR>Device|<BR>CC2530
 :--:|:--:
-<BR>GPIO4|CC_DC<BR>(A.K.A. P2_2 or Debug Clock)
+GPIO4|CC_DC<BR>(A.K.A. P2_2 or Debug Clock)
 GPIO5|CC_RST
-<BR>GPIO12|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
-<BR>GPIO14|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
+GPIO12|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
+GPIO14|CC_DD_I<BR>(A.K.A. P2_1 or Debug Data)
 
 Note: GPIO12 and GPIO14 are shorted - this is normal!  
 > Initially CCLib was meant for use with 5V Arduino devices and required a level shifter with resistors. When using an ESP82xx, you can short both pins.
@@ -148,10 +148,10 @@ It is best to use the hardware serial pins (GPIO1/GPIO3 or GPIO13/GPIO15) for hi
 
 Recommended connections:  
 
-Tasmota<BR>Device|Tasmota<BR>Component|<BR>CC2530 Pin
-:--:|:--:
-<BR>GPIO13|<BR>Zigbee RX (166)|CC_TXD<BR>(A.K.A. P0_3)
-<BR>GPIO15|<BR>Zigbee TX (165)|CC_RXD<BR>(A.K.A. P0_2)
+ESP<BR>Device|Tasmota<BR>Component|<BR>CC2530
+:--:|:--:|:--:
+GPIO13|Zigbee RX (166)|CC_TXD<BR>(A.K.A. P0_3)
+GPIO15|Zigbee TX (165)|CC_RXD<BR>(A.K.A. P0_2)
 
 <img src="https://user-images.githubusercontent.com/49731213/64920989-ec043400-d7bd-11e9-8f5c-74ece5c4e26c.jpg" width="240">
 
