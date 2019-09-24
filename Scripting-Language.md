@@ -248,7 +248,7 @@ If `#define USE_SCRIPT_SUB_COMMAND` is included in your `user_config_override.h`
 
 It is possible to "replace" internal Tasmota commands. For example, if a `#POWER1(num)` subroutine is declared, the command `POWER1` is processed in the scripter instead of in the main Tasmota code.  
 
-`=(svar)` executes a script in a string variable (dynamic or self modifying code)  
+`=(svar)` executes a routine whose name is passed as a string in a variable (dynamic or self modifying code)  
 
 **For loop** (loop count must not be less than 1)
 ```
