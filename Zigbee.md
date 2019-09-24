@@ -349,11 +349,13 @@ To stop pairing, use:
 ### Reading sensors
 Sensor messages are published via MQTT when they are received from the Zigbee device. Unlike Zigbee2MQTT, there is currently no debouncing nor caching.
 
-Example: [Xiaomi Aqara Humidity & Temperature sensor](https://www.aliexpress.com/item/32876734250.html)
+Example: [Xiaomi Aqara Sensor](https://www.aliexpress.com/item/32876734250.html)
 <img src="https://user-images.githubusercontent.com/49731213/64921315-3a1b3680-d7c2-11e9-94a1-32e6ac6d4e72.jpg"  width="140">
 
+This sensor monitors humidity, temperature, and air pressure.  Its Zigbee model ID is `lumi.weather`.
+
 1. Put Z2T into pairing mode using the `ZigbeePermitJoin` command as described above
-2. Press the Lumi Weather button for 5 seconds to pair the devices. You will see a message as follows:  
+2. Press the Xiaomi Aqara sensor's button for 5 seconds to pair the devices. You will see a message as follows:  
    ```
    MQT: tele/<topic>/RESULT = {"ZigbeeStatus":{"Status":30,"IEEEAddr":"00158D00036B50AE","ShortAddr":"0x8F20","PowerSource":false,"ReceiveWhenIdle":false,"Security":false}}
    ```
