@@ -43,7 +43,7 @@ Alternatively, you can use the ESP82xx device above to flash the CC2530 adapter(
 ## 1. Flashing the CC2530
 Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). To simplify this procedure, a ready to use [fork of the needed firmware files](https://github.com/s-hadinger/CCLib) is available. 
 
-### A. Flashing an ESP82xx Device
+### A. Flash CCLib on an ESP82xx Device
 Follow the usual ESP82xx [flashing process](Flashing) - you are just using [`CCLib_proxy.ino.bin`](https://github.com/s-hadinger/CCLib/blob/master/Bin/CCLib_proxy.ino.bin) instead of Tasmota.
 
 <BR>ESP<BR>Device|Serial<BR>Programming<BR>Adapter
@@ -161,7 +161,7 @@ Additional References:
 - [Koen Kanters](https://github.com/Koenkk) [Z-Stack CC2530 firmware files](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
 - There are many tutorials online on how to flash a CC2530 with a dedicated [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html).  
 
-## 2. Flash the ESP82xx Device with Tasmota
+## 2. Flash the ESP82xx Device with Z2T Tasmota
 Once the CC2530 flashing process completes, flash the ESP82xx device with the Z2T firmware.  
 - [Compile Tasmota](Flashing#flashing-and-compiling-from-source) with `#define USE_ZIGBEE` in `user_config_override.h`
 - Follow the usual [Tasmota flashing process](Flashing)
