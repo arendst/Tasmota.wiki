@@ -349,7 +349,7 @@ To stop pairing, use:
 ### Reading sensors
 Sensor messages are published via MQTT when they are received from the Zigbee device. Unlike Zigbee2MQTT, there is currently no debouncing nor caching.
 
-Example: [Xiamoi Lumi Weather](https://www.aliexpress.com/item/32876734250.html)
+Example: [Xiaomi Aqara Humidity & Temperature sensor](https://www.aliexpress.com/item/32876734250.html)
 <img src="https://user-images.githubusercontent.com/49731213/64921315-3a1b3680-d7c2-11e9-94a1-32e6ac6d4e72.jpg"  width="140">
 
 1. Put Z2T into pairing mode using the `ZigbeePermitJoin` command as described above
