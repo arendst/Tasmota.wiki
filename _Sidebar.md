@@ -26,13 +26,13 @@
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Connecting Peripherals**](Connecting-Peripheral-Devices)
   
 **Useful Topics**  
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
   
 **For Developers**  
