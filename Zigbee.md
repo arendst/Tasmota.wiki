@@ -41,14 +41,10 @@ Alternatively, you can use the ESP82xx device above to flash the CC2530 adapter(
 4. Configure and run Z2T
 
 ## 1. Flashing the CC2530
-Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). More specifically, it requires `Z-Stack_Home_1.2`, of type `Default` (not `Source Routing`). The latest CC2530 firmware files are available for download [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
+Z2T requires a TI CC2530 based module flashed with `Z-Stack-firmware` from [Koen Kanters](https://github.com/Koenkk). To simplify this procedure, a ready to use [fork of the needed firmware files](https://github.com/s-hadinger/CCLib) is available. 
 
-There are many tutorials on how to flash a CC2530. They usually require you to buy a [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html). You can use an ESP82xx device to flash the CC2530. **You don't need to buy a CC_DEBUGGER** (usually ~$10).  
-
-Flashing with a Wemos D1 Mini or equivalent and `CCLib` is described in detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).
-
-### A. Flashing `CCLib_proxy.ino.bin` on an ESP82xx Device
-To simplify this, a ready to use [fork of CCLib](https://github.com/s-hadinger/CCLib) is available. Follow the usual ESP82xx [flashing process](Flashing) - you are just using this firmware instead of Tasmota.
+### A. Flashing an ESP82xx Device
+Follow the usual ESP82xx [flashing process](Flashing) - you are just using [`CCLib_proxy.ino.bin`](https://github.com/s-hadinger/CCLib/blob/master/Bin/CCLib_proxy.ino.bin) instead of Tasmota.
 
 <BR>ESP<BR>Device|Serial<BR>Programming<BR>Adapter
 :--:|:--:
@@ -58,12 +54,11 @@ GPIO0|GND
 GPIO1|Rx
 GPIO3|Tx
 
-Vcc (3.3V), GND, Tx (GPIO1), and Rx (GPIO3) are connected via the USB on Wemos D1 Mini.
+Vcc (3.3V), GND, Tx (GPIO1), and Rx (GPIO3) are connected via the USB on a Wemos D1 Mini.
 
 Once the firmware upload completes, retain the serial interface connections (3.3V, GND, Tx, Rx). These will be used later for flashing the CC2530.
 
 ### B. Connect the CC2530 and the ESP82xx
-
 For the flashing process, you need the following connections:  
 
 ESP<BR>Device|<BR>CC2530
@@ -81,92 +76,98 @@ Note: GPIO12 and GPIO14 are shorted - this is normal!
 > In the future, there should be a way to avoid one of these GPIO connections by patching CCLib.
 
 ### C. Upload the firmware to the CC2530
-For convenience, ready to use firmware binaries are provided. Unzip them and select the right one: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
+The CC2530 requires `Z-Stack_Home_1.2`, of type `Default` (not `Source Routing`). For convenience, ready to use [firmware files](https://github.com/s-hadinger/CCLib/tree/master/Bin) are provided. Select the right one for your hardware: `CC2530`, `CC2530 + CC2591` or `CC2530 + CC2592`.
 
-Make sure you have Python 2.7 installed
-Install pyserial 3.0.1: `pip install pyserial==3.0.1`
+1. Ensure that you have Python 2.7 installed
+2. Install pyserial 3.0.1:  
+   `pip install pyserial==3.0.1`
+3. Check for connectivity before flashing:  
+   `python Python/cc_info.py -p <serial_port>`  
 
-Before flashing, check the connectivity:  
-`python Python/cc_info.py -p <serial_port>`  
+   Example of result:
+   ```
+   INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+   
+   Chip information:
+         Chip ID : 0xa524
+      Flash size : 16 Kb
+       Page size : 2 Kb
+       SRAM size : 1 Kb
+             USB : No
+   
+   Device information:
+    IEEE Address : 000000000000
+              PC : 0000
+   
+   Debug status:
+    [ ] CHIP_ERASE_BUSY
+    [ ] PCON_IDLE
+    [X] CPU_HALTED
+    [ ] PM_ACTIVE
+    [ ] HALT_STATUS
+    [X] DEBUG_LOCKED
+    [X] OSCILLATOR_STABLE
+    [ ] STACK_OVERFLOW
+   
+   Debug config:
+    [ ] SOFT_POWER_MODE
+    [ ] TIMERS_OFF
+    [ ] DMA_PAUSE
+    [ ] TIMER_SUSPEND
+   ```
 
-Example of result:
-```
-INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+4. Flash the firmware using the following command:  
+   _Flashing the CC2530 **takes about 1 hour**_  
 
-Chip information:
-      Chip ID : 0xa524
-   Flash size : 16 Kb
-    Page size : 2 Kb
-    SRAM size : 1 Kb
-          USB : No
+   `python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex`  
+   
+   ```
+   INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
+   
+   Chip information:
+         Chip ID : 0xa524
+      Flash size : 256 Kb
+       Page size : 2 Kb
+       SRAM size : 8 Kb
+             USB : No
+   Sections in Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex:
+   
+    Addr.    Size
+   -------- -------------
+    0x0000   8176 B 
+    0x1ff6   10 B 
+    0x3fff0   1 B 
+    0x2000   239616 B 
+   
+   This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
+   
+   Flashing:
+    - Chip erase...
+    - Flashing 4 memory blocks...
+    -> 0x0000 : 8176 bytes 
+       Progress 100%... OK
+    -> 0x1ff6 : 10 bytes 
+       Progress 100%... OK
+    -> 0x3fff0 : 1 bytes 
+       Progress 100%... OK
+    -> 0x2000 : 239616 bytes 
+       Progress 100%... OK
+   
+   Completed
+   ```
 
-Device information:
- IEEE Address : 000000000000
-           PC : 0000
-
-Debug status:
- [ ] CHIP_ERASE_BUSY
- [ ] PCON_IDLE
- [X] CPU_HALTED
- [ ] PM_ACTIVE
- [ ] HALT_STATUS
- [X] DEBUG_LOCKED
- [X] OSCILLATOR_STABLE
- [ ] STACK_OVERFLOW
-
-Debug config:
- [ ] SOFT_POWER_MODE
- [ ] TIMERS_OFF
- [ ] DMA_PAUSE
- [ ] TIMER_SUSPEND
-```
-
-To flash the firmware, use the following command:  
-`python Python/cc_write_flash.py -e -p /dev/cu.usbserial-1420 -i Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex`  
-
-Flashing the CC2530 **takes about 1 hour**.  
-```
-INFO: Found a CC2530 chip on /dev/cu.usbserial-xxxx
-
-Chip information:
-      Chip ID : 0xa524
-   Flash size : 256 Kb
-    Page size : 2 Kb
-    SRAM size : 8 Kb
-          USB : No
-Sections in Bin/CC2530_DEFAULT_20190608_CC2530ZNP-Prod.hex:
-
- Addr.    Size
--------- -------------
- 0x0000   8176 B 
- 0x1ff6   10 B 
- 0x3fff0   1 B 
- 0x2000   239616 B 
-
-This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
-
-Flashing:
- - Chip erase...
- - Flashing 4 memory blocks...
- -> 0x0000 : 8176 bytes 
-    Progress 100%... OK
- -> 0x1ff6 : 10 bytes 
-    Progress 100%... OK
- -> 0x3fff0 : 1 bytes 
-    Progress 100%... OK
- -> 0x2000 : 239616 bytes 
-    Progress 100%... OK
-
-Completed
-```
+Additional References:
+- Flashing with a Wemos D1 Mini or equivalent and `CCLib` is described in greater detail in [this blog post](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).
+- [Koen Kanters](https://github.com/Koenkk) [Z-Stack CC2530 firmware files](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default).
+- There are many tutorials online on how to flash a CC2530 with a dedicated [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html).  
 
 ## 2. Flash the ESP82xx Device with Tasmota
 Once the CC2530 flashing process completes, flash the ESP82xx device with the Z2T firmware.  
 - [Compile Tasmota](Flashing#flashing-and-compiling-from-source) with `#define USE_ZIGBEE` in `user_config_override.h`
-- Follow the usual ESP82xx [Tasmota flashing process](Flashing)
+- Follow the usual [Tasmota flashing process](Flashing)
 
 ## 3. Connect the CC2530 to the Tasmota Device
-The connection uses a 115200 baud serial connection. Hence you need to configure 2 GPIOs: `Zigbee TX` and `Zigbee RX`.
+The connection uses a 115200 baud serial connection. Hence you need to configure two GPIOs: `Zigbee TX` and `Zigbee RX`.
 
 If you are using your ESP82xx device to flash the Zigbee adapter as described in the flashing section, GPIO4, GPIO5, GPIO12, GPIO14 are already in use. You may want to leave these connections in place in case you need to update the CC2530 firmware in the future. Otherwise, any of these GPIO can also be used.
 
