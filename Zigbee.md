@@ -3,10 +3,9 @@
 > **:warning: Z2T is under construction :warning:**  
 Note: Zigbee to Tasmota is still **experimental** and changing rapidly. MQTT messages and commands may change based on feedback from users. Please do not use it for production yet.
 
-Z2T is a lightweight Zigbee solution running on an ESP82xx Wi-Fi chip. Hence it is easier to deploy in your living room or around your home. It is largely inspired from [Zigbee2mqtt](#why-another-zigbee-project) but it's a complete rewrite to make it fit on an ESP82xx with 80kB of RAM and only 1MB of flash memory.
+The purpose of Z2T is to serve as a gateway for devices connected to a Zigbee wireless network to bridge their communications over to Wi-Fi. Z2T is a lightweight Zigbee solution running on an ESP82xx Wi-Fi chip. Hence it is easier to deploy in your living room or around your home. It is largely inspired from [Zigbee2mqtt](#why-another-zigbee-project) but it's a complete rewrite to make it fit on an ESP82xx with 80kB of RAM and only 1MB of flash memory.
 
 ## Zigbee primer
-
 Before using Zigbee, you need to understand a few concepts. Here is a simplified comparison to the Wi-Fi equivalent (sort of).
 
 |Zigbee concept|Wi-Fi equivalent|
@@ -30,9 +29,9 @@ Before using Zigbee, you need to understand a few concepts. Here is a simplified
 |**[CC2530 with external antenna and CC2591 RF front end](https://www.aliexpress.com/item/4000118023903.html)**<BR><img src="https://user-images.githubusercontent.com/49731213/64906219-f0f4b500-d6e3-11e9-8cd0-e135af531718.jpg" width="240">|Best range.<BR>Please note you need a specific firmware for CC2591 frontend.|
 
 ### Wi-Fi Adapter
-Using an ESP82xx device such as a Wemos D1 Mini or a NodeMCU to flash the CC2530 (described below) is a lower cost alternative than using a single purpose [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html). This ESP82xx device can then also be used as the Wi-Fi adapter for MQTT messaging in normal operation.
+Using an ESP82xx device such as a Wemos D1 Mini or a NodeMCU to flash the CC2530 (described below) is a lower cost alternative than using a single purpose [CC_DEBUGGER](https://www.aliexpress.com/item/32869263224.html). When in normal operation, this ESP82xx device can then also serve as the Wi-Fi adapter for the Z2T messaging.
 
-Alternatively, you can use the ESP82xx device above to flash the CC2530 adapter(s) and then use a separate Tasmota device for Z2T. In normal operation, this device only needs to have two free GPIO for the serial communications with the CC2530.
+In normal operation, only two free GPIO are needed for the serial communications with the CC2530. You can use the ESP82xx device above to flash the CC2530 adapter(s) and then use any other ESP82xx device flashed with Z2T as the gateway between Zigbee and Wi-Fi.  
 
 ## Procedure  
 1. Flash the CC2530 with appropriate firmware
