@@ -47,6 +47,8 @@ Flashing the CC2530 normally requires a [CC_DEBUGGER](https://www.aliexpress.com
 
 Follow the usual ESP82xx [flashing process](Flashing) - you are just using [`CCLib_proxy.ino.bin`](https://github.com/s-hadinger/CCLib/blob/master/Bin/CCLib_proxy.ino.bin) instead of Tasmota.
 
+For Wemos D1 Mini just plug the USB port. For non USB ESP devices, connect as follows: 
+
 <BR>ESP<BR>Device|Serial<BR>Programming<BR>Adapter
 :--:|:--:
 3.3V|3.3V
