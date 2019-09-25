@@ -4,7 +4,7 @@ Tuya devices are sold under several brands - recognizable by that they are out o
 
 At this time, [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) is the preferred method of flashing Tuya modules via OTA. It is considered the more robust and foolproof process that handles more scenarios and has a higher degree of successful completion.
 
-**Tuya-Convert by default installs sonoff-basic.bin which is very limited and doesn't support all features of Tasmota. It is recommended to change to sonoff.bin using [OTA update](Upgrade)**
+**Tuya-Convert by default installs `sonoff-basic.bin` in order to have a small enough binary yet provide enough capabilities to initially configure the device. However, this firmware variant is very limited and doesn't support all of Tasmota's features. After Tuya-Convert completes successfully, it is recommended to upgrade to `sonoff.bin` via [OTA update](Upgrade)**
 
 ## Compatible devices lists:
 * [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert/wiki/Compatible-devices)
