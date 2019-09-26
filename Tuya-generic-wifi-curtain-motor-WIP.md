@@ -1,6 +1,6 @@
 The WiFi Curtain Motor was bought here http://tiny.cc/gihgdz
 
-[Tuya Serial Protocols Communication for CurtainM] can be found here if you wish to explore and implement the whole functionality.(https://github.com/arendst/Sonoff-Tasmota/files/3658412/protocol_CurtainM_20190926.pdf)
+Tuya Serial Protocols Communication for CurtainM can be found [here](https://github.com/arendst/Sonoff-Tasmota/files/3658412/protocol_CurtainM_20190926.pdf) if you wish to explore and implement the whole functionality.
 
 Don't forget to share what you have discovered and tested here in wiki :)
 
