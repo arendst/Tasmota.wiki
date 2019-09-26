@@ -40,14 +40,14 @@ backlog delay 50;SerialSend5 55aa00060005650400010276 open
 backlog delay 50;SerialSend5 55aa00060005650400010074 close
 SerialSend5 55aa00060005650400010175; stop
 
-And if you use html requests: 
-http://192.168.1.119/cm?cmnd=backlog%20delay%205%3BSerialSend5%2055aa00060005650400010276 open
-http://192.168.1.119/cm?cmnd=backlog%20delay%205%3BSerialSend5%2055aa00060005650400010074 close
-http://192.168.1.119/cm?cmnd=SerialSend5%2055aa00060005650400010175; stop
+And if you use html requests:
+http://ip/cm?cmnd=backlog%20delay%205%3BSerialSend5%2055aa00060005650400010276 open
+http://ip/cm?cmnd=backlog%20delay%205%3BSerialSend5%2055aa00060005650400010074 close
+http://ip/cm?cmnd=SerialSend5%2055aa00060005650400010175; stop
 
 Or for better reliability put delay before each stop command and stop with delay before each movement
-http://192.168.1.119/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175%3Bdelay%202%3BSerialSend5%2055aa00060005650400010276 open
-http://192.168.1.119/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175%3Bdelay%202%3BSerialSend5%2055aa00060005650400010074 close
-http://192.168.1.119/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175; stop
+http://ip/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175%3Bdelay%202%3BSerialSend5%2055aa00060005650400010276 open
+http://ip/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175%3Bdelay%202%3BSerialSend5%2055aa00060005650400010074 close
+http://ip/cm?cmnd=backlog%20delay%202%3BSerialSend5%2055aa00060005650400010175; stop
 
 
