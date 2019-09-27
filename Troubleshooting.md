@@ -4,17 +4,18 @@
 ### Logs
 For debugging purposes you can use Level 4 or Level 5 logging to the `MqttLog`, `WebLog`, `SerialLog`, or remote `SysLog`.  
 
-The default logging level for WebLog and SerialLog is 2. MqttLog and SysLog are disabled by default. It is set separately for each log destination. Log levels range from `0` to `5`. The higher the log level, the more information is logged. When troubleshooting your device its recommended to set the logggin level to `4`.  
-
-#### MQTT Logging
-These show up as MQTT messages. 
+The logging level is set separately for each log destination. Log levels range from `0` to `5`. The higher the log level, the more information is logged. When troubleshooting your device its recommended to set the logging level to `4`.  
 
 #### Web Logging
-These show up in the Web UI Console (http://deviceip/cs). 
+These show up in the Web UI Console (http://deviceip/cs). The default logging level for WebLog logging is 2.
 
 #### Serial Logging
-WARNING, never connect to serial while the device is connected to mains power. You can still collect the logs, but only when powering it via your serial connection.  
+:warning: WARNING, never connect to serial while the device is connected to mains power. You can still collect the logs, but only when powering it via your serial connection.  
+
 Some devices use the serial port to control the relays or an MCU, so serial logging might interfere with control and even switch relays or lights.  
+
+The default logging level for SerialLog logging is 2. Unless explicitly set by a command (e.g., user input in the Console, a System#Boot triggered rule), SerialLog will be disabled automatically 10 minutes after the device reboots.
+
 Through a [terminal program](https://github.com/arendst/Sonoff-Tasmota/wiki/Prerequisites#serial-terminal) set the baud rate to 115200 (19200 for Sonoff Dual), both NL & CR, and disable hardware flow control.  
 
 - Debugging the Sonoff Pow is a bit tricky as the serial interface has a **direct connection to one of the AC power lines**. The schematic below uses two optocouplers separating the AC connection on the **left** from the low voltage connection on the **right** allowing for serial control at 115200 baud and uploading of firmware up to 57600 baud while AC is connected.
@@ -24,7 +25,7 @@ Through a [terminal program](https://github.com/arendst/Sonoff-Tasmota/wiki/Prer
 If the ESP8266 crashes, it frequently dumps information about the crash out the serial port, so the process listed above to see serial logs can provide extremely useful information
 
 #### Syslog Logging
-If you have a Linux system, it is probably running [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) and you just need to configure it to listen on the network.
+If you have a Linux system, it is probably already running [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html). You just need to configure it to listen on the network. SysLog logging is disabled in Tasmota by default.
 
 On systems running rsyslog (most linux distros), edit the `/etc/rsyslog.conf` file. Adding (or uncommenting) the following lines will probably start making the logs show up in some file under `/var/log`  
 ```
@@ -34,6 +35,8 @@ $UDPServerRun 514
 
 If you do not have access to a Linux system, there are [Microsoft Windows Syslog server options](https://www.ittsystems.com/best-free-syslog-server-windows/).
 
+#### MQTT Logging
+These log messages show up as MQTT messages. MqttLog logging is disabled by default.  
 
 ## MQTT traffic
 To check the flow of MQTT traffic you can use [MQTT Explorer](https://mqtt-explorer.com/) which shows your entire MQTT traffic in an organised and structured way.
