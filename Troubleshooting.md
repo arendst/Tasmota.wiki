@@ -2,14 +2,17 @@
 
 ## Debugging
 ### Logs
-For debugging purposes you can use Level 4 or Level 5 logging to the `WebLog`, `SerialLog`, or remote `SysLog`.  
+For debugging purposes you can use Level 4 or Level 5 logging to the `MqttLog`, `WebLog`, `SerialLog`, or remote `SysLog`.  
 
-The default logging level for WebLog and SerialLog is 2. SysLog is disabled by default. It is set separately for each log destination. Log levels range from `0` to `5`. The higher the log level, the more information is logged. When troubleshooting your device its recommended to set the logggin level to `4`.  
+The default logging level for WebLog and SerialLog is 2. MqttLog and SysLog are disabled by default. It is set separately for each log destination. Log levels range from `0` to `5`. The higher the log level, the more information is logged. When troubleshooting your device its recommended to set the logggin level to `4`.  
 
-#### Web Logs
+#### MQTT Logging
+These show up as MQTT messages. 
+
+#### Web Logging
 These show up in the Web UI Console (http://deviceip/cs). 
 
-#### Serial Logs
+#### Serial Logging
 WARNING, never connect to serial while the device is connected to mains power. You can still collect the logs, but only when powering it via your serial connection.  
 Some devices use the serial port to control the relays or an MCU, so serial logging might interfere with control and even switch relays or lights.  
 Through a [terminal program](https://github.com/arendst/Sonoff-Tasmota/wiki/Prerequisites#serial-terminal) set the baud rate to 115200 (19200 for Sonoff Dual), both NL & CR, and disable hardware flow control.  
@@ -20,7 +23,7 @@ Through a [terminal program](https://github.com/arendst/Sonoff-Tasmota/wiki/Prer
 #### Crashdumps
 If the ESP8266 crashes, it frequently dumps information about the crash out the serial port, so the process listed above to see serial logs can provide extremely useful information
 
-#### Syslog
+#### Syslog Logging
 If you have a Linux system, it is probably running [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) and you just need to configure it to listen on the network.
 
 On systems running rsyslog (most linux distros), edit the `/etc/rsyslog.conf` file. Adding (or uncommenting) the following lines will probably start making the logs show up in some file under `/var/log`  
