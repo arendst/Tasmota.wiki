@@ -37,6 +37,11 @@ Solder cables to the ESP Pins
 ![ESP Pins](https://user-images.githubusercontent.com/25499089/43945384-3534d26a-9c82-11e8-8a46-95bb2a82ee65.png)
 ![soldered cables](https://user-images.githubusercontent.com/25499089/43945387-358d35c2-9c82-11e8-8031-27754090e50c.jpg)
 ### Step 3.
+:warning: :warning: :warning:  
+For version 2.3 and 2.4, see: https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1
+![shortwire during startup](https://user-images.githubusercontent.com/644662/48127131-4326a780-e283-11e8-93ef-acc7b94650d2.png).  
+:warning: :warning: :warning:  
+
 Connect serial adapter and make a shortwire between Pin IO0 and GND during startup.
 (For entering flashmode)
 RX and TX must be crossed.
