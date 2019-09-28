@@ -6,7 +6,7 @@ There are several clones of this device -- use the Teckin device:
      * To configure select Gosund SP1 v23 (55) or console command `Module 55`
 *    Gosund SP1 (Version 2.4)
      * To configure select Gosund SP1 v23 (55) or console command `Module 55`
-*    BlitzWolf SHP2 (Version 2.3)
+*    BlitzWolf SHP2 (Version 2.3 and 2.4)
 
 # Calibration 
 
