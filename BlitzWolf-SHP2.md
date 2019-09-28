@@ -10,7 +10,7 @@ Product Page:
 
 ## OTA install
 :warning: :warning: :warning:  
-October 2019 - As far as the newer firmware versions and shipments are delivered, the devices possibly won't work with this method. Try it at your own discretion.
+October 2019 - As far as the newer firmware versions and shipments are delivered, the devices possibly won't work with this method. Try it at your own discretion.  
 :warning: :warning: :warning:  
 
 Since SHP2 is one of those Tuya based devices this OTA Tasmota installation method works just fine:
