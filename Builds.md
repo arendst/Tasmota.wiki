@@ -42,7 +42,6 @@ Features that are not available in any release build have to be enabled in sourc
 | ADC_VCC           | ✓ | ✓ | ✓ | ✓ | ✓ | - | ✓ | - |
 | DS18B20           | - | - | - | - | - | - | - | - |
 | DS18x20           | - | - | ✓ | ✓ | ✓ | ✓ | ✓ | - |
-| DS18x20_LEGACY    | - | - | - | - | - | - | - | - |
 | I2C               | - | - | - | ✓ | ✓ | ✓ | ✓ | - |
 | SHT               | - | - | - | ✓ | ✓ | ✓ | ✓ | - |
 | HTU               | - | - | - | ✓ | ✓ | ✓ | ✓ | - |
