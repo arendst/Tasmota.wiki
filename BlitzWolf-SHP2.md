@@ -8,7 +8,11 @@ Product Page:
 - [BlitzWolf BW-SHP2](https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html)
 - [Gosund-SP1](https://www.gosund.store/)
 
-## OTA install 
+## OTA install
+:warning: :warning: :warning:  
+October 2019 - As far as the newer firmware versions and shipments are delivered, the devices possibly won't work with this method. Try it at your own discretion.
+:warning: :warning: :warning:  
+
 Since SHP2 is one of those Tuya based devices this OTA Tasmota installation method works just fine:
 https://github.com/ct-Open-Source/tuya-convert
 
