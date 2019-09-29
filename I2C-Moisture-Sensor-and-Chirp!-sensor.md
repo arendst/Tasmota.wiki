@@ -1,5 +1,8 @@
-Chirp is a plant watering alarm which uses capacitive sensing to measure moisture. It provides ambient and temperature readings. A "sensor mode only" version (without the chirp function) is available and is the preferred sensor variant for Tasmota.  
-See [Catnip electronics](https://www.tindie.com/stores/miceuz/) for further information.
+I2C-moisture-sensor is the sensor-only version of the original Chirp!-sensor.
+
+Chirp! is a plant watering alarm which uses capacitive sensing to measure moisture. It provides ambient light readings and will be supported in Tasmota soon, but is not the recommended version.  
+The "sensor mode only" I2C-moisture-sensor (without the chirp function) is the preferred sensor variant for Tasmota. It provides additional temperature readings.  
+See [Catnip electronics](https://www.tindie.com/stores/miceuz/), https://github.com/Miceuz/i2c-moisture-sensor and https://github.com/Miceuz/PlantWateringAlarm for further information.
 
 ### Connecting to an ESP8266
 
@@ -23,6 +26,7 @@ In the Configuration -> Configure Template page, enter the following template:
 `{"NAME":"HW-655 PZEM","GPIO":[0,0,0,0,6,5,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
   
 At boot time the driver will scan the I<sup>2</sup>C bus for CHIRP-sensors and enumerate them starting with 0. The sensor has a default I<sup>2</sup>C address of `0x20`, which can be changed within the driver so that multiple sensors are possible.  
+Keep in mind, that write access to the sensor is potentially dangerous!! Do only change the i2c-address with one connected sensor, a stable power supply and if you know, how to reflash the sensor.  
 
 ### Commands
 | Command | Description |
@@ -43,3 +47,5 @@ The driver will sync with the `TelePeriod` and start the measure cycle about 10 
 
 ### Known issues
 The sensor is relatively slow and therefore the driver will (tries to) slow down the I<sup>2</sup>C bus-speed and extend the CLOCKSTRETCHLIMIT. A long discussion about it can be found [here](https://github.com/Apollon77/I2CSoilMoistureSensor/issues/8). The problem seems to occur mostly when the sensor wakes up from sleep. That is why the implemented auto-sleep-wake function is currently deactivated in the driver. Typically when you get readings of `0` for all 3 measurements, then the I<sup>2</sup>C bus is likely "frozen". The expected result for `I2CSCAN` on the console is `{"I2CScan":"Error 4 at 0x01"}`. A restart (`Restart 1`) of Tasmota should be enough, but you may need to power cycle the device. Different ESP Cores may lead to different behaviour.  
+It is possible to flash incorrect firmware to a sensor (chirp vs non-chirp). This will very likely lead to non-sense-temperature readings.  
+Multiple sensors on one i2c-bus were tested successfully, but are not guaranteed to work due to multiple possible reasons (power, cabling, ...). Your mileage may vary.
