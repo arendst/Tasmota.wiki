@@ -41,7 +41,7 @@ Keep in mind, that write access to the sensor is potentially dangerous!! Do only
 ### Sensor readings
 The original explanation from the manufacturer can be found on this [tindie page ](https://www.tindie.com/products/miceuz/i2c-soil-moisture-sensor/).  
 
-It is important to understand, that the light sensor does not provide LUX but a relative reading (`0..65535`), where more light means a lower value!  At the moment we do use ILLUMINANCE with the incorrect unit of LUX in Tasmota in order to save memory.  
+It is important to understand, that the light sensor does not provide LUX but a relative reading (`0..65535`), where more light means a lower value!  Soon we will use DARKNESS in Tasmota.  
 
 The driver will sync with the `TelePeriod` and start the measure cycle about 10 seconds before the next telemetry message. YOu can issue a `Status 8` and any time to output that last sensor readings. 
 
