@@ -25,7 +25,6 @@
 - [**HC-SR501**](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor) PIR Motion Sensor
 - **HTU21**  Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711**  Load Cell sensor (GPIO)
-- [**I2C-Moisture-Sensor**](I2C-Moisture-Sensor-and-Chirp!-sensor) soil moisture sensor
 - **INA219**  High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
 - [**IR Remote Control**](https://github.com/altelch/SonoffIR) DIY
 - **K30, K70, S8**  CO<sub>2</sub> sensor (I<sup>2</sup>C) 
@@ -57,6 +56,7 @@
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) Humidity & Temperature Sensor
 - **SI114x**  UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
 - [**Smart Meter Interface (SML,OBIS,EBUS,MODBUS,RAW,COUNTER)**](smart-meter-interface) (Serial)
+- [**Soil Moisture Sensor**](I2C-Moisture-Sensor-and-Chirp!-sensor) (I<sup>2</sup>C)
 - **SolaX X1**  SolaX X1 inverter (Serial)
 - **SPS30**  Particulate Matter (PM) sensor (I<sup>2</sup>C)
 - **TM1638**  8 Switch, LED and 7 Segment Unit sensor (GPIO)
