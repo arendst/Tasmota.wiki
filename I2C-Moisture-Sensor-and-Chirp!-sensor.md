@@ -1,6 +1,6 @@
 I2C-moisture-sensor is the sensor-only version of the original Chirp!-sensor.
 
-Chirp! is a plant watering alarm which uses capacitive sensing to measure moisture. It provides ambient light readings and will be supported in Tasmota soon, but is not the recommended version.  
+Chirp! is a plant watering alarm which uses capacitive sensing to measure moisture. It provides ambient light readings and works in Tasmota, but is not the recommended version.  
 The "sensor mode only" I2C-moisture-sensor (without the chirp function) is the preferred sensor variant for Tasmota. It provides additional temperature readings.  
 See [Catnip electronics](https://www.tindie.com/stores/miceuz/), https://github.com/Miceuz/i2c-moisture-sensor and https://github.com/Miceuz/PlantWateringAlarm for further information.
 
@@ -41,9 +41,11 @@ Keep in mind, that write access to the sensor is potentially dangerous!! Do only
 ### Sensor readings
 The original explanation from the manufacturer can be found on this [tindie page ](https://www.tindie.com/products/miceuz/i2c-soil-moisture-sensor/).  
 
-It is important to understand, that the light sensor does not provide LUX but a relative reading (`0..65535`), where more light means a lower value!  Soon we will use DARKNESS in Tasmota.  
+It is important to understand, that the light sensor does not provide LUX but a relative reading (`0..65535`), where more light means a lower value!  The term DARKNESS is used in Tasmota.  
 
-The driver will sync with the `TelePeriod` and start the measure cycle about 10 seconds before the next telemetry message. YOu can issue a `Status 8` and any time to output that last sensor readings. 
+The driver will sync with the `TelePeriod` and start the measure cycle about 17 seconds before the next telemetry message.  
+!! ⚠️ PLEASE USE A TELEPERIOD OF 20 OR GREATER ⚠️ !!    
+You can issue a `Status 8` and any time to output that last sensor readings. 
 
 ### Known issues
 The sensor is relatively slow and therefore the driver will (tries to) slow down the I<sup>2</sup>C bus-speed and extend the CLOCKSTRETCHLIMIT. A long discussion about it can be found [here](https://github.com/Apollon77/I2CSoilMoistureSensor/issues/8). The problem seems to occur mostly when the sensor wakes up from sleep. That is why the implemented auto-sleep-wake function is currently deactivated in the driver. Typically when you get readings of `0` for all 3 measurements, then the I<sup>2</sup>C bus is likely "frozen". The expected result for `I2CSCAN` on the console is `{"I2CScan":"Error 4 at 0x01"}`. A restart (`Restart 1`) of Tasmota should be enough, but you may need to power cycle the device. Different ESP Cores may lead to different behaviour.  
