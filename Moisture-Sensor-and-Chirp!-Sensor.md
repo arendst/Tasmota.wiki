@@ -17,16 +17,16 @@ The driver is disabled by default. To use the driver for the sensor add these li
 #endif
 ```
 
-Example (Wemos Mini D1):  
-1. **BASE: Generic (18)**
-2. **GPIO4 : I2C SDA (06)**
-3. **GPIO5 : I2C SCL (05)**
+In the Configuration -> Configure Other page, enter and activate  the following template:  
+`{"NAME":"HW-655 PZEM","GPIO":[0,0,0,0,6,5,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`  
 
-In the Configuration -> Configure Template page, enter the following template:  
-`{"NAME":"HW-655 PZEM","GPIO":[0,0,0,0,6,5,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
+**BASE: Generic (18)**
+**GPIO4 : I2C SDA (06)**
+**GPIO5 : I2C SCL (05)**
   
-At boot time the driver will scan the I<sup>2</sup>C bus for CHIRP-sensors and enumerate them starting with 0. The sensor has a default I<sup>2</sup>C address of `0x20`, which can be changed within the driver so that multiple sensors are possible.  
-Keep in mind, that write access to the sensor is potentially dangerous!! Do only change the i2c-address with one connected sensor, a stable power supply and if you know, how to reflash the sensor.  
+At boot time the driver will scan the I<sup>2</sup>C bus for CHIRP moisture sensors and enumerate them starting with 0. The sensor has a default I<sup>2</sup>C address of `0x20`, which can be changed within the driver so that multiple sensors are possible.  
+
+Write access to the sensor is potentially dangerous!! Only change the I<sup>2</sup>C address while only one is sensor connected, using a stable power supply, and if you are familiar with how to flash the sensor.  
 
 ### Commands
 | Command | Description |
