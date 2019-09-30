@@ -319,7 +319,7 @@ You can see the Arduino Core Version and the Espressif SDK Version on the Tasmot
 Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
 
 * 2.3.0
-  - All Tasmota features work
+  - Not all Tasmota features work
   - Modem Sleep works to save energy (see [Energy Saving](Energy-Saving))
   - Web UI is slower
   - Low RAM Available - Not many features can be enabled at once (sensors, etc)
