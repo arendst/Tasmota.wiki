@@ -42,6 +42,7 @@
 - **PMS5003-7003**  Particle Concentration sensor (Serial)
 - [**PN532**](PN532) NFC/RFID controller
 - [**PZEM-0XX**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
+- [**PZEM-016**](PZEM016-Energy-Monitoring-Custom-Devices) Energy Monitor (RS485 to serial mod)
 - [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)  Microwave Radar Presence detection
 - [**RDM6300**](Wemos-D1-Mini-and-RDM6300) 125Khz RFID Module
 - **RX-4M50RR30SF / RX-AM8SF**  RF Sensor receiver (GPIO)
