@@ -11,6 +11,9 @@ Note the PZEM TTL output is at 5V levels. Depending on who you believe the ESP82
 On the Sonoff-Tasmota you simply need to configure the Pin A to be "PZEM016 Rx (98)" in and Pin B to be "PZEM0XX Tx (62)" 
 
 Sorry embedding the images did not work so here are the links
+
 https://www.dropbox.com/s/h7xc5z49s2076a6/pzem016-01.jpg
+
 https://www.dropbox.com/s/j26ys5ayob618vy/pzem016-02.jpg
+
 https://www.dropbox.com/s/atdph2hwng0m4j9/pzem016-03.jpg
