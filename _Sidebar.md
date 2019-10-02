@@ -2,6 +2,12 @@
 [**What's New!**](What's-New)  
 [**Contributing**](Contributing)  
 [**FAQ & Tips**](FAQ)  
+
+**Features**  	
+[**Commands**](Commands)  	
+[**Rules**](Rules)  	
+[**Scripting**](Scripting-Language)  	
+[**Smart Home Integrations**](Integrations)   	
   
 **Installation**  
 [**Prerequisites**](Prerequisites)  
