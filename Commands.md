@@ -444,7 +444,7 @@ SetOption68<a id="SetOption68"></a>|**6.6.0.3**<BR>`0` = Treat [PWM](#pwm) as a 
 SetOption69<a id="SetOption69"></a>|**6.6.0.5**<BR>`0` = Disable Tuya Dimmer 10% lower limit<BR>`1` = Enable Tuya Dimmer 10% lower limit *(default)*<BR>By default Tuya dimmers won't dim below 10% because some don't function very well when dimmed below 10%.
 SetOption71<a id="SetOption71"></a>|**6.6.0.14**<BR>Set DDS238 Modbus register for active energy<BR>`0` = set primary register *(default)*<BR>`1` = set alternate register
 SetOption80<a id="SetOption80"></a>|**6.6.0.14**<BR>`0` = Disable shutter support *(default)*<BR>`1` = Enable shutter support
-SetOption81<a id="SetOption81"></a>|**6.6.0.14**<BR>`0` = treat all ports on PCF8574 as regular state components *(default)*<BR>`1` = treat all ports on PCF8574 as inverted state components
+SetOption81<a id="SetOption81"></a>|**6.6.0.14**<BR>Set PCF8574 component behavior for all ports<BR>`0` = set as regular state *(default)*<BR>`1` = set as inverted state
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
