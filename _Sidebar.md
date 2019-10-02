@@ -3,7 +3,7 @@
 [**Contributing**](Contributing)  
 [**FAQ & Tips**](FAQ)  
 
-**Features**  	
+**Features**      	
 [**Commands**](Commands)  	
 [**Rules**](Rules)  	
 [**Scripting**](Scripting-Language)  	
