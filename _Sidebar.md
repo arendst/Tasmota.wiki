@@ -7,7 +7,7 @@
 [**Commands**](Commands)
 [**Rules**](Rules)
 [**Scripting**](Scripting-Language)
-[**Smart Home Integrations**](Integrations)   	
+[**Smart Home Integrations**](Integrations)
   
 **Installation**  
 [**Prerequisites**](Prerequisites)  
