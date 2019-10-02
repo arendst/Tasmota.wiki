@@ -1219,10 +1219,6 @@ svars
 >; web interface  
 **>W**  
 bu(p1 "p1 on" "p1 off")bu(p2 "p2 on" "p2 off")bu(p3 "p3 on" "p3 off")bu(p4 "p4 on" "p4 off")  
-  
->;json output  
-**>J**  
-;,"MCP23XX":{"p1":%0p1%,"p2":%0p2%,"p3":%0p3%,"p4":%0p4%}  
 
 [Back To Top](#top)
 
