@@ -211,67 +211,59 @@ Normal wire configuration with a PCF as digital IO (example):
 Short Circuit safe wire configuration  with a PCF as digital IO (example):
 ![ShortCicuitSafe](https://user-images.githubusercontent.com/34340210/65997877-3517e180-e468-11e9-9b8c-2f0787f977f6.png)
 
-A typical log output (log level `4`) when starting from shutteropen. The first command is `shutterclose`. After closing, open it to 50% with `shutterposition 50`  
+A typical log output (log level `3`) when starting from shutteropen. The first command is `shutterclose`. After closing, open it to 50% with `shutterposition 50`  
 ```
-00:00:00 Shutter accuracy digits: 1
-00:00:00 Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , Max Way: 20000, Opentime 10.0 [s], Closetime 10.0 [s], CoedffCalc
-: c0: 0, c1 200, c2: 200, c3: 0, c4: 0, binmask 3, is inverted 1, shuttermode 0
+SHT: Accuracy digits: 1
+SHT: Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , Max Way: 20000, Opentime 10.0 [s], Closetime 10.0 [s], CoedffCalc: c0: 0, c1 200, c2: 200, c3: 0, c4: 0, binmask 3, is inverted 0, shuttermode 0
 ....
+CMD: ShutterClose
+SRC: Serial
+SHT: Position in: payload 0, index 1, source 7
+SHT: lastsource 7:, realpos 20000, target 0, payload 0
+SHT: Start shutter in direction -1
+SRC: Shutter
+MQT: stat/wemos4/RESULT = {"POWER2":"ON"}
+MQT: stat/wemos4/POWER2 = ON
+MQT: stat/wemos4/RESULT = {"ShutterClose1":0}
+SHT: Shutter 0: Real Pos: 19000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 0.5  [s]
+CFG: Saved to flash at F5, Count 725, Bytes 4096
+SHT: Shutter 0: Real Pos: 17000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 1.5  [s]
+SHT: Shutter 0: Real Pos: 15000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 2.5  [s]
+SHT: Shutter 0: Real Pos: 13000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 3.5  [s]
+SHT: Shutter 0: Real Pos: 11000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 4.5  [s]
+SHT: Shutter 0: Real Pos: 9000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 5.5  [s]
+SHT: Shutter 0: Real Pos: 7000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 6.5  [s]
+SHT: Shutter 0: Real Pos: 5000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 7.5  [s]
+SHT: Shutter 0: Real Pos: 3000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 8.5  [s]
+SHT: Shutter 0: Real Pos: 1000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 9.5  [s]
+SHT: Shutter 0: Real Pos. 0, Stoppos: 0, relay: 1, direction -1, pulsetimer: 0, rtcshutter: 10.1 [s], operationtime 0
+MQT: stat/wemos4/SHUTTER1 = 0
+SRC: Shutter
+MQT: stat/wemos4/RESULT = {"POWER2":"OFF"}
+MQT: stat/wemos4/POWER2 = OFF
+MQT: tele/wemos4/RESULT = {"Shutter1":{"Position":0,"direction":0}}
+CFG: Saved to flash at F4, Count 726, Bytes 4096
 ....
+CMD: ShutterPosition 50
 SRC: Serial
-CMD: Group 0, Index 1, Command "ShutterClose", Data ""
-shutterposition in: payload 0, index 1, source 7
-lastsource 7:, realpos 20000, target 0, payload 0
-Start shutter in direction -1
+SHT: Position in: payload 50, index 1, source 23
+SHT: lastsource 23:, realpos 0, target 10000, payload 50
+SHT: Start shutter in direction 1
 SRC: Shutter
-Switched relay: 2 by Shutter
-MQT: hm/status/sonoff/RESULT = {"POWER2":"ON"}
-MQT: hm/status/sonoff/POWER2 = ON (retained)
-MQT: hm/status/sonoff/RESULT = {"shutterclose1":100}
-Shutter 0: Real Pos: 18500, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 0.8  [s]
-CFG: Saved to flash at 3F6, Count 1438, Bytes 3824
-Shutter 0: Real Pos: 16600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 1.7  [s]
-Shutter 0: Real Pos: 14600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 2.7  [s]
-Shutter 0: Real Pos: 12600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 3.8  [s]
-Shutter 0: Real Pos: 10600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 4.7  [s]
-Shutter 0: Real Pos: 8600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 5.7  [s]
-Shutter 0: Real Pos: 6600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 6.7  [s]
-Shutter 0: Real Pos: 4600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 7.7  [s]
-Shutter 0: Real Pos: 2600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 8.7  [s]
-Shutter 0: Real Pos: 600, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 9.7  [s]
-Shutter 0: Real Pos. 0, Stoppos: 0, relay: 1, direction -1, pulsetimer: 0, rtcshutter: 10.1 [s], operationtime 0
-MQT: hm/status/sonoff/Shutter1 = 100 (retained)
+MQT: stat/wemos4/RESULT = {"POWER1":"ON"}
+MQT: stat/wemos4/POWER1 = ON
+MQT: stat/wemos4/RESULT = {"ShutterPosition1":50}
+SHT: Shutter 0: Real Pos: 1500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 0.8  [s]
+CFG: Saved to flash at FB, Count 727, Bytes 4096
+SHT: Shutter 0: Real Pos: 3500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 1.8  [s]
+SHT: Shutter 0: Real Pos: 5500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 2.7  [s]
+SHT: Shutter 0: Real Pos: 7500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 3.7  [s]
+SHT: Shutter 0: Real Pos: 9500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 4.7  [s]
+SHT: Shutter 0: Real Pos. 10000, Stoppos: 50, relay: 0, direction 1, pulsetimer: 0, rtcshutter: 5.0 [s], operationtime 2
+MQT: stat/wemos4/SHUTTER1 = 50
 SRC: Shutter
-Switched relay: 2 by Shutter
-MQT: hm/status/sonoff/RESULT = {"POWER2":"OFF"}
-MQT: hm/status/sonoff/POWER2 = OFF (retained)
-MQT: hm/status/sonoff/RESULT = {"Shutter-1":{"position":100, "direction":0}}
-CFG: Saved to flash at 3F5, Count 1439, Bytes 3824
-WIF: Checking connection...
-WIF: Connected
-CMD: shutterposition 50
-SRC: Serial
-CMD: Group 0, Index 1, Command "ShutterPosition", Data "50"
-shutterposition in: payload 50, index 1, source 23
-lastsource 23:, realpos 0, target 10000, payload 50
-Start shutter in direction 1
-SRC: Shutter
-Switched relay: 1 by Shutter
-MQT: hm/status/sonoff/RESULT = {"POWER1":"ON"}
-MQT: hm/status/sonoff/POWER1 = ON (retained)
-MQT: hm/status/sonoff/RESULT = {"shutterposition1":50}
-Shutter 0: Real Pos: 200, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 0.1  [s]
-CFG: Saved to flash at 3F4, Count 1440, Bytes 3824
-Shutter 0: Real Pos: 2200, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 1.1  [s]
-Shutter 0: Real Pos: 4200, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 2.1  [s]
-Shutter 0: Real Pos: 6200, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 3.1  [s]
-Shutter 0: Real Pos: 8200, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 4.1  [s]
-Shutter 0: Real Pos. 10000, Stoppos: 50, relay: 0, direction 1, pulsetimer: 0, rtcshutter: 5.0 [s], operationtime 2
-MQT: hm/status/sonoff/Shutter1 = 50 (retained)
-
-SRC: Shutter
-Switched relay: 1 by Shutter
-MQT: hm/status/sonoff/RESULT = {"POWER1":"OFF"}
-MQT: hm/status/sonoff/POWER1 = OFF (retained)
-MQT: hm/status/sonoff/RESULT = {"Shutter-1":{"position":50, "direction":0}}
+MQT: stat/wemos4/RESULT = {"POWER1":"OFF"}
+MQT: stat/wemos4/POWER1 = OFF
+MQT: tele/wemos4/RESULT = {"Shutter1":{"Position":50,"direction":0}}
+CFG: Saved to flash at FA, Count 728, Bytes 4096
 ```
