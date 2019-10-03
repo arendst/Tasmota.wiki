@@ -336,7 +336,6 @@ See Also|[`SetOption21`](#SetOption21) - Energy monitoring when power is off<BR>
 <a id="Brightness>"></a>Brightness|`0..255` = set brightness value from 0 to 255
  -->
 
-
 <a id="tb-lights">Command|Parameters
 :---|:---
 Channel\<x\><a id="Channel"></a>|**5.13.0**<BR>`0..100` = set PWM channel dimmer value from 0 to 100%<BR>**6.6.0.3**<BR>When [`SetOption68`](#setoption68) is set to `1`, numbering of channels is Relays first then PWM channels. [`Channel<x>`](#channel) will be aligned to [`Power<x>`](#power) numbering.<BR>&nbsp;&nbsp;**Example**: 2 Relays and 3 PWM<BR><ul><li>Relay1: `Power1`</li><li>Relay2: `Power2`</li><li>PWM1: `Power3` and `Channel3`</li><li>PWM2: `Power4` and `Channel4`</li><li>PWM3: `Power5` and `Channel5`</li></ul>
@@ -561,10 +560,13 @@ MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns 
 ### [Blinds, Shutters, and Roller Shades](Blinds-and-Roller-Shades)
 **6.6.0.14**
 
+<!--- 
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
+ -->
+
 <a id="tb-shutters">Command<BR> (x = `1..4`)|Parameters
 -|-
 Shutter50Percent\<x><a id="Shutter50Percent"></a>|Set shutter 50% open position
-ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
