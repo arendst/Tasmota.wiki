@@ -17,6 +17,7 @@
 * [**KNX IP Protocol**](#knx)
 * [**Displays**](#displays)
 * [**Stepper Motors**](#Stepper-Motors)
+* [**Blinds, Shutters, and Roller Shades**](#blinds-shutters-and-roller-shades)
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
@@ -528,7 +529,6 @@ KNX_CB\<x\><a id="KNX_CB"></a>|Setup Group Address to Receive Data/Commands <BR>
 
 ### [Displays](Displays)
 
-
 <a id="tb-displays">Command|Parameters
 |:--- |:---
 Display<a id="Display"></a>|**6.3.0**<BR>Show current display setting as a JSON payload
@@ -557,3 +557,21 @@ MotorRPM<a id="MotorRPM"></a>|`1..300` Set revolutions per minute *(default = `3
 MotorMove<a id="MotorMove"></a>|`integer` Move the motor the given number of steps (positive values: clockwise, negative values: counterclockwise)
 MotorRotate<a id="MotorRotate"></a>|`integer` Rotate the motor the given number of degrees (positive values: clockwise, negative values: counterclockwise)
 MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
+
+### [Blinds, Shutters, and Roller Shades ](Blinds-and-Roller-Shades)
+**6.6.0.14**
+
+<a id="tb-shutters">Command<BR> (x = `1..4`)|Parameters
+-|-
+Shutter50Percent\<x><a id="Shutter50Percent"></a>|Set shutter 50% open position
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
+ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
+ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
+ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
+ShutterOpenDuration\<x><a id="ShutterOpenDuration"></a>|`1..255` *(default = `10`)*<BR>time, in seconds, to fully open the shutter. Fraction of a second can be specified (e.g. `45.7`).
+ShutterOpen\<x><a id="ShutterOpen"></a>|Engage the relay to open the shutter. This action can be requested at any time.
+ShutterPosition\<x><a id="ShutterPosition"></a>|`0..100`<BR>`0` = Closed, `100` = Open<BR>If the shutter is inverted (e.g., if used with KNX), `100` = Closed, `0` = Open<BR>A shutter position change can be requested at any time. The shutter will stop and revert or update to the requested position. The shutter's actual position will be saved _**after**_ the movement is completed. In this case, the position will be restored during reboot. An interruption during shutter movement (e.g., a device restart) will lose the current position.
+ShutterRelay\<x><a id="ShutterRelay"></a>|`<value>`<BR>`0` = disable this and all higher numbered shutters<BR>`1,3,5,7,...` (must be an odd number) = define the `Relay<value>` component used to open the shutter. This relay's mate, the next higher numbered relay, closes the shutter. These relays must be interlocked using the [`Interlock`](Commands#interlock) command.<BR>**The `ShutterRelay` command must be executed first before any other shutter commands for `Shutter<x>` can be executed.**
+ShutterSetClose\<x><a id="ShutterSetClose"></a>|Set the shutter closed position. `ShutterPosition` will be reset to fully closed value (e.g., `0` when `ShutterInvert = 0`, `100` otherwise).
+ShutterStop\<x><a id="ShutterStop"></a>|Disengage the relays to stop the shutter
+See also| [`SetOption80`](#SetOption80) - Enable shutter support
