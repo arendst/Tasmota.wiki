@@ -2,8 +2,6 @@ This driver adds support to wirelessly control blinds and roller shades connecte
 
 The device must have at least two relays (e.g., a [Sonoff Dual R2](#sonoff-dual-r2-required-configuration)). Otherwise the shutter feature will not work.
 
-A maximum of four shutters per device are supported. With four shutters, eight `Relay<x>` components are needed. If manual operation switches (`Switch<x>` or `Button<x>` pairs) are also used, additional inputs may be required. A GPIO expander such as a PCF8574 or MCP230xx can be used for this purpose.
-
 The following commands are supported:
 
 Command<BR> (x = `1..4`)|Parameters
@@ -11,48 +9,51 @@ Command<BR> (x = `1..4`)|Parameters
 Shutter50Percent\<x><a id="Shutter50Percent"></a>|Set shutter 50% open position
 ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
-ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter
+ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
 ShutterOpenDuration\<x><a id="ShutterOpenDuration"></a>|`1..255` *(default = `10`)*<BR>time, in seconds, to fully open the shutter. Fraction of a second can be specified (e.g. `45.7`).
-ShutterOpen\<x><a id="ShutterOpen"></a>|Engage the relay to open the shutter
-ShutterPosition\<x><a id="ShutterPosition"></a>|`0..100`<BR>`0` = Closed, `100` = Open<BR>If the shutter is inverted (e.g., if used with KNX), `100` = Closed, `0` = Open
+ShutterOpen\<x><a id="ShutterOpen"></a>|Engage the relay to open the shutter. This action can be requested at any time.
+ShutterPosition\<x><a id="ShutterPosition"></a>|`0..100`<BR>`0` = Closed, `100` = Open<BR>If the shutter is inverted (e.g., if used with KNX), `100` = Closed, `0` = Open<BR>A shutter position change can be requested at any time. The shutter will stop and revert or update to the requested position. The shutter's actual position will be saved _**after**_ the movement is completed. In this case, the position will be restored during reboot. An interruption during shutter movement (e.g., a device restart) will lose the current position.
 ShutterRelay\<x><a id="ShutterRelay"></a>|`<value>`<BR>`0` = disable this and all higher numbered shutters<BR>`1,3,5,7,...` (must be an odd number) = define the `Relay<value>` component used to open the shutter. This relay's mate, the next higher numbered relay, closes the shutter. These relays must be interlocked using the [`Interlock`](Commands#interlock) command.<BR>**The `ShutterRelay` command must be executed first before any other shutter commands for `Shutter<x>` can be executed.**
-ShutterSetClose\<x><a id="ShutterSetClose"></a>|Set the shutter closed position. ShutterPosition will be reset to fully closed `ShutterPosition` value (e.g., `0` when `ShutterInvert = `0`, `100` otherwise).
+ShutterSetClose\<x><a id="ShutterSetClose"></a>|Set the shutter closed position. `ShutterPosition` will be reset to fully closed value (e.g., `0` when `ShutterInvert = 0`, `100` otherwise).
 ShutterStop\<x><a id="ShutterStop"></a>|Disengage the relays to stop the shutter
 See also| [`SetOption80`](#SetOption80) - Enable shutter support
+
+Turning a device relay on or off directly (i.e., using `Power`) will function to affect a shutter's movement. In momentary mode (i.e., stepper motor), the relays start or stop the motor. The driver takes care of the direction and proper update of the shutter position.
 
 By default, only `Shutter1` is enabled when `SetOption80 1` is invoked.
 
 ![ShutterWeb1](https://user-images.githubusercontent.com/34340210/65997878-3517e180-e468-11e9-950e-bfe299771233.png)
 
-To enable additional shutters, `ShutterRelay<x> <value>` must be executed for each additional shutter. Shutter declarations must be sequential and without gaps. Disabling a shutter in the middle of the defined set of shutters will disable all other higher numbered shutters. If the disabled shutter is restored, the higher numbered shutters previously declared will also return. Therefore, if you intend to remove shutters, explicitly remove each one beginning with the highest numbered shutter.
+A maximum of four shutters per device are supported.
 
 ![ShutterWeb4](https://user-images.githubusercontent.com/34340210/65997879-3517e180-e468-11e9-9c44-9ad4a4a970cc.png)
 
-## Tested Cases
-- `ShutterPosition` can be changed at any time. The shutter will stop and revert or update to the requested position as expected.
-- `ShutterOpen` and `ShutterClose` can be requested at any time
-- The actual position will be saved AFTER movement is completed and saved and restored during reboot. A restart during movement will lose the current position.
-- Switching the relay off/on directly functions. In momentary mode, the switches stop or start the motor. The firmware takes care of the direction and proper update of the position
-- Using manual operation `Switch<x>` pairs may require setting `SwitchMode<x> 4` (inverse follow) for proper switch behavior.
+To enable additional shutters, `ShutterRelay<x> <value>` must be executed for each additional shutter. Additional shutter declarations must be sequentially numbered, and without gaps (i.e., first shutter 2, then shutter 3, and finally shutter 4).
 
-## Support for stepper motors
+Disabling a shutter in the middle of the defined set of shutters will disable all other higher numbered shutters. If the disabled shutter is restored, the higher numbered shutters previously declared will also be restored. Therefore, if you intend to remove shutters, explicitly remove each one beginning with the highest numbered shutter.
+
+With four shutters, eight `Relay<x>` components are needed. If manual operation switches (`Switch<x>` or `Button<x>` pairs) are also used, additional input GPIO are required. The ESP82xx device may not have enough free GPIO to support all the shutter connections required. A GPIO expander such as a PCF8574 or MCP230xx can be used.
+
+Using manual operation `Switch<x>` pairs may require setting `SwitchMode<x> 4` (inverse follow) for proper switch behavior.
+
+## Stepper Motor Support
 There are shutters that have two relays but only need a pulse to start or stop. Depending on the current situation a pulse will stop the shutter or send it into a specific direction. To use these kinds of shutters a [`PulseTime`](Commands#pulsetime) must be defined on each relay. The minimum setting that seems to make it work consistently is `2`. A setting of `1` does not work. If the shutter moves too fast and does not react to a stop command, increase the setting to `3` or `4`. 
 
 ## Shutter Modes
 There are three different shutters modes:  
 1. Normal Operation (`ShutterMode` = `0`)
    - `Relay1` OFF/DOWN, `Relay2` OFF/UP
-   - `PulseTime 0`
-   - Interlocked relay pair (e.g., `Interlock 1,2`)
+   - `Backlog PulseTime1 0; PulseTime2 0`
+   - `Interlock 1,2` (Interlocked relay pair)
    - `Interlock ON`
 2. Short Circuit Safe (`ShutterMode` = `1`)
    - `Relay1` OFF/DOWN, `Relay2` OFF/UP
-   - `PulseTime 0`
+   - `Backlog PulseTime1 0; PulseTime2 0`
 3. Stepper motors (`ShutterMode` = `2`)
    - `Relay1` OFF/DOWN PULSE, `Relay2` OFF/UP PULSE
-   - `PulseTime1 2`, `PulseTime2 2`
-   - Interlocked relay pair (e.g., `Interlock 1,2`)
+   - `Backlog PulseTime1 2; PulseTime2 2`
+   - `Interlock 1,2` (Interlocked relay pair)
    - `Interlock ON`
 
 [Diagrams](#wiring-diagrams) for Normal, Stepper motor, and Short Circuit-Safe configurations are available at the end of this page. Even if the shutter does not have two motors, three wires have to be connected.
@@ -66,8 +67,8 @@ Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , 
 ## Calibration
 [Shutter calibration video tutorial](https://www.youtube.com/watch?v=Z-grrvnu2bU)  
 
-- Set the ShutterOpenDuration to the time the shutter needs to open completely.
-- Set the ShutterCloseDuration at least to the time the shutter needs to close completely. If the shutter does not close completely or runs too long, the calibration point of a closed shutter can be defined with `ShutterSetClose`. Move the shutter to the close position and execute ShutterSetClose command. ShutterPosition will be reset to 0 (ShutterClose).
+- Set the `ShutterOpenDuration` to the time the shutter needs to open completely.
+- Set the `ShutterCloseDuration` at least to the time the shutter needs to close completely. If the shutter does not close completely or runs too long, the calibration point of a closed shutter can be defined with `ShutterSetClose`. Move the shutter to the close position and execute `ShutterSetClose` command. `ShutterPosition` will be reset to 0 (`ShutterClose`).
 - Set the 50% open position of the shutter. Some shutters need some time from totally closed until they begin moving the bottom-most part and opening. This often results a shutter that is less than 50% open when the shutter has been operating for 50% of the set duration. This can be corrected by using `Shutter50Percent`. Use this procedure to calibrate the half-open position:
   1. `ShutterClose` (confirm that the shutter is completely closed)
   2. `Shutter50Percent 50` (reset to default)
@@ -92,20 +93,21 @@ If you desire that the %-opening closely match what `ShutterPosition` and web UI
 - Now enter the measurements as the calibration:
   `ShutterCalibration 15 50 100 150 180`
 
-Notice that there is no calibration for the 10\% position. On many shutters, there is no movement during the initial phase (i.e., nearly 10% of total time). Therefore the opening could be `0`. This measurement would cause an execution DIV 0 exception. Therefore the first calibration point is 30%. In most cases this is not a large opening so the calibration will be near enough. Yes, ~10% will be a bit "off" but not enough for concern.
+Notice that there is no calibration for the 10\% position. On many shutters, there is no movement during the initial phase (i.e., nearly 10% of total time). Therefore the opening could be `0`. This measurement would cause an execution DIV 0 exception. Therefore the first calibration point is 30%. In most cases this is not a large opening so the calibration will be near enough. Yes, until ~10%, the position will be a bit "off" but not enough for concern.
 
 ## Preparation
-- Ensure that the first relay Opens the blinds
-- Ensure that the second relay Closes the blinds
+### Sonoff Dual R2 Required Configuration
+If using a Sonoff Dual R2, use the following Template:  
+`{"NAME":"Sonoff Dual R2","GPIO":[17,255,0,255,0,22,18,0,21,56,0,0,0,0],"FLAG":0,"BASE":39}`
+
+### Checklist
+- Ensure that the first relay opens the shutter
+- Ensure that the second relay closes the shutter
 - Set `ShutterRelay`
 - Set `ShutterOpenDuration`
 - Set `ShutterCloseDuration`
 - Set `Shutter50Percent`
-- If the shutter uses a stepper motor instead of duration, define `PulseTime<x> 2` on both relays. The driver's behavior will change to a momentary switch that needs pulses to start and stop.  
-
-## Sonoff Dual R2 Required Configuration
-If using a Sonoff Dual R2, use the following Template:  
-`{"NAME":"Sonoff Dual R2","GPIO":[17,255,0,255,0,22,18,0,21,56,0,0,0,0],"FLAG":0,"BASE":39}`
+- If the shutter uses a stepper motor instead of separate motors for each direction (i.e., duration based), define `PulseTime<x> 2` on both relays. The driver's behavior will change to a stepper motor that needs pulses to start and stop.  
 
 ## Rules
 Tasmota rule triggers:  
