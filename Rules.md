@@ -47,8 +47,6 @@ A rule trigger can consist of:
 - `[SensorName]#[ValueName][comparison][value]`
 - `Tele-[SensorName]#[ValueName]`
 
-A rule's trigger clause **must _not_ contain spaces**.
-
 Comparison operators:  
 
 |Operator|Function|
