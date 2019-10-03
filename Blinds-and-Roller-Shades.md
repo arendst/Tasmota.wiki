@@ -26,8 +26,7 @@ Shutter accuracy digits: 1
 Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , Max Way: 20000, Opentime 10.0 [s], Closetime 10.0 [s], CoedffCalc: c0: 0, c1 200, c2: 200, c3: 0, c4: 0, binmask 3, is inverted 1, ShutterMode 0
 ```
 
-The following commands are supported:
-
+## Shutter Commands
 Command<BR> (x = `1..4`)|Parameters
 -|-
 Shutter50Percent\<x><a id="Shutter50Percent"></a>|Set shutter 50% open position
