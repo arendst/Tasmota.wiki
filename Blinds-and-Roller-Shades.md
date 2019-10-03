@@ -27,10 +27,14 @@ Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , 
 ```
 
 ## Shutter Commands
+
+<!--- 
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
+ -->
+
 Command<BR> (x = `1..4`)|Parameters
 -|-
 Shutter50Percent\<x><a id="Shutter50Percent"></a>|Set shutter 50% open position
-ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
@@ -77,6 +81,7 @@ There are shutters that have two relays but only need a pulse to start or stop. 
   6. `Shutter50Percent 63` (using the value from step #4 above)
   7. `Restart 1`
 
+<!--- 
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose` and `ShutterOpen` moves the shutter more or less to the limit positions and follow this procedure:
 - `Shutter50Percent 50` (reset to default)
@@ -93,6 +98,7 @@ If you desire that the %-opening closely match what `ShutterPosition` and web UI
   `ShutterCalibration 15 50 100 150 180`
 
 Notice that there is no calibration for the 10\% position. On many shutters, there is no movement during the initial phase (i.e., nearly 10% of total time). Therefore the opening could be `0`. This measurement would cause an execution DIV 0 exception. Therefore the first calibration point is 30%. In most cases this is not a large opening so the calibration will be near enough. Yes, until ~10%, the position will be a bit "off" but not enough for concern.
+ -->
 
 ## Preparation
 ### Sonoff Dual R2 Required Configuration
