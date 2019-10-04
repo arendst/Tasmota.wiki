@@ -2,7 +2,7 @@ Easily upgrade Tasmota to a newer version or different build while keeping all y
 
 The first rule of upgrading: _**If it ain't broke, don't fix it!**_ In other words, ensure that there is a good reason to mess with a working installation (e.g., a need to use a new feature or address a found problem fixed in a more current version).
 
-Any time you upgrade it is highly recommended that you make a configuration backup. This is found in the web UI under the `Configuration` menu.
+Any time you upgrade it is highly recommended that you [back up your device settings](#device-settings). This is found in the web UI under the `Configuration` menu.
 
 # OTA upgrade
 Most convenient way to upgrade. Open a web browser to you device's Web UI and select Firmware Upgrade.
