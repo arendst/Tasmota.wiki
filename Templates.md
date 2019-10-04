@@ -190,6 +190,19 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |145|CSE7766 Tx|146|CSE7766 Rx|
 |147|ALux IrRcv|159|ALux IrSel|
 |148|Serial Tx|149|Serial Rx|
+|154|HRE CLOCK|155|HRE DATA|
+|156|ADE7953_IRQ|
+|160|Buzzer|161|Buzzeri|
+|162|OLED Reset|
+|163|SolaxX1 Tx|164|SolaxX1 Rx|
+|165|Zigbee Tx|166|Zigbee Rx|
+|167|RDM6300 Rx|
+|168|iBeacon Tx|169|iBeacon Rx|
+|170|A4988 DIR|171|A4988 STP|172|A4988 ENA|
+|173|A4988 MS1|174|A4988 MS2|175|A4988 MS3|
+|176|DDS238-2 Tx|177|DDS238-2 Rx|
+|178|DDSU666 Tx|179|DDSU666 Rx|
+|180|SM2135 CLK|181|SM2135 DAT|
 
 [Google Sheet](https://docs.google.com/spreadsheets/d/10aYCaR3P09omn_vryFGyyq7dS-XK54K2fGAcb4gruik/edit?usp=sharing) with the components sorted by number or alphabetically.
 
