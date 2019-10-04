@@ -445,6 +445,10 @@ SetOption69<a id="SetOption69"></a>|**6.6.0.5**<BR>`0` = Disable Tuya Dimmer 10%
 SetOption71<a id="SetOption71"></a>|**6.6.0.14**<BR>Set DDS238 Modbus register for active energy<BR>`0` = set primary register *(default)*<BR>`1` = set alternate register
 SetOption80<a id="SetOption80"></a>|**6.6.0.14**<BR>`0` = Disable shutter support *(default)*<BR>`1` = Enable shutter support
 SetOption81<a id="SetOption81"></a>|**6.6.0.14**<BR>Set PCF8574 component behavior for all ports<BR>`0` = set as regular state *(default)*<BR>`1` = set as inverted state
+<!--- 
+SetOption72<a id="SetOption72"></a>|**6.6.0.15**<BR>`0` = set hardware energy total counter as reference *(default)*<BR>`1` = set firmware energy total counter as reference
+SetOption72 - Enable / Disable hardware energy total counter as reference
+ -->
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
