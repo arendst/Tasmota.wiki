@@ -446,8 +446,7 @@ SetOption71<a id="SetOption71"></a>|**6.6.0.14**<BR>Set DDS238 Modbus register f
 SetOption80<a id="SetOption80"></a>|**6.6.0.14**<BR>`0` = Disable shutter support *(default)*<BR>`1` = Enable shutter support
 SetOption81<a id="SetOption81"></a>|**6.6.0.14**<BR>Set PCF8574 component behavior for all ports<BR>`0` = set as regular state *(default)*<BR>`1` = set as inverted state
 <!--- 
-SetOption72<a id="SetOption72"></a>|**6.6.0.15**<BR>`0` = set hardware energy total counter as reference *(default)*<BR>`1` = set firmware energy total counter as reference
-SetOption72 - Enable / Disable hardware energy total counter as reference
+SetOption72<a id="SetOption72"></a>| **6.6.0.15**<BR>Set reference used for DDS238 total energy<BR>`0` = use firmware counter *(default)*<BR>`1` = use DDS238 hardware counter
  -->
 
 ### Serial Bridge
