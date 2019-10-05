@@ -17,8 +17,9 @@ There are three different shutters modes:
    - `Interlock 1,2` (Interlocked relay pair)
    - `Interlock ON`
 2. Short Circuit Safe (`ShutterMode` = `1`)
-   - `Relay1` OFF/DOWN, `Relay2` OFF/UP
+   - `Relay1` ON/OFF, `Relay2` UP/DOWN
    - `Backlog PulseTime1 0; PulseTime2 0`
+   - `Interlock OFF`
 3. Stepper motors (`ShutterMode` = `2`)
    - `Relay1` OFF/DOWN PULSE, `Relay2` OFF/UP PULSE
    - `Backlog PulseTime1 2; PulseTime2 2`
