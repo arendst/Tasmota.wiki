@@ -43,6 +43,7 @@ Features that are not available in any release build have to be enabled in sourc
 |DS18B20|-|-|-|-|-|-|-|-|
 |DS18x20|-|-|✓|✓|✓|✓|✓|-|
 |I2C|-|-|-|✓|✓|✓|✓|-|
+|DHT|-|-|-|✓|✓|✓|✓|✓|
 |SHT|-|-|-|✓|✓|✓|✓|-|
 |HTU|-|-|-|✓|✓|✓|✓|-|
 |BMP|-|-|-|✓|✓|✓|✓|-|
