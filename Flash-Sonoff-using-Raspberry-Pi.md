@@ -128,7 +128,9 @@ Hard resetting via RTS pin...
 ```
 
 7. Setup Wifi:
-Reboot your sonoff after flashing(toggle power wire) and connect to serial console via miniterm:
+Connect with an external device to the wifi and configure over the browser.
+
+Alternativ: Reboot your sonoff after flashing(toggle power wire) and connect to serial console via miniterm:
 
 ```bash
 # if using Raspberry Pi 1/2 use
