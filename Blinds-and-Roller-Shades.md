@@ -80,19 +80,19 @@ There are shutters that have two relays but only need a pulse to start or stop. 
 
 - Set the `ShutterOpenDuration` to the time the shutter needs to open completely.
 - Set the `ShutterCloseDuration` at least to the time the shutter needs to close completely. If the shutter does not close completely or runs too long, the calibration point of a closed shutter can be defined with `ShutterSetClose`. Move the shutter to the close position and execute `ShutterSetClose` command. `ShutterPosition` will be reset to 0 (`ShutterClose`).
-- Set the 50% open position of the shutter. Some shutters need some time from totally closed until they begin moving the bottom-most part and opening. This often results a shutter that is less than 50% open when the shutter has been operating for 50% of the set duration. This can be corrected by using `Shutter50Percent`. Use this procedure to calibrate the half-open position:
+- Set the 50% open position of the shutter. Some shutters need some time from totally closed until they begin moving the bottom-most part and opening. This often results a shutter that is less than 50% open when the shutter has been operating for 50% of the set duration. This can be corrected by using `ShutterSetHalfway`. Use this procedure to calibrate the half-open position:
   1. `ShutterClose` (confirm that the shutter is completely closed)
-  2. `Shutter50Percent 50` (reset to default)
+  2. `ShutterSetHalfway 50` (reset to default)
   3. Move the shutter to actual 50% open position.
   4. `ShutterPosition` and record the value (e.g., 63)
   5. `ShutterClose`
-  6. `Shutter50Percent 63` (using the value from step #4 above)
+  6. `ShutterSetHalfway 63` (using the value from step #4 above)
   7. `Restart 1`
 
 <!--- 
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose` and `ShutterOpen` moves the shutter more or less to the limit positions and follow this procedure:
-- `Shutter50Percent 50` (reset to default)
+- `ShutterSetHalfway 50` (reset to default)
 - `ShutterCalibration 30 50 70 90 100`
 - `Restart 1`
 - `ShutterClose`
@@ -119,7 +119,7 @@ If using a Sonoff Dual R2, use the following Template:
 - Set `ShutterRelay`
 - Set `ShutterOpenDuration`
 - Set `ShutterCloseDuration`
-- Set `Shutter50Percent`
+- Set `ShutterSetHalfway`
 - If the shutter uses a stepper motor instead of separate motors for each direction (i.e., duration based), define `PulseTime<x> 2` on both relays. The driver's behavior will change to a stepper motor that needs pulses to start and stop.  
 
 ## Rules
