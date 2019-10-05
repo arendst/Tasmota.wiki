@@ -27,11 +27,11 @@ Features that are not available in any release build have to be enabled in sourc
 |DOMOTICZ|-|-|✓|✓|✓|✓|-|✓|
 |HOME_ASSISTANT|-|-|-|✓|✓|✓|-|✓|
 |MQTT_TLS|-|-|-|-|-|-|-|-|
-|KNX|-|-|-|-|✓|-|-|✓|
+|KNX|-|-|-|-|✓|-|-|-|
 |WEBSERVER|✓|✓|✓|✓|✓|✓|✓|✓|
 |EMULATION|-|✓|✓|✓|-|✓|-|-|
 |DISCOVERY|-|-|✓|✓|✓|✓|✓|-|
-|WEBSERVER_ADVERTISE|-|-|✓|✓|✓|✓|✓|✓|
+|WEBSERVER_ADVERTISE|-|-|✓|✓|✓|✓|✓|-|
 |MQTT_DISCOVERY|-|-|✓|✓|✓|✓|✓|-|
 |TIMERS|-|✓|-|✓|✓|✓|✓|✓|
 |TIMERS_WEB|-|✓|-|✓|✓|✓|✓|✓|
