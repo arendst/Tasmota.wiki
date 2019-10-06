@@ -42,7 +42,7 @@ ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position 
 
 Command<BR> (x = `1..4`)|Parameters
 -|-
-ShutterSetHalfway\<x><a id="ShutterSetHalfway"></a>|Define shutter half open position (in percent)
+ShutterSetHalfway\<x><a id="ShutterSetHalfway"></a>| `0..100` *(default = `50`)*<BR>Define shutter half open position (in percent)
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
