@@ -5,7 +5,7 @@ Simple somewhat compact WiFi controllable EU plug socket. Sold in the Netherland
 ![Plug](https://www.action.com/globalassets/cmsarticleimages/79/99/2578685_8712879142782-110_02.png?preset=mediaSliderImageLarge)
 
 ## Internals
-Inside the device is a Tuya TYWE2S. Unfortunately it is running one of the newer firmwares as the device attempts to connect a server over HTTPS which means OTA flashing using Tuya-convert is not possible.
+Inside the device is a Tuya TYWE2S. This device can be flashed using a software OTA hack using [tuya-convert](https://github.com/ct-Open-Source/tuya-convert)
 
 ## Flashing
 
