@@ -124,6 +124,8 @@ Login as root in a Terminal session and enter:
 ```
 if you recognize the IP of your server on the last status line, it should be OK now... OTA service restored!
 
+- PlatformIO
+
 Now if you want PlatformIO to be able to upload your compiled binaries to the local server, you'll still have to setup `ssh` with `ssh-keygen` in order to use the Tasmota script `pio/sftp-uploader.py` without password.
 
 
