@@ -399,24 +399,55 @@ Supported values:
 
 ### Other commands
 
-You can dump the internal information gathered about connected Zigbee devices with the command:
+You can dump the internal information gathered about connected Zigbee devices with the command `ZigbeeStatus`.  
 
-`ZigbeeStatus`
+`ZigbeeStatus 1` command example:  
+_(JSON pretty-printed for readability)_  
+
+```yaml
+    "ZigbeeStatus1": [
+        {
+            "ShortAddr": "0x6B58",
+            "IEEEAddr": "7CB03EAA0A0292DD",
+            "ModelId": "Plug 01",
+            "Manufacturer": "OSRAM"
+        },
+        {
+            "ShortAddr": "0xE9C3",
+            "IEEEAddr": "00158D00036B50AE",
+            "ModelId": "lumi.weather",
+            "Manufacturer": "LUMI"
+        },
+        {
+            "ShortAddr": "0x3D82",
+            "IEEEAddr": "0017880102FE1DBD",
+            "ModelId": "LWB010",
+            "Manufacturer": "Philips"
+        }
+    ]
+```
 
 Example: Philips Hue Zigbee bulb (after pairing)  
-_formatted here for readability_  
-```json
-MQT: stat/<topic>/RESULT = 
-    {"ZigbeeStatus":
-        {"ZigbeeDevices":
-            {"0x3D82":
-                {"ShortAddr":"0x3D82","IEEEAddr":"0017880102FE1DBD","Endpoints":["0x0B","0xF2"]
-                    ,"Clusters_in":
-                        {"0x0B":["0x0000","0x0003","0x0004","0x0005","0x0006","0x0008","0x1000"],"0xF2":["0x0021"]
-                        }
-                    ,"Clusters_out":
-                        {"0x0B":["0x0019"],"0xF2":["0x0021"]
-                        }
+_(JSON pretty-printed for readability)_  
+```yaml
+    "ZigbeeStatus":
+    {
+        "ZigbeeDevices": 
+        {
+            "0x3D82": 
+            {
+                "ShortAddr": "0x3D82",
+                "IEEEAddr": "0017880102FE1DBD",
+                "Endpoints": ["0x0B","0xF2"],
+                "Clusters_in": 
+                {
+                   "0x0B":["0x0000","0x0003","0x0004","0x0005","0x0006","0x0008","0x1000"],
+                   "0xF2":["0x0021"]
+                },
+                "Clusters_out": 
+                {
+                   "0x0B":["0x0019"],
+                   "0xF2":["0x0021"]
                 }
             }
         }
