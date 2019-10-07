@@ -10,18 +10,16 @@ To use this feature, you must compile your own firmware binary. Use any of the [
 The device must have at least two relays (e.g., a [Sonoff Dual R2](#sonoff-dual-r2-required-configuration)). Otherwise the shutter feature will not work.
 
 ## Shutter Modes
-There are three different shutters modes which are retrieved from Pulsetime and Interlock parameters :  
-1. Normal Operation (ShutterMode: 0, Relay1: OFF/DOWN, Relay2: OFF/UP)
+There are three different shutter modes determined according to the PulseTime and Interlock settings:  
+1. Normal Operation (ShutterMode: 0) - First relay: OFF/DOWN, Second relay: OFF/UP
    - `Backlog PulseTime1 0; PulseTime2 0`
-   - `Interlock 1,2` (Interlocked relay pair)
-   - `Interlock ON`
-2. Short Circuit Safe (ShutterMode: 1, Relay1: ON/OFF, Relay2: UP/DOWN)
+   - `Backlog Interlock 1,2; Interlock ON` (Interlocked relay pair)
+2. Short Circuit Safe (ShutterMode: 1) - First relay: ON/OFF, Second relay: UP/DOWN
    - `Backlog PulseTime1 0; PulseTime2 0`
    - `Interlock OFF`
-3. Stepper motors (ShutterMode: 2, Relay1: OFF/DOWN PULSE, Relay2: OFF/UP PULSE)
+3. Stepper motors (ShutterMode: 2) - First relay: OFF/DOWN PULSE, Second relay: OFF/UP PULSE
    - `Backlog PulseTime1 2; PulseTime2 2`
-   - `Interlock 1,2` (Interlocked relay pair)
-   - `Interlock ON`
+   - `Backlog Interlock 1,2; Interlock ON` (Interlocked relay pair)
 
 [Diagrams](#wiring-diagrams) for Normal, Stepper motor, and Short Circuit-Safe configurations are available at the end of this page. Even if the shutter does not have two motors, three wires have to be connected.
 
