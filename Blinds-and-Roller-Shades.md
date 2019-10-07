@@ -37,7 +37,7 @@ Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , 
 ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
  -->
 
-Command<BR> (x = `1..4`)|Parameters
+Command<sup> 1</sup><BR>(x = `1..4`)|Parameters
 -|-
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
@@ -50,6 +50,8 @@ ShutterSetClose\<x><a id="ShutterSetClose"></a>|Set the shutter closed position.
 ShutterSetHalfway\<x><a id="ShutterSetHalfway"></a>| `0..100` *(default = `50`)*<BR>Define shutter half open position (in percent)
 ShutterStop\<x><a id="ShutterStop"></a>|Disengage the relays to stop the shutter
 See also| [`SetOption80`](#SetOption80) - Enable shutter support
+
+_(1) \<x> can be omitted for all commands if only one shutter_
 
 Turning a device relay on or off directly (i.e., using `Power`) will function to affect a shutter's movement. In momentary mode (i.e., stepper motor), the relays start or stop the motor. The driver takes care of the direction and proper update of the shutter position.
 
