@@ -13,13 +13,12 @@
 ## Preparation
 **You need to compile your own Tasmota firmware, as none of the pre-compiled binaries have support for _display and PZEM_ module.**
 
-To compile, you have to edit for **Arduino IDE**:
-
-- _**my_user_config.h**_: uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
+To compile, you have to edit for **Arduino IDE**: [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h) <br>
+uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
 ```
 #define USE_CONFIG_OVERRIDE
 ```
-and for **PlatformIO** in _**platformio.ini**_ these changes are needed
+and for **PlatformIO** in [_**platformio.ini**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/platformio.ini) these changes are needed
 ```
 ; *** Uncomment (remove in front of the line the ";") to enable sonoff build environment
 default_envs = sonoff
