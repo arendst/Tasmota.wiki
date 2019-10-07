@@ -11,24 +11,25 @@
 - Mammuth Clamps
 
 ## Preparation
-**You need to compile your own Tasmota firmware, as none of the pre-compiled binaries have support for _display and PZEM_ module.** <br><br>
-**Set up your preferred IDE as described in [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing#flashing-and-compiling-from-source)** <br><br>
-For **Arduino IDE** you have to edit: [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h) uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
-```
-#define USE_CONFIG_OVERRIDE
-```
-and for **PlatformIO** in [_**platformio.ini**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/platformio.ini) these changes are needed
-```
-; *** Uncomment (remove in front of the line the ";") to enable sonoff build environment
-default_envs = sonoff
-```
-```
-; *** Uncomment by removing the ";" in front of the line
--DUSE_CONFIG_OVERRIDE
-```
-Download and copy provided [_**user_config_override.h**_](https://github.com/arendst/Sonoff-Tasmota/files/3696120/user_config_override.h.txt) in sonoff folder. Remove the extension _**txt**_ from file (File needed for Arduino IDE and PlatformIO).
+**You need to compile your own Tasmota firmware as none of the pre-compiled binaries have support for _display and PZEM_ module.**  
 
-**Thats all, now just hit compile!**
+**Set up your preferred IDE as described in [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing#flashing-and-compiling-from-source)**  
+
+### Enable IDE to Use Custom Settings
+Create _**user_config_override.h**_ in the `sonoff` folder and paste the contents of this [sample configuration file](https://pastebin.com/WkfyKYnh).
+
+#### PlatformIO
+- Edit [_**platformio.ini**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/platformio.ini). Uncomment the statement by removing the ";" in front of the line:  
+  `-DUSE_CONFIG_OVERRIDE`  
+- Enter `platformio run -e <variant-name>`  
+  Examples:  
+  - `platformio run -e sonoff-sensors`  
+  - `platformio run -e sonoff-DE`  
+
+#### Arduino IDE
+- Edit [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h). Uncomment the statement by removing the "//" in front of the line:
+  `#define USE_CONFIG_OVERRIDE`
+- Click compile
 
 [Flash](Flashing) the binary on the Wemos D1 Mini and confirm it is functional before connecting the PZEM-004T to its serial interface.
 
