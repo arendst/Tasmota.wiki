@@ -11,19 +11,26 @@
 - Mammuth Clamps
 
 ## Preparation
-**You need to compile your own Tasmota firmware, as none of the pre-compiled binaries have support for _both displays and the PZEM sensor_ module.** To compile, edit these files:
-- _**sonoff_post.h**_: look for the line starting with **`#ifdef USE_DISPLAYS`** and comment out the **`#undef USE_ENERGY_SENSOR`** that follows near there, so it should be like:
-```
-//#undef USE_ENERGY_SENSOR
-```
-- _**user_config_override.h**_: before last **`#endif`**, add this line
-```
-#define USE_DISPLAYS
-```
+**You need to compile your own Tasmota firmware, as none of the pre-compiled binaries have support for _display and PZEM_ module.**
+
+To compile, you have to edit for **Arduino IDE**:
+
 - _**my_user_config.h**_: uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
 ```
 #define USE_CONFIG_OVERRIDE
 ```
+and for **PlatformIO** in _**platformio.ini**_ these changes are needed
+```
+; *** Uncomment (remove in front of the line the ";") to enable sonoff build environment
+default_envs = sonoff
+```
+```
+; *** Uncomment by removing the ";" in front of the line
+-DUSE_CONFIG_OVERRIDE
+```
+Copy [_**user_config_override.h**_](https://github.com/arendst/Sonoff-Tasmota/files/3696120/user_config_override.h.txt) in sonoff folder. Remove the extension _**txt**_ from file (File needed for Arduino IDE and PlatformIO).
+
+**Thats all, just hit compile!**
 
 [Flash](Flashing) the binary on the Wemos D1 Mini and confirm it is functional before connecting the PZEM-004T to its serial interface.
 
