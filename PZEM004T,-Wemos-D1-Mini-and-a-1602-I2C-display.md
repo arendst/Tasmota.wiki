@@ -27,9 +27,9 @@ default_envs = sonoff
 ; *** Uncomment by removing the ";" in front of the line
 -DUSE_CONFIG_OVERRIDE
 ```
-Copy [_**user_config_override.h**_](https://github.com/arendst/Sonoff-Tasmota/files/3696120/user_config_override.h.txt) in sonoff folder. Remove the extension _**txt**_ from file (File needed for Arduino IDE and PlatformIO).
+Download and copy provided [_**user_config_override.h**_](https://github.com/arendst/Sonoff-Tasmota/files/3696120/user_config_override.h.txt) in sonoff folder. Remove the extension _**txt**_ from file (File needed for Arduino IDE and PlatformIO).
 
-**Thats all, just hit compile!**
+**Thats all, now just hit compile!**
 
 [Flash](Flashing) the binary on the Wemos D1 Mini and confirm it is functional before connecting the PZEM-004T to its serial interface.
 
