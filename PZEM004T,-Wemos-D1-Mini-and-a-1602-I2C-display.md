@@ -13,8 +13,7 @@
 ## Preparation
 **You need to compile your own Tasmota firmware, as none of the pre-compiled binaries have support for _display and PZEM_ module.** <br><br>
 **Set up your preferred IDE as described in [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing#flashing-and-compiling-from-source)** <br><br>
-To compile, you have to edit for **Arduino IDE**: [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h) <br>
-uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
+For **Arduino IDE** you have to edit: [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h) uncomment line with "**`//#define USE_CONFIG_OVERRIDE`**" so it's like:
 ```
 #define USE_CONFIG_OVERRIDE
 ```
