@@ -33,6 +33,9 @@ This interface provides a means of specifying these definitions through [meter d
 **Note:** If no `>M` section is found in the script or if the scripting language is not compiled, the driver reverts to the default `#define` definition(s).  
   
 ## Descriptor Syntax
+This section must be present, but empty  
+> `>D`  
+
 Declare a script `>B` (boot) section to inform the interface to read the meter descriptor(s)
 > `>B`  
 =>[sensor53](Commands#sensor53) r
