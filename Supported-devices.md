@@ -60,3 +60,5 @@ Most ESP82xx based devices are able to run Tasmota. The devices listed below com
     - [**Flashing**](Wemos-D1-Mini#flashing-wemos-with-tasmota)
     - [**Configuration**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
+
+See "[Other Devices](Other-Devices)" for a list of flashing guides for other miscellaneous ESP82xx devices.
