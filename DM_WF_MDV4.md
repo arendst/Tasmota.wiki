@@ -1,6 +1,6 @@
 This Device is based on a Tuya Wi-Fi Module. Refer to ["MCU Based Tuya Dimmers and Switches"](MCU-Based-Tuya-Dimmers-and-Switches) for details.  
 
-![DM_WF_MDV4 Dimmer and Case](https://wiki.richmondmakerlabs.uk/images/5/57/Dimmer_front.jpg)
+![DM_WF_MDV4 Dimmer and Case]](https://wiki.richmondmakerlabs.uk/images/5/57/Dimmer_front.jpg)
 
 This is a 240V Leading Edge Dimmer with a TYWE3S controller and an STM8 MCU
 
