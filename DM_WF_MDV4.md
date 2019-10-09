@@ -10,6 +10,12 @@ The NRST pin of the STM8 needs to be grounded upon boot to disable it, this is b
 
 IO0 from the TYWE3s also needs to be grounded upon boot, otherwise it's normal tasmota flashing procedure.
 
+Header pins from left to right
+*VCC
+*Unknown
+*Ground
+*STM8 NRST
+
 ![Header](https://wiki.richmondmakerlabs.uk/images/8/8c/Dimmer_pins.png)
 
 ![TYWE3S](https://wiki.richmondmakerlabs.uk/images/0/04/TYWE3S.png)
