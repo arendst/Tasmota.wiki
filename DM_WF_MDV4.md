@@ -25,8 +25,8 @@ As per main TuyaMCU page using
    03 | Tuya Tx (107)
 
 ### More information:
-Bought from [ebay https://www.ebay.co.uk/itm/Smart-Wifi-Dimmer-Switch-Support-Tuya-Smart-Life-LED-Light-Timing-Remote-Control/233233166207] 
+Bought from [ebay](https://www.ebay.co.uk/itm/Smart-Wifi-Dimmer-Switch-Support-Tuya-Smart-Life-LED-Light-Timing-Remote-Control/233233166207)
 
-[More info on TYWE3S https://docs.tuya.com/docDetail?code=K8uhkbb1ihp8u]
+[More information on TYWE3S](https://docs.tuya.com/docDetail?code=K8uhkbb1ihp8u)]
 
 
