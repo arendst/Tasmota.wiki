@@ -70,6 +70,7 @@ TIP: If you are using jumper headers use `sleep 15 &&` before your commands, thi
 ## Product Specific guides
 ### [Otim Dimmer](Otim-Dimmer)
 ### [Zemismart Curtain Motor](Zemismart-Curtain-Motor)
+### [DM_WF_MDV4 Leading edge dimmer](DM_WF_MDV4)
 
 ## Product Links:
 
