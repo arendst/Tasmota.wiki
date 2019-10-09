@@ -18,7 +18,7 @@ Header pins from left to right
 
 ![Header](https://user-images.githubusercontent.com/29167124/66513019-1d78d280-ead2-11e9-8a6e-d33e82b60154.png)
 
-![TYWE3S](https://user-images.githubusercontent.com/29167124/66513026-2073c300-ead2-11e9-8376-e9958ba7659e.png)
+![TYWE3S](https://user-images.githubusercontent.com/29167124/66513030-236eb380-ead2-11e9-9887-d87159f2a0ab.png)
 
 ![STM8S003F3P6](https://user-images.githubusercontent.com/29167124/66513040-2669a400-ead2-11e9-9a70-ef29f9c231d0.png)
 
