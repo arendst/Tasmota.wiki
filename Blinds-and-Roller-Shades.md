@@ -84,7 +84,6 @@ There are shutters that have two relays but only need a pulse to start or stop. 
   6. `ShutterSetHalfway<x> 63` (using the value from step #4 above)
   7. `Restart 1`
 
-<!--- 
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition<x>` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose<x>` and `ShutterOpen<x>` moves the shutter more or less to the limit positions and follow this procedure:
 - `ShutterSetHalfway<x> 50` (reset to default)
@@ -101,7 +100,7 @@ If you desire that the %-opening closely match what `ShutterPosition<x>` and web
   `ShutterCalibration<x> 15 50 100 150 180`
 
 Notice that there is no calibration for the 10\% position. On many shutters, there is no movement during the initial phase (i.e., nearly 10% of total time). Therefore the opening could be `0`. This measurement would cause an execution DIV 0 exception. Therefore the first calibration point is 30%. In most cases this is not a large opening so the calibration will be near enough. Yes, until ~10%, the position will be a bit "off" but not enough for concern.
- -->
+
 
 ## Preparation
 ### Sonoff Dual R2 Required Configuration
