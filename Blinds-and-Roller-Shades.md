@@ -31,12 +31,9 @@ Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , 
 
 ## Shutter Commands
 
-<!--- 
-ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
- -->
-
 Command<BR> (x = `1..4`)|Parameters
 -|-
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
