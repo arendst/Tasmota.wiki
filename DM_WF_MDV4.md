@@ -16,11 +16,11 @@ Header pins from left to right
 *Ground
 *STM8 NRST
 
-![Header](https://wiki.richmondmakerlabs.uk/images/8/8c/Dimmer_pins.png)
+![Header](https://user-images.githubusercontent.com/29167124/66513019-1d78d280-ead2-11e9-8a6e-d33e82b60154.png)
 
-![TYWE3S](https://wiki.richmondmakerlabs.uk/images/0/04/TYWE3S.png)
+![TYWE3S]](https://user-images.githubusercontent.com/29167124/66513026-2073c300-ead2-11e9-8376-e9958ba7659e.png)
 
-![STM8 pins](https://wiki.richmondmakerlabs.uk/images/9/97/STM8S003F3P6.png)
+![STM8S003F3P6](https://user-images.githubusercontent.com/29167124/66513040-2669a400-ead2-11e9-9a70-ef29f9c231d0.png)
 
 ### Config:
 As per main TuyaMCU page using
