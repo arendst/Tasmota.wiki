@@ -6,8 +6,8 @@
 **Features**  
 [**Commands**](Commands)  
 [**Rules**](Rules)  
-[**Scripting**](Scripting-Language)  
 [**Smart Home Integrations**](Integrations)   
+[**Scripting**](Scripting-Language)  
   
 **Installation**  
 [**Prerequisites**](Prerequisites)  
@@ -19,15 +19,15 @@
 
 **Device Configuration**  
 [**Templates**](Templates)  
-&nbsp;&nbsp;&nbsp;&nbsp;[**Templates Repository**](https://blakadder.github.io/templates/)  
 [**Modules**](Modules)  
-[**Supported Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/supported-devices)  
+[**Supported Devices**](supported-devices)  
 [**Components**](Components)  
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
-[**Connecting Peripherals**](Connecting-Peripheral-Devices)<br>
+[**Sensors and Controllers**](Supported-Sensors)  
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
+[**Displays**](Displays)  
   
 **Useful Topics**  
 [**MQTT Overview**](MQTT-Overview)  
