@@ -21,6 +21,9 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
 
+**2019-10-10**
+Tasmota development branch is undergoing a big code rewrite of the light driver. Some things might break in the process, be aware of that if you're installing the daily build on a critical device and make sure to report any [issues](https://github.com/arendst/Sonoff-Tasmota/issues).
+
 **2019-07-18**
 
 [OTA flash Tasmota on the new Sonoff DIY devices](Sonoff-DIY)
@@ -40,18 +43,6 @@ Tasmota development [6.5.0.12](../commit/763118b6265b25d317eabfd60234fb558fded1b
 **2019-05-13**
 
 [Shelly 1PM](https://blakadder.github.io/templates/shelly_1PM.html) sensors support is added in 6.5.0.10 development branch. 
-
-**2019-05-06**
-
-Big improvements in lights in 6.5.0.9 development branch. Please report any [issues](../issues) or bugs when found.
-
-**2019-04-15**
-
-Preliminary [Shelly 2.5](https://blakadder.github.io/templates/shelly25.html) support is added in 6.5.0.8 development branch. 
-
-**2019-04-11**
-
-Complete update of the flashing guides, now with pictures.
 
 ## Community
 See [Discord](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) or [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
