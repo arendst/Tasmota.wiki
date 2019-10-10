@@ -7,6 +7,7 @@
 [**Commands**](Commands)  
 [**Rules**](Rules)  
 [**Smart Home Integrations**](Integrations)   
+[**Supported Devices**](supported-devices)  
 [**Scripting**](Scripting-Language)  
   
 **Installation**  
@@ -20,12 +21,11 @@
 **Device Configuration**  
 [**Templates**](Templates)  
 [**Modules**](Modules)  
-[**Supported Devices**](supported-devices)  
 [**Components**](Components)  
 [**Buttons and Switches**](Buttons-and-Switches)  
+[**Sensors and Controllers**](Supported-Sensors)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
-[**Sensors and Controllers**](Supported-Sensors)  
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Displays**](Displays)  
   
