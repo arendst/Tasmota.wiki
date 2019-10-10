@@ -26,20 +26,14 @@
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Connecting Peripherals**](Connecting-Peripheral-Devices)
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
   
 **Useful Topics**  
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
-  
-**For Developers**  
-[**JSON Status Responses**](JSON-Status-Responses)  
-[**Sensor API**](Sensor-API)  
-[**Time Proportioned Output Fork**](Time-Proportioned-Output-support)  
-[**PID Control Fork**](PID-Control-with-Sonoff-Devices)  
-  
-**Cool Projects**  
-[**LEGO Nightstand Switch**](https://jeff.noxon.cc/2018/11/21/lego-nightstand-light-switch/)  
+[**For Developers**](For-Developers)
+[**Cool Projects**](Cool Projects)
+
