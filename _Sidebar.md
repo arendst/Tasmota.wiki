@@ -26,7 +26,7 @@
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
-[**Connecting Peripherals**](Connecting-Peripheral-Devices)
+[**Connecting Peripherals**](Connecting-Peripheral-Devices)<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
   
 **Useful Topics**  
@@ -35,5 +35,5 @@
 [**Energy Saving**](Energy-Saving)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
 [**For Developers**](For-Developers)
-[**Cool Projects**](Cool Projects)
+[**Cool Projects**](Cool-Projects)
 
