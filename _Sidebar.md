@@ -3,20 +3,21 @@
 [**Contributing**](Contributing)  
 [**FAQ & Tips**](FAQ)  
   
-**Features**  
-[**Commands**](Commands)  
-[**Rules**](Rules)  
-[**Smart Home Integrations**](Integrations)   
-[**Supported Devices**](supported-devices)  
-[**Scripting**](Scripting-Language)  
-  
 **Installation**  
 [**Prerequisites**](Prerequisites)  
 [**Hardware Preparation**](Hardware-Preparation)  
 [**Flashing**](Flashing)  
 [**Initial Configuration**](Initial-Configuration)  
 [**MQTT**](MQTT)  
-[**Upgrading**](Upgrading)  
+[**Upgrading**](Upgrading) 
+  
+**Features**  
+[**Commands**](Commands)  
+[**Rules**](Rules)  
+[**Smart Home Integrations**](Integrations)   
+[**Supported Devices**](supported-devices)  
+[**Scripting**](Scripting-Language)  
+ 
 
 **Device Configuration**  
 [**Templates**](Templates)  
