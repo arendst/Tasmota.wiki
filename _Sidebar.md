@@ -34,6 +34,6 @@
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
-[**For Developers**](For-Developers)
+[**For Developers**](For-Developers)<br>
 [**Cool Projects**](Cool-Projects)
 
