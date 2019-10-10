@@ -26,6 +26,8 @@ Feel free to contribute this list
 ### BD/DVD players
 [IR Remote Codes Sony BD-S1500, Common buttons should work across multiple models](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-Sony-BD-S1500)
 
+### Projectors
+[IR Remote Codes Acer K132](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-Acer-K132)
 
 ### Soundbars
 [IR Remote Codes Panasonic SCALL70T](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-Soundbar-Panasonic-SCALL70T)
