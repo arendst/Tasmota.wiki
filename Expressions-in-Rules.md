@@ -16,8 +16,8 @@ Expressions can use of the following operators. They are listed by the order of 
 * `+` and `-`  (addition and subtraction)
 
 **Order of Operations Example**  
-* `1\+2\*2`   results in 5.0 as the multiplication is done first due to its higher priority
-* `(1\+2)\*2`   results in 6.0
+* `1+2*2`   results in 5.0 as the multiplication is done first due to its higher priority
+* `(1+2)*2`   results in 6.0
 
 In addition to numeric constants, the following symbolic values can be used:  
 
