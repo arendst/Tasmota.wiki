@@ -14,10 +14,9 @@
 **Features**  
 [**Commands**](Commands)  
 [**Rules**](Rules)  
+[**Scripting**](Scripting-Language)  
 [**Smart Home Integrations**](Integrations)   
 [**Supported Devices**](supported-devices)  
-[**Scripting**](Scripting-Language)  
- 
 
 **Device Configuration**  
 [**Templates**](Templates)  
