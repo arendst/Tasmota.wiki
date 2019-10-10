@@ -1,4 +1,5 @@
 Information for tool developers:
+
 [**JSON Status Responses**](JSON-Status-Responses)  
 [**Sensor API**](Sensor-API)
 
