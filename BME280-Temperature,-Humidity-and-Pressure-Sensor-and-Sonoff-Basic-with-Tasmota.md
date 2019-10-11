@@ -7,12 +7,12 @@
 * BME280-SCL -> Sonoff-TX
 * BME280-SDA -> Sonoff-RX
 
-![Wirering BME280 with Sonoff BASIC](https://raw.githubusercontent.com/reloxx13/reloxx13.github.io/master/media/tasmota/sonoff-basic-r2/back.jpg)
+![Wiring BME280 with Sonoff BASIC](https://user-images.githubusercontent.com/34340210/66658472-8dd93e00-ec0f-11e9-923b-4183cde09cda.jpg)
 
 NOTE:   
-YOU NEED TO DISABLE SERIAL LOG COMPLETLY TO ALLOW SENSORS ON TX/RX PINS
+YOU NEED TO DISABLE SERIAL LOG COMPLETELY TO ALLOW SENSORS ON TX/RX PINS
 
 
-On Tasmota web interface go to „Configuration->Configure Module“ and set
+On the Tasmota web interface go to `Configuration->Configure Module` and set
 
 ![GPIO setting](https://raw.githubusercontent.com/wasi54/MySonoff/master/BME280-Tasmota-GPIO-Setting.png)
