@@ -1,4 +1,3 @@
-Display support is still in active development.
 
 ## Display Commands
 
