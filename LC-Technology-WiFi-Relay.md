@@ -3,8 +3,8 @@
 The LC Technology relay devices use GPIO1 and GPIO3 for the serial communications used to control the relays. You do not need to specify these in the template. `SerialSend` uses these standard serial communications GPIO by default.
 
 In order to use LC Technology WiFi Relay for 1 relay version:  
-* Set module to Generic (in module configuration and click save)
-* Set GPIO12 as Relay1 (in module configuration and click save)
+* Set module to Generic (18) (in module configuration and click save)
+* Set D3 GPIO0 as Relay1 (21) (in module configuration and click save)
 * Disable SerialLog (type `seriallog 0` in the Tasmota console)
 * Add the following rules typing in the console:
   ```
