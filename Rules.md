@@ -152,6 +152,7 @@ The value of a `Var<x>` and `Mem<x>` can be:
 - %uptime%
 - %sunrise%
 - %sunset%
+- %utctime%
 
 To set the value for `Var<x>` and `Mem<x>` use the command  
 - `Var<x> <value>`
