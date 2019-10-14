@@ -199,3 +199,4 @@ Read more about adding specific [sensors](supported-sensors) or [adding peripher
 |179|DDSU666 Rx|DDSU666 Serial interface|
 |180|SM2135 CLK|SM2135 Clk|
 |181|SM2135 DAT|SM2135 Dat|
+|182|DeepSleep|Deep sleep wake|
