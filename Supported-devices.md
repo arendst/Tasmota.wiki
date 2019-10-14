@@ -10,7 +10,7 @@ Most ESP82xx based devices are able to run Tasmota. The devices listed below com
 - [**Sonoff Dual R2**](sonoff-dual-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
 - [**Sonoff iFan03**](Sonoff-iFan03)
-- [**Sonoff Mini**](Sonoff-DIY)
+- [**Sonoff Mini**](Sonoff-Mini)
 - [**Sonoff Pow**](sonoff-pow)
 - [**Sonoff Pow R2**](sonoff-Pow-R2)
 - [**Sonoff PSA**](Sonoff-PSA)
