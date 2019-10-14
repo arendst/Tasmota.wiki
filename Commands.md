@@ -130,7 +130,8 @@ See also|[`SetOption1`](#SetOption1) - Set button multipress mode<BR>[`SetOption
 <a id="tb-management">Command|Parameters
 :---|:---
 Delay<a id="Delay"></a>|`2..3600` = set delay between two backlog commands with 0.1 second increment
-Emulation<a id="Emulation"></a>|`0` = disable emulation<BR>`1` = enable Belkin WeMo emulation for [Alexa](Alexa)<BR>`2` = enable Hue Bridge emulation for [Alexa](Alexa)
+DeepSleepTime<a id="DeepSleep"></a>|**6.6.0.18**<BR>`0` = disable deep sleep mode *(default)*<BR>`10..86400` = set deep sleep mode time period in seconds
+Emulation<a id="Emulation"></a>|`0` = disable emulation *(default)*<BR>`1` = enable Belkin WeMo emulation for [Alexa](Alexa)<BR>`2` = enable Hue Bridge emulation for [Alexa](Alexa)
 Event<a id="Event"></a>|**5.13.0**<BR>Execute an event to trigger a rule as [documented](Rules#trigger)
 FriendlyName\<x\><a id="FriendlyName"></a>|`1` = Reset friendly name to firmware default<BR>`<value>` = set friendly name (32 char limit)
 Gpios<a id="Gpios"></a>|Show list of available [components](Components#components-list) by name and index<BR>**6.6.0.12**<BR>`255` / `All` Show list of all [components](Components#components-list) by name and index
