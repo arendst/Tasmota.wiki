@@ -1,8 +1,8 @@
-Deep sleep support for up to 1 day (i.e., 86,400 seconds) ([`DeepSleepTime`](Commands#deepsleeptime)). The device will wake up every hour for <0.3 seconds until the deep sleep time is reached.
+Deep sleep support for up to 1 day (i.e., 86,400 seconds) ([`DeepSleepTime`](Commands#deepsleeptime)).
 
-The ESP8266 has a limitation of a maximum of ~71 minutes deep sleep. To overcome the limitation, a short wake-up is performed, the remaining deep sleep time is decremented, and the device is put back in sleep again. The remaining time is stored in RTC memory. As long as the device is powered (e.g., via the battery), this should work fine. Flash memory is not used because of how often this has to occur (every hour) and the time it takes for the flash to be ready takes much longer than the total time to write to the RTC.
+The ESP8266 has a limitation of a maximum of ~71 minutes deep sleep. To overcome the limitation, a short wake-up is performed - the device will wake up every hour for <0.3 seconds until the deep sleep time is reached. The remaining deep sleep time is decremented, and the device is then put back in deep sleep again. The remaining time is stored in RTC memory. As long as the device is powered (e.g., via the battery), this should work fine. Flash memory is not used because of how often this has to occur (every hour) and the time it takes for the flash to be ready takes much longer than the total time to write to the RTC.
 
-`DeepSleepTime` sets the time that the device remains in deep sleep before it returns to full operating mode before returning to deep sleep again. **This cannot be changed!** For example, if you set `DeepSleepTime 3600`, the device will wake up every hour, exactly (e.g., 8:00am, 9:00am, ...). If you define `DeepSleepTime 86400` (i.e., 60*60*24), it will wake-up exactly at 0:00 UTC time - not your local time. If `DeepSleepTime 600`, it will wake-up every 10 minutes (e.g., 8:00, 8:10, 8:20, ...).
+`DeepSleepTime` sets the time that the device remains in deep sleep before it returns to full operating mode before returning to deep sleep again. **This cannot be changed!** For example, if you set `DeepSleepTime 3600`, the device will wake up every hour, exactly (e.g., 8:00am, 9:00am, ...). If you define `DeepSleepTime 86400` (i.e., 60*60*24), it will wake-up exactly at 0:00 UTC time - not your local time. If you define `DeepSleepTime 600`, it will wake-up every 10 minutes (e.g., 8:00, 8:10, 8:20, ...).
 
 To "reset" deep sleep, temporarily disconnect power and the RTC will be wiped on the next reboot. Alternatively, you can define a deep sleep input to temporarily disable deep sleep (described below).
 
@@ -17,12 +17,12 @@ If you want to execute some commands or a special script BEFORE the device goes 
 ### Deep Sleep Algorithm General Timing
 Let's assume you have set `DeepSleepTime 3600` (one hour) and `TelePeriod 300` (five minutes). The device will first wake at 8:00 am. The device will boot and connect Wi-Fi. Next, the correct time must be sync'ed from one of the NTP servers. Now the device has all prerequisites for going into deep sleep.  
 
-Deep sleep is then triggered at the TELEPERIOD event. In this example, it will occur after five minutes. Telemetry will be collected sent (e.g., via MQTT). Now, deep sleep can happen. It changes the LWT topic on MQTT to Offline and calculates the new sleeping time to wake-up at 9:00 am (3600 seconds after the last wake-up). At 9:00 am this same sequence of events happens again.  
+Deep sleep is then triggered at the TELEPERIOD event. In this example, it will occur after five minutes. Telemetry will be collected and sent (e.g., via MQTT). Now, deep sleep can happen. First, `Offline` is published to the LWT topic on MQTT. It then calculates the new sleeping time to wake-up at 9:00 am (3600 seconds after the last wake-up). At 9:00 am this same sequence of events happens again.  
 
 If you want to minimize the time that the device is in operation, decrease TELEPERIOD down to 10 seconds. This period of time is counted **after** MQTT is connected. Also, in this case, the device will wake up at 9:00 am even if the uptime was much smaller. If the device missed a wake-up it will try a start at the next event - in this case 10:00 am.
 
 ## WEMOS D1 side-effects
-I use one GPIO to trigger a BC337 transistor to switch OFF all of my connected devices during deep sleep. I found that not all GPIO behave the same during deep sleep. Some GPIO go HIGH, some LOW, some FOLLOW the relay but work only on FET transistors. As soon as current flows they go LOW. Here is the list of found behavior (D0 excluded because of the wake-up pin):
+Not all GPIO behave the same during deep sleep. Some GPIO go HIGH, some LOW, some FOLLOW the relay but work only on FET transistors. As soon as current flows they go LOW. I use one GPIO to trigger a BC337 transistor to switch OFF all of my connected devices during deep sleep. Here is the list of found behavior (D0 excluded because of the wake-up pin):
 
 * D1: KEEP STATE, go LOW if resistance to ground < infinite
 * D2: KEEP STATE, go LOW if resistance to ground < infinite
