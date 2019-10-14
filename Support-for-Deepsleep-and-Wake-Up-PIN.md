@@ -1,26 +1,28 @@
-DeepSleep support up to 1 day(deepsleeptime=xxx [sec]). Just define deepsleep e.g. 1 day = 86400. (wakes up every hour for <0.3 seconds until time reached. Just set deepsleeptime through serial or MQTT to a value in sec from 10 - 86.400 (1 Day)
+Deep sleep support for up to 1 day (i.e., 86,400 seconds) ([`DeepSleepTime`](Commands#deepsleeptime)). The device will wake up every hour for <0.3 seconds until the deep sleep time is reached.
 
-The general ESP8266 has a limitation of ~71minutes maximum deepsleep. To overcome the limitation there is a small wakeup required, decrease remaining time and go to sleep again. The remaining time is stored in RTC memory. As long as the battery is connected this should work fine. It makes no sense to store in Flash, because of frequency and the start time to ready the flash takes much longer than RTC roundtrip.
+The ESP8266 has a limitation of a maximum of ~71 minutes deep sleep. To overcome the limitation, a short wake-up is performed, the remaining deep sleep time is decremented, and the device is put back in sleep again. The remaining time is stored in RTC memory. As long as the device is powered (e.g., via the battery), this should work fine. Flash memory is not used because of how often this has to occur (every hour) and the time it takes for the flash to be ready takes much longer than the total time to write to the RTC.
 
-The value of deepsleeptime defines the time where it wakes up. This cannot be changed! For example, if you define a deepsleeptime 3600 the device will wake-up exact at the full hour. e.g. 8:00am, 9:00am. If you define deepsleeptime 3600*24 it will wake-up exact at 0:00am UTC time. Not your local time. If deepsleeptime is 600 it will wake-up every 10 minutes. e.g. 8:00, 8:10, 8:20 and so on.
+`DeepSleepTime` sets the time that the device remains in deep sleep before it returns to full operating mode before returning to deep sleep again. **This cannot be changed!** For example, if you set `DeepSleepTime 3600`, the device will wake up every hour, exactly (e.g., 8:00am, 9:00am, ...). If you define `DeepSleepTime 86400` (i.e., 60*60*24), it will wake-up exactly at 0:00 UTC time - not your local time. If `DeepSleepTime 600`, it will wake-up every 10 minutes (e.g., 8:00, 8:10, 8:20, ...).
 
-It also makes it easier to "reset". Just disconnect for a second from power and RTC is wiped on next reboot. Alternative you can define a deepsleep switch for temporarily disable deepsleep. See below.
+To "reset" deep sleep, temporarily disconnect power and the RTC will be wiped on the next reboot. Alternatively, you can define a deep sleep input to temporarily disable deep sleep (described below).
 
-Please be aware that minimum deepsleep time is 15 Seconds and that for a wakeup as always you have to connect the RST pin with the D0/GPIO16 pin because the wake-up signal is sent through D0/GPIO16 to RST
+Please be aware that the minimum deep sleep time is 10 seconds. To wake the device, the RST pin must be connected to the D0/GPIO16 pin because the wake-up signal is sent through D0/GPIO16 to RST.
 
-If you want **temporary to disable the deepsleep** mode you can use any PIN and connect this through a 10k resistor to GROUND. Also using the D0/GPIO16 like in ESPeasy is valid. You can define the PIN in the configuration window as shown below.
+If you want to **temporarily disable deep sleep mode**, you can use any GPIO and connect this through a 10k resistor to GND. Using D0/GPIO16 is acceptable. You can define a `(182) DeepSleep` component as shown below.
 
-![](https://user-images.githubusercontent.com/16225290/38554951-c2c8689e-3cc4-11e8-970a-421147141bdb.png)
+![](https://user-images.githubusercontent.com/34340210/66764675-4d302d80-ee78-11e9-80fb-cca65e57f26d.png)
  
-If you want to execute some command or a special script BEFORE the device goes into deepsleep you can use FUNC_SAVE_BEFORE_RESTART as a predefined hook to implement your own procedure. For sure there is a code change required. If you want to use rules you can use the event System#Save. This will be executed just before the deepsleep
+If you want to execute some commands or a special script BEFORE the device goes into deep sleep you can use FUNC_SAVE_BEFORE_RESTART as a predefined hook to implement your own procedure. This requires you to code your own function and compile your custom firmware. If you want to use rules you can use the `System#Save` trigger. This will be executed just before the device goes into deep sleep.
 
-### General Timing of deepsleep algorithm
-Let's assume you have set deepsleep to 3600 and teleperiod 300. The first start of the device will be 8:00 am.
-The device will start and connect Wifi. Next, a correct time must be got from one of the NTP server. Now the device has all prerequisites for going into deepsleep.
-The Trigger of a deepsleep is the TELEPERIOD event. In this case, the teleperiod will occur after 300seconds (5minutes). Data will be measured and send through e.g. MQTT. Now, deepsleep can happen. It changes the LWT topic on MQTT to Offline and calculates the new sleeping time to wake-up at 9:00 am (3600sec after the last wakeup). At 9:00 am all things happen again.
-If you want to minimize the uptime you can decrease TELEPERIOD down to 10 seconds. Time will count AFTER MQTT is connected. Also, in this case, the device will wake up at 9:00 am even if the uptime was much smaller. If the device missed a wake-up it will try a start at the next event. In this case 10:00 am.
+### Deep Sleep Algorithm General Timing
+Let's assume you have set `DeepSleepTime 3600` (one hour) and `TelePeriod 300` (five minutes). The device will first wake at 8:00 am. The device will boot and connect Wi-Fi. Next, the correct time must be sync'ed from one of the NTP servers. Now the device has all prerequisites for going into deep sleep.  
 
-I found some side-effects on the WEMOS D1 that I want to share. I use one GPIO to trigger a BC337 transistor to switch OFF all of my connected devices during deepsleep. I found out that not all PIN behave the same during deepsleep. Some PINs go HIGH, some LOW, some FOLLOW the relay but work only on FET transistors. As soon as current flow they go LOW. Here is the list of found behavior (D0 excluded because of the wake-up pin):
+Deep sleep is then triggered at the TELEPERIOD event. In this example, it will occur after five minutes. Telemetry will be collected sent (e.g., via MQTT). Now, deep sleep can happen. It changes the LWT topic on MQTT to Offline and calculates the new sleeping time to wake-up at 9:00 am (3600 seconds after the last wake-up). At 9:00 am this same sequence of events happens again.  
+
+If you want to minimize the time that the device is in operation, decrease TELEPERIOD down to 10 seconds. This period of time is counted **after** MQTT is connected. Also, in this case, the device will wake up at 9:00 am even if the uptime was much smaller. If the device missed a wake-up it will try a start at the next event - in this case 10:00 am.
+
+## WEMOS D1 side-effects
+I use one GPIO to trigger a BC337 transistor to switch OFF all of my connected devices during deep sleep. I found that not all GPIO behave the same during deep sleep. Some GPIO go HIGH, some LOW, some FOLLOW the relay but work only on FET transistors. As soon as current flows they go LOW. Here is the list of found behavior (D0 excluded because of the wake-up pin):
 
 * D1: KEEP STATE, go LOW if resistance to ground < infinite
 * D2: KEEP STATE, go LOW if resistance to ground < infinite
@@ -31,48 +33,41 @@ I found some side-effects on the WEMOS D1 that I want to share. I use one GPIO t
 * D7: HIGH, go LOW if resistance to ground < infinite
 * D8: LOW
 
-## Explanation of loglevel 5 Output:
-`13:08:43 MQT: hm/status/sonoff/INFO3 = {"RestartReason":"Deep-Sleep Wake"}`
+## Log Output Explanation
+_(logging level `5`)_  
 
-MQTT connect set the system to READY. In this case, is TELEPERIOD=10, therefore in 10sec from now reporting will start.
+`13:08:43 MQT: hm/status/sonoff/INFO3 = {"RestartReason":"Deep-Sleep Wake"}`  
+When MQTT connects, this sets the system to READY. In this example, TELEPERIOD is 10. Therefore 10 seconds from now reporting will start.  
 
-`13:08:44 APP: Boot Count 84`
+`13:08:44 APP: Boot Count 84`  
+`13:08:44 CFG: Saved to flash at F4, Count 96, Bytes 3824`  
+TELEPERIOD is reached. DATETIME is set. Go for reporting.
 
-`13:08:44 CFG: Saved to flash at F4, Count 96, Bytes 3824`
+```
+13:08:48 MQT: tele/sonoff/STATE = {"Time":"2019-09-04T13:08:48","Epoch":1567595328,"Uptime":"0T00:00:14","UptimeSec":14,"Heap":24,"SleepMode":"Dynamic","Sleep":50,"LoadAvg":20,"MqttCount":1,"Wifi":{"AP":1,"SSId":"MyWLAN","BSSId":"AA:FF:AA:AA:AA:AA","Channel":11,"RSSI":100,"LinkCount":1,"Downtime":"0T00:00:08","DeepSleep":300,"Heap":25160}}
+13:08:48 MQT: tele/sonoff/SENSOR = {"Time":"2019-09-04T13:08:48","Epoch":1567595328,"ANALOG":{"A0":8}}
+```
 
-TELEPERIOD==10 is reached, DATETIME is ok. Go for reporting
+Status and telemetry sent. Now start shutdown procedure.  
 
-`13:08:48 MQT: tele/sonoff/STATE = {"Time":"2019-09-04T13:08:48","Epoch":1567595328,"Uptime":"0T00:00:14","UptimeSec":14,"Heap":24,"SleepMode":"Dynamic`
-`","Sleep":50,"LoadAvg":20,"MqttCount":1,"Wifi":{"AP":1,"SSId":"MyWLAN","BSSId":"AA:FF:AA:AA:AA:AA","Channel":11,"RSSI":100,"LinkCount":1,"Downtime"`
-`:"0T00:00:08","DeepSleep":300,"Heap":25160}}`
+First, send MQTT offline.  
+`13:08:48 MQT: state/sonoff/LWT = Offline`  
 
-`13:08:48 MQT: tele/sonoff/SENSOR = {"Time":"2019-09-04T13:08:48","Epoch":1567595328,"ANALOG":{"A0":8}}`
+Deep sleep is 300 seconds. Therefore +-30 sec is allowed as the deviation between the proposed time between wake-up and real time between wake-up. Reporting in 0.1sec. In this case wake-up was one second late.  
+`13:08:48 Timeslip 0.1 sec:? -300 < -10 < 300`  
 
+If the error is in the range, this is tagged as a normal wake up where drift can we recalculated  
+`13:08:48 Normal deepsleep? 1`  
 
-All send. Now start shutdown procedure. First, send MQTT offline
+Recalculate a new drift that is a multiplier for the next wake-up in 1/10000. In this case, the multiplier is 1.0257  
+`13:08:48 % RTC new drift 10257`  
 
-`13:08:48 MQT: state/sonoff/LWT = Offline`
+And for information: New target wake-up time  
+`13:08:48 Next wakeup 2019-09-04T13:10:00`  
 
-Deepsleep is 300 sec. Therefore +-30 sec is allowed as the deviation between the proposed time between wakeup and real-time between wakeup. Reporting in 0.1sec. In this case wakeup was 1 sec late.
-
-`13:08:48 Timeslip 0.1 sec:? -300 < -10 < 300`
-
-If the error is in the range this is tagged as a normal wakeup where drift can we recalculated
-
-`13:08:48 Normal deepsleep? 1`
-
-Recalculate a new drift that is a multiplier for the next wakeup in 1/10000. In this case, the multiplier is 1.0257
-
-`13:08:48 % RTC new drift 10257`
-
-Just for information: New target wakeup time
-
-`13:08:48 Next wakeup 2019-09-04T13:10:00`
-
-Based on runtime and the error in the last loop a new sleeping time will be calculated. This will be multiplied with the deepsleep_slip and ideally, the device will wake up at the time above.
-
+Based on run time and the error in the last loop, a new sleeping time will be calculated. This will be multiplied by the `deepsleep_slip` and, ideally, the device will wake up at the time above.  
 `13:08:48 Sleeptime 285 sec, deepsleep_slip 10257`
 
-The effectiveness of the compensation can be seen here. Instead of typically 160-200sec you get it most time better than 10sec. In a 1h deepsleep cycle
+The effectiveness of the compensation can be seen here. Instead of typically 160-200 seconds, most times it is better than 10 seconds in a one hour deep sleep cycle.
 
 ![TempComp](https://github.com/stefanbode/stefanbode.github.io/blob/master/images/deepsleep_comp.png)
