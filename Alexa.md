@@ -12,4 +12,6 @@ Use `Belkin WeMo` for devices with a single relay or `Hue Bridge` for devices wi
 
 For control of lights, color control (introduced in version 6.5.0.9 (development)), on/off, and dimming is supported. Enable `Hue Bridge` emulation in Tasmota and perform a device discovery in the Alexa app. No skill needs to be added to Alexa. Select Hue Bridge V1 as the device type.
 
-**Note: Hue Bridge emulation does not support sensors.**
+**Note: Alexa Hue integration requires a physical Alexa device. The app alone is not enough.**  
+
+**Note: Hue Bridge emulation does not support sensors.**  
