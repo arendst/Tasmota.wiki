@@ -1,6 +1,5 @@
 ### [List of supported sensors](https://docs.google.com/spreadsheets/d/e/2PACX-1vRBFqaP5QAFmT8iIYBxrn-EQp7-SrkxL6tb0OjpqtBxDEsmkiWCFei3sFyA_UXoqlbs3CqtEdOfC6Pa/pubhtml?gid=1029939700&single=true)
 
-- [**A4988**](A4988-Stepper-Motor-Controller)  Stepper Motor Controller
 - **ADS1x15**  A/D Converter (I<sup>2</sup>C)
 - [**AM312**](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor) PIR Motion Sensor
 - [**APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
@@ -53,10 +52,11 @@
 - **SHT1x**  Temperature and Humidity sensor (I<sup>2</sup>C)
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) Humidity & Temperature Sensor
 - **SI114x**  UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
-- [**Smart Meter Interface (SML,OBIS,EBUS,MODBUS,RAW,COUNTER)**](smart-meter-interface) (Serial)
+- [**Smart Meter Interface**](smart-meter-interface) (Serial)
 - [**Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) (I<sup>2</sup>C)
 - **SolaX X1**  SolaX X1 inverter (Serial)
 - **SPS30**  Particulate Matter (PM) sensor (I<sup>2</sup>C)
+- [**Stepper Motor Controller**](A4988-Stepper-Motor-Controller)  
 - **TM1638**  8 Switch, LED and 7 Segment Unit sensor (GPIO)
 - [**TSL2561**](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor) Luminosity Sensor
 - **TX20**  La Crosse Wind (Anemometer) sensor (GPIO)
