@@ -25,14 +25,18 @@ There are six corresponding GPIO [components](Components) for this Tasmota drive
 `A4988 MS2 (174)`  
 `A4988 MS3 (175)`  
 
-The minimal configuration for the A4988 are the `DIR` and `STEP` signals. In such a configuration the motor will be permanently powered and microstepping will be set to 1/1 (full steps). Detailed information about the A4988 controller can be found in the [datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx).  
+The minimal configuration are the `DIR` and `STEP` signals. In such a configuration the motor will be permanently powered and microstepping will be set to 1/1 (full steps).
 
-#### A4988 Microstepping Configuration  
+### A4988 Controller
+Detailed information about the A4988 controller can be found in the [datasheet](http://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx).  
+
+#### Microstepping Configuration  
 ![A4988-Truth-Table](https://user-images.githubusercontent.com/34340210/66860427-2d256a80-ef5b-11e9-9979-47778140661f.png)
 
 ### DRV8825 Controller
-The A4988 is directly pin compatible with the DRV8825. Only the number of microsteps is different (there are more on the DRV8825).
-#### DRV8825 Microstepping Configuration  
+The DRV8825 is directly pin compatible with the A4988. The microstepping increment settings are different. Also, there is one additional option on the DRV8825.
+
+#### Microstepping Configuration  
 ![DRV8825 -Truth-Table](https://user-images.githubusercontent.com/34340210/66860425-2d256a80-ef5b-11e9-95cf-6625833eea87.png)
 
 ## Operation
