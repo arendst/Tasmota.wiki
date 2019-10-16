@@ -26,6 +26,7 @@ USE_SCRIPT_HUE | enable `>H` section (Alexa Hue emulation)
 USE_SCRIPT_STATUS | enable `>U` section (receive JSON payloads)
 USE_BUTTON_EVENT | enable `>b` section (detect button state changes)
 SUPPORT_MQTT_EVENT | enables support for subscribe unsubscribe  
+SCRIPT_STRIP_COMMENTS | enables stripping comments when attempting to paste a script that is too large to fit
 USE_TOUCH_BUTTONS | enable virtual touch button support with touch displays
 USE_24C256 | enables use of 24C256 I<sup>2</sup>C EEPROM to expand script buffer (defaults to 4k)  
 USE_SCRIPT_FATFS | enables SD card support (on SPI bus). Specify the CS pin number. Also enables 4k script buffer  
@@ -120,7 +121,14 @@ status JSON Messages arrive here
 executed on button state change  
 `bt[x]` read button state (x = `1.. MAX_KEYS`)  
 example:  
-print button event =>\%bt[1]\%  
+if bt[1]==0  
+then  
+print falling edge of button1  
+endif  
+if bt[1]==1  
+then  
+print rising edge of button1  
+endif 
   
 >`>J`  
 The lines in this section are published via MQTT in a JSON payload on [TelePeriod](Commands#teleperiod). Requires compiling with `#define USE_SCRIPT_JSON_EXPORT `.  
@@ -181,9 +189,11 @@ If a Tasmota `SENSOR` or `STATUS` or `RESULT` message is not generated or a `Var
 `pc[x]` = pulse counter value  (x = 1..4)  
 `tbut[x]` = touch screen button state  (x = 1..N)  
 `sw[x]` = switch state  (x = 1..N)  
+`bt[x]` = button state  (x = 1..N) only valid in section >b  (if defined USE_BUTTON_EVENT)  
 `pin[x]` = GPIO pin level (x = 0..16)  
 `pn[x]` = GPIO for sensor code x. 99 if none  
 `pd[x]` = defined sensor for GPIO x. 999 if none  
+`sht[x]` = shutter position (x = 1..N) (if defined USE_SHUTTER)  
 `gtmp` = global temperature  
 `ghum` = global humidity  
 `gprs` = global pressure  
@@ -239,6 +249,7 @@ If you define a variable with the same name as a special variable that special v
 **Variable Substitution**  
 - A single percent sign must be given as `%%`  
 - Variable replacement within commands is allowed using `%varname%`. Optionally, the decimal places precision for numeric values may be specified by placing a digit (`%Nvarname%`, N = `0..9`) in front of the substitution variable (e.g., `Humidity: %3hum%%%` will output `Humidity: 43.271%`)   
+- Linefeed and carriage return may be defined by \n and \r  
 
 **Special** commands:  
 `print` or `=> print` prints to the log for debugging  
