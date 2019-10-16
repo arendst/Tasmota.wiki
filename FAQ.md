@@ -354,7 +354,7 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - Mesh Networks are supported
   - Most Routers of brands Ubiquity and Fritzbox don't produces conflicts or disconnections
 
-* 2.3.0 (**this core has security issues**)
+* 2.3.0 (**this core has many security issues**)
   - Not all Tasmota features work
   - Modem Sleep works to save energy (see [Energy Saving](Energy-Saving))
   - Web UI is slower
@@ -366,7 +366,7 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - Some Routers of brands (Ubiquiti and Fritzbox) produce conflicts and disconnections
   - If the Wi-Fi router has auto channel, channel switching is reliably  managed by this core 
 
-* 2.4.2 (**avoid this core version**):
+* 2.4.2 (**avoid this core version, has security issues too**):
   - All Tasmota features work
   - Modem Sleep doesn't work but Tasmota has a CPU dynamic sleep to save energy, so it is not a big issue for this core
   - Web UI is faster
