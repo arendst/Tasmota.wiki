@@ -251,7 +251,7 @@ then
             case "queryFW" :
                 publish("broker", "cmnd/" + device_id + "/status", "2")
             case "upgrade" : {
-                publish("broker", "cmnd/" + device_id + "/otaurl", "http://sonoff.maddox.co.uk/tasmota/sonoff.bin")
+                publish("broker", "cmnd/" + device_id + "/otaurl", "http://thehackbox.org/tasmota/sonoff.bin")
                 publish("broker", "cmnd/" + device_id + "/upgrade", "1")
             }
         }
