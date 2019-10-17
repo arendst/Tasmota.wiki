@@ -385,18 +385,25 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
 
 ### Configuration problems 
 
-Can cause boot loops, items to not appear, wrong config values, etc
+Configuration problems can cause boot loops, devices which will not appear (i.e., no `sonoff-xxxx` AP) or connect to Wi-Fi or appear, erratic behavior, etc.
 
-By default, this firmware tries to preserve the existing config (to support automated updates via OTA upgrades), but various things can happen that cause the existing config to be a problem. Its frequent when upgrading from old releases without following the [migration path](Upgrading#migration-path-for-older-releases).
+By default, the firmware tries to preserve the existing configuration (to support automated updates via OTA upgrades). However, various things can happen that cause the existing configuration to be a problem, e.g., when upgrading from old releases without following the [migration path](Upgrading#migration-path-for-older-releases).
 
-When you change the settings in the code, that doesn't directly change the settings on the running machine when you load it. What happens is that when it boots up, the firmware looks to see if it has a valid config (is it an upgrade to an older Tasmota version), and if the CFG_HOLDER value is in the right place,it assumes that the existing config is valid. If it doesn't find the right value, it assumes that this is not an upgrade and takes the compiled-in config data and writes it out to the config area.
+When code updates change the values or the way settings are used, those code changes don't directly change the settings on the running device when you load the new firmware. What happens is that when it boots up, the firmware looks to see if it has a valid configuration (is it an upgrade from an older Tasmota version), and if the CFG_HOLDER value is in the right place, it assumes that the existing configuration is valid. If it doesn't find the right value, it assumes that this is not a "simple" upgrade and takes the compiled-in configuration settings and writes them out to the configuration area.
 
-There are multiple ways to force the config to what's set in my_user_config to recover a system.
+There are multiple ways to force the configuration to what is set in the firmware binary (`my_user_config` and `user_config_override.h`), i.e., firmware defaults, in order to recover a device.  
+- Hold the button (`Button1`) down, if available, for 40 seconds  
+- Issue `Reset 1` command via the console, MQTT, or HTTP  
+- Cycle power following this procedure: **(6.6.0.18)**  
+  Unplug the device for several seconds (>30) to ensure that the volatile memory clears, specifically, the real time clock (RTC) memory.  
 
-1. hold button1 down for 40 seconds
-2. issue a reset command (``reset 1`` via the web console, ``/cmnd/sonoff/reset 1`` via mqtt)
-3. change the value of CFG_HOLDER in my_user_config and re-flash the device (CFG_HOLDER is a 0xYYYYDDMM setup. Just change it to today. Any future updates should not be hindered by that).
+  Initiate a power cycling procedure:  
+  - Apply power for 1-2 seconds but less than 8 seconds and unplug the device.
+  - Wait 1-2 seconds and repeat step 1
+  - Cycle power four (4) times in this manner
 
+  On the following powering up of the device, _all the device settings_ will be reset to the defaults of the firmware binary originally flashed on the device.  
+- Change the value of CFG_HOLDER, compile the firmware, and OTA update the device  
 
 ## I cannot find an answer here
-Check the [Troubleshooting](Troubleshooting) section or join [Discord](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) or [Community Forum](https://groups.google.com/d/forum/sonoffusers) for direct help from our community.
+Check the [Troubleshooting](Troubleshooting) section or join [Discord](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota), or the [Community Forum](https://groups.google.com/d/forum/sonoffusers) for assistance from other Tasmota users.  
