@@ -396,9 +396,10 @@ There are multiple ways to force the configuration to what is set in the firmwar
   Unplug the device for several seconds (>30) to ensure that the volatile memory clears, specifically, the real time clock (RTC) memory.  
 
   Initiate a power cycling procedure:  
-  - Apply power for 1-2 seconds but less than 8 seconds and unplug the device.
-  - Wait 1-2 seconds and repeat step 1
-  - Cycle power four (4) times in this manner
+  1. Apply power for 1-2 seconds but less than 8 seconds and unplug the device.
+  2. Wait 1-2 seconds and repeat step _i_  
+
+  &nbsp;&nbsp;&nbsp;&nbsp;Cycle power four (4) times in this manner
 
   On the following powering up of the device, _all the device settings_ will be reset to the defaults of the firmware binary originally flashed on the device.  
 - Change the value of CFG_HOLDER, compile the firmware, and OTA update the device  
