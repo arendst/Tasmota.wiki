@@ -96,6 +96,9 @@ Features that are not available in any release build have to be enabled in sourc
 |WS2812|✓|-|✓|-|✓|✓|✓|-|
 |WS2812_DMA|-|-|-|-|-|-|-|-|
 |ARILUX_RF|✓|-|-|-|✓|✓|-|-|
+|SHUTTER|-|-|-|-|-|-|-|-|
+|DEEPSLEEP|-|-|-|-|-|-|-|-|
+|EXS_DIMMER|-|-|-|-|-|-|-|-|
 |SR04|✓|-|-|-|✓|✓|✓|-|
 |TM1638|-|-|-|-|✓|-|-|-|
 |**Feature/Sensor**|**sonoff**|**bas**|**cla**|**min**|**sns**|**knx**|**dsp**|**ir**|
