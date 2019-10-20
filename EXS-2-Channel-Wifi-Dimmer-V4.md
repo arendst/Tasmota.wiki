@@ -34,7 +34,7 @@ Bevor Sie die Firmware flashen, muss das Modul mit 230V (Lötpads "230V IN" und 
 ![](https://pi-gate.net/images/menu.png)  
 
 # Example setup with DHT22
-DHT wire 
+DHT wiring<br> 
 VCC       - header VCC<br> 
 Ground    - header GND<br> 
 Data line - to GPIO14
