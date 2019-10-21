@@ -14,8 +14,6 @@ Configure as a `Tuya Dimmer (54)` (support as a BASE module was introduced in 6.
 - [Module](https://user-images.githubusercontent.com/34905120/47967431-4a537880-e02b-11e8-955b-ee9843bd222d.jpg)
 <BR>
 
-[`SetOption65 0`](Commands#setoption65) - Disable slider control
-
 #### Flashing
 
 This device uses a Tuya TYWE3S Wi-Fi PCB module.  An easy soldering method is to take several Dupont style jumper wires, cut one end off, and apply a bit of solder to each stripped end.  This will keep the wire flexible and prevent any circuit board pads from ripping off.  Apply a bit of solder to each pad necessary to flash (double check your pin-outs).  Once the wire and pad have solder simply put the two together and apply a bit of heat and they will join together.  
