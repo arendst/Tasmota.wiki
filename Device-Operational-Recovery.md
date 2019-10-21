@@ -18,6 +18,8 @@ Listed below are a few ways to reset the device to what is set in the firmware b
 
   On the following powering up of the device, _all the device settings_ will be reset to the defaults of the firmware binary originally flashed on the device.  
 
+  If your region experiences regular brownouts (rapid succession power outages), you may wish to disable this feature to avoid unwanted device settings resets. Use [`SetOption65 1`](Commands#setoption65) to disable this device recovery feature.
+
 The device should operate without instabilities before attempting to configure the device in any way. If the device still does not, follow these steps if you are able to configure its Wi-Fi and connect:
 1. Configure the device as `Generic (18)`
 2. Perform an OTA upgrade specifically to [`sonoff-minimal.bin`](http://thehackbox.org/tasmota/sonoff-minimal.bin). Taking this intermediate step ensures that the firmware will be reloaded. Since Tasmota performs a version comparison before performing the OTA update, explicitly changing the firmware that is on the device will ensure that the firmware is indeed replaced in the next step.
