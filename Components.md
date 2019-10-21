@@ -200,5 +200,5 @@ Read more about adding specific [sensors](supported-sensors) or [adding peripher
 |180|SM2135 CLK|SM2135 Clk|
 |181|SM2135 DAT|SM2135 Dat|
 |182|DeepSleep|Deep sleep wake|
-|183|EXS Reset|EXS Dimmer Reset|
+|183|EXS Enable|EXS Dimmer Enable|
 
