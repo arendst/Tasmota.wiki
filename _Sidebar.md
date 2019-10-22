@@ -6,7 +6,7 @@
 [**Flashing**](Flashing)  
 [**Initial Configuration**](Initial-Configuration)  
 [**MQTT**](MQTT)  
-[**Upgrading**](Upgrading) 
+[**Upgrading**](Upgrading)     
 [**FAQ & Tips**](FAQ)  
   
 **Features**  
@@ -24,7 +24,7 @@
 [**Sensors and Controllers**](Supported-Sensors)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
-[**TuyaMCU**](TuyaMCU)
+[**TuyaMCU**](TuyaMCU)    
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Displays**](Displays)  
   
