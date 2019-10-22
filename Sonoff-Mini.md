@@ -8,11 +8,12 @@ Several free GPIO are available. The the OTA jumper pin is the most accessible a
 
 GPIO|Description
 :-:|-
-|0|Button
-|1|TX
-|2|Available
-|3|RX
-|4|S2 (external switch input)
-|12|Relay and red LED
-|13|Blue LED
-|16|OTA jumper pin
+0|Button
+1|TX
+2|Available
+3|RX
+4|S2 (external switch input)
+12|Relay and red LED
+13|Blue LED
+16|OTA jumper pin
+GND|S1 (external switch input)
