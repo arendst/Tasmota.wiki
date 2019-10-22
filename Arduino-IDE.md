@@ -1,6 +1,6 @@
 ## **How to setup and configure Arduino IDE for Tasmota compilation and upload.**
 
-**It is not recommended to use Arduino IDE for compiling Tasmota firmware, use gitpod or VSC to build.**
+**It is not recommended to use Arduino IDE for compiling Tasmota firmware, use [Gitpod](https://github.com/arendst/Sonoff-Tasmota/wiki/Compiling-Tasmota-on-Gitpod) or [VSC](https://github.com/arendst/Sonoff-Tasmota/wiki/Visual-Studio-Code) to build.**
 **For these IDEs, setup is much easier and Tasmota project is already configured for.**
 **At the moment it is _**NOT**_ possible to build Tasmota with Arduino IDE and the recommended core pre 2.6.!**
 
