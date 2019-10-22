@@ -1,5 +1,3 @@
-[**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)  
-  
 **Installation**  
 [**Prerequisites**](Prerequisites)  
 [**Hardware Preparation**](Hardware-Preparation)  
@@ -9,24 +7,22 @@
 [**Upgrading**](Upgrading)     
 [**FAQ & Tips**](FAQ)  
   
-**Features**  
-[**Commands**](Commands)  
-[**Rules**](Rules)  
-[**Scripting**](Scripting-Language)  
-[**Smart Home Integrations**](Integrations)   
-[**Supported Devices**](supported-devices)  
-
-**Device Configuration**  
+**How to Use**  
 [**Templates**](Templates)  
 [**Modules**](Modules)  
 [**Components**](Components)  
+[**Commands**](Commands)  
+[**Rules**](Rules)  
+[**Scripting**](Scripting-Language)  
 [**Buttons and Switches**](Buttons-and-Switches)  
 [**Sensors and Controllers**](Supported-Sensors)  
 [**Status LEDs**](Status-LED)  
 [**Lights**](Lights)  
 [**TuyaMCU**](TuyaMCU)    
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
 [**Displays**](Displays)  
+[**Supported Devices**](supported-devices)  
+[**Smart Home Integrations**](Integrations)   
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
   
 **Useful Topics**  
 [**MQTT Overview**](MQTT-Overview)  
@@ -35,6 +31,6 @@
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
 [**For Developers**](For-Developers)<br>
 [**Cool Projects**](Cool-Projects)
-
 [**What's New!**](What's-New)  
-[**Contributing**](Contributing)  
+
+[**How to Contribute?**](Contributing)  
