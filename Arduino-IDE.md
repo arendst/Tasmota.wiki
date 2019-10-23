@@ -6,7 +6,7 @@
 ## Download Arduino IDE
 - Download Arduino IDE from https://www.arduino.cc/en/main/software
 
-I prefer a *dedicated standalone version* of the IDE allowing easy ESP8266 file manipulation and library management. This can be achieved by downloading the Arduino IDE ZIP file for non admin install.
+It is recommended to use a *dedicated standalone version* of the IDE allowing easy ESP8266 file manipulation and library management. This can be achieved by downloading the Arduino IDE ZIP file for non admin install.
 
 ## Install Arduino IDE
 - Windows: Unzip the installation file to a known folder.
