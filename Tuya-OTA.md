@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/5904370/67276336-c6590180-f4c4-11e9-812c-9bd8979d467c.png" align="right" width="300"> </img>
+<img src="https://user-images.githubusercontent.com/5904370/67487311-fbed1e80-f66d-11e9-8d82-28b4c451abba.png" align="right" width="80"> </img><img src="https://user-images.githubusercontent.com/5904370/67487232-de1fb980-f66d-11e9-9717-a457d225effa.png" align="right" width="80"> </img>
 
 [Tuya](http://tuya.com/) devices are sold under numerous brand names but they're all identifiable by the fact that they connect with these phone apps: "[Smart Life](https://play.google.com/store/apps/details?id=com.tuya.smartlife)" or "[Tuya Smart](https://play.google.com/store/apps/details?id=com.tuya.smart)". They incorporate different types of [Tuya Wi-Fi modules](http://en.hysiry.com/products.aspx?TypeId=10) internally.
 
