@@ -65,7 +65,7 @@ Each module is assigned a number which is used in [Template configuration](templ
 <a id="ObiSocket">	</a>	51	|	Obi Socket	|	
 <a id="Teckin">	</a>	52	|	Teckin	|	
 <a id="APLICWDP303075">	</a>	53	|	APLIC WDP303075	|	
-<a id="TuyaDimmer">	</a>	54	|	Tuya Dimmer	|	Enable and process data via software or hardware serial interface using component 107 and 108. Change the baud rate to 9600 bps. Process all buttons
+<a id="TuyaMCU">	</a>	54	|	TuyaMCU	|	Enable and process data via software or hardware serial interface using component 107 and 108. Change the baud rate to 9600 bps. Process all buttons
 <a id="GosundSP1v23">	</a>	55	|	Gosund SP1 v23	|	
 <a id="ArmtronixDimmers">	</a>	56	|	Armtronix Dimmers	|	Enable and process data via software or hardware serial interface using component 148 and 149. Change baudrate to 115200 bps.
 <a id="SK03OutdoorTuya">	</a>	57	|	SK03 Outdoor (Tuya)	|	
