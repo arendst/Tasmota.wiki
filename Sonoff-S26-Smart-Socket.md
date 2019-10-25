@@ -19,8 +19,6 @@ Apply rosin to shaved wires. Solder tin to the flats on the module.(First put so
 
 Alternative solder points available for 3V3, GND and RX on the underside of the mainboard.
 
-| Jumper | Pin     |
-| ---    | ---     |
 | J1     | 3V3     |
 | J2     | GND     |
 | J3     | GPIO-12 |
