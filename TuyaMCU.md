@@ -43,3 +43,4 @@ Entry is removed when `fnId` or `dpId` is `0`.
 
 When no parameters are provided `TuyaMCU` prints the current mapped values.    
 
+## [TuyaMCU Configurations](TuyaMCU-Configurations)
