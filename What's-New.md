@@ -1,7 +1,7 @@
 See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/_changelog.ino) for planned features.
 
 ## Version 6.7.0 20191025
-* Remove support for WPS and SmartConfig in favour of Web server (!) based WifiManager (#6680)
+* Remove support for WPS and SmartConfig in favour of Web server (!) based WifiManager [#6680](#6680)
 * Remove binary sonoff-classic (#6680)
 * Remove command SetOption2
 * Remove default DS18B20 driver and only support define USE_DS18x20 (#6647)
