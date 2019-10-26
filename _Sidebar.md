@@ -20,6 +20,7 @@
 [**Lights**](Lights)  
 [**TuyaMCU**](TuyaMCU)    
 [**Displays**](Displays)  
+[**Shutters**](blinds-and-roller-shades)    
 [**Supported Devices**](supported-devices)  
 [**Smart Home Integrations**](Integrations)   
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
