@@ -17,7 +17,7 @@
 * [**KNX IP Protocol**](#knx)
 * [**Displays**](#displays)
 * [**Stepper Motors**](#Stepper-Motors)
-* [**Blinds, Shutters, and Roller Shades**](#blinds-shutters-and-roller-shades)
+* [**Blinds, Shutters and Roller Shades**](#blinds-shutters-and-roller-shades)
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
