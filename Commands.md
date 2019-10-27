@@ -238,13 +238,14 @@ Scale\<x\><a id="Scale"></a>|Scale value from a low and high limit to another lo
 CalcRes<a id="CalcRes"></a>|Current calculation resolution&emsp;  » v6.4.0<BR>`0..7` = set number of decimal places to be used in `Add`, `Sub`, `Mult` and `Scale`
 
 ### [Timers](Timers)
+» v5.13.1
 
 <a id="tb-timers">Command|Parameters
 :---|:---
-Latitude<a id="Latitude"></a>|`<value>` = set latitude&emsp;  » v6.13.1<BR>
-Longitude<a id="Longitude"></a>|`<value>` = set longitude&emsp;  » v5.13.1
-Timers<a id="Timers"></a>|Timers control&emsp;  » v5.13.0<br>`0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`&emsp;  » v5.13.0<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](Timers#timerJSON)
+Latitude<a id="Latitude"></a>|`<value>` = set latitude
+Longitude<a id="Longitude"></a>|`<value>` = set longitude
+Timers<a id="Timers"></a>|Timers control<br>`0` = disable all timers&emsp;  » v6.2.0<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
+Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`<BR>`0` = clear parameters for Timer\<x\>&emsp;  » v6.2.0<BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using JSON payload with names and values of data pairs from the table below
 
 ### [Sensor](Sensor-Configuration)
 Note: Information on sensors documented below is transmitted in the Tasmota telemetry message
@@ -444,13 +445,11 @@ SSerialSend\<x><a id="SSerialSend"></a>|`<string>`<BR>Send using software serial
 TuyaSend\<x><a id="TuyaSend"></a>|`<dpId>,<value>`<BR>Send value to dpId when module TuyaMCU is configured<BR>x = `1..5`<BR>`1` = send appending `\n` (newline) ()<BR>`2` = send<BR>`3` = replace escape characters and send (&emsp;  » v6.5.0)<BR>`4` = send as binary. Data in serial response messages is encoded as hex strings &emsp;  » v6.2.0<BR>`5` = send as hex. Data in serial response messages is encoded as hex strings &emsp;  » v6.3.0
 
 ### mp3-player 
+» v6.6.0
 
 The MP3 Player driver is based on the one from DFRobot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the identical Serial Control Command structure can be used.
 
-&emsp;  » v6.6.0
-<a id="tb-mp3">
-
-Command|Parameters
+<a id="tb-mp3">Command|Parameters
 :---|:---
 MP3DAC<a id="MP3DAC"></a>|`0` = DAC on *(default)*<BR>`1` = DAC off
 MP3Device<a id="MP3Device"></a>|Specify playback device<BR>`1` = USB<BR>`2` = SD Card *(default (also defaults on reset or power cycle))*
@@ -474,7 +473,6 @@ MP3Volume<a id="MP3Volume"></a>|`0..100` = set Volume
 <a id="DomoticzUpdateTimer"></a>DomoticzUpdateTimer|Show current update timer value in seconds<BR>`0` = disable sending interim Domoticz status *(default)*<BR>`1..3600` = send status to Domoticz in defined intervals
 
 ### [KNX](KNX-Features)
-
 
 <a id="tb-knx">Command|Parameters
 :---|:---
@@ -508,10 +506,10 @@ KNX_CB\<x\><a id="KNX_CB"></a>|Setup Group Address to Receive Data/Commands <BR>
 16|Button 8|
 
 ### [Displays](Displays)
-
+» v6.3.0
 <a id="tb-displays">Command|Parameters
 |:--- |:---
-Display<a id="Display"></a>|Show current display setting as a JSON payload&emsp;  » v6.3.0
+Display<a id="Display"></a>|Show current display setting as a JSON payload
 DisplayAddress<a id="DisplayAddress"></a>|`0..255` Set display module address
 DisplayDimmer<a id="DisplayDimmer"></a>|`0` Turn the display off<BR> `1..100` Turn the display on<BR>`0..100` Set display luminosity *(only on 8x8 Dot-Matrix displays)*
 DisplayMode<a id="DisplayMode"></a>|`0..5` Set to display [predefined content](Displays#displaymode-parameters) according to display type
@@ -527,7 +525,7 @@ DisplayWidth<a id="DisplayWidth"></a>|Specify the display width in pixels *(SSD1
 DisplayHeight<a id="DisplayHeight"></a>|Specify the display height in pixels *(SSD1306 only)*&emsp;  » v6.6.0.2
 
 ### [Stepper Motors](A4988-Stepper-Motor-Controller) 
-&emsp;  » v6.6.0.12
+» v6.6.0.12
 
 <a id="tb-stepperMotors">Command|Parameters
 |:--- |:---
@@ -539,7 +537,7 @@ MotorRotate<a id="MotorRotate"></a>|`integer` Rotate the motor the given number 
 MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
 
 ### [Blinds, Shutters and Roller Shades](Blinds-and-Roller-Shades)
-&emsp;  » v6.6.0.14
+» v6.6.0.14
 
 <a id="tb-shutters">Command<BR> (x = `1..4`)|Parameters
 -|-
