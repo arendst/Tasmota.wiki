@@ -1,3 +1,5 @@
+&emsp;  » v5.13.1
+
 To control a device locally 16 timers are programmable. They can be configured with the `Timer<x>` command followed by a JSON payload with optional parameters. For example:
 
 Timer 1 will ENABLE output of POWER1 at exactly 2:23 every Tue/Wed and Sat
@@ -17,10 +19,10 @@ Timer1 {"Arm":1,"Mode":2,"Time":"-2:23","Window":0,"Days":"11TW11S","Repeat":1,"
 
 Command|Parameters
 :---|:---
-Latitude<a id="Latitude"></a>|**5.13.1**<BR>`<value>` = set latitude
-Longitude<a id="Longitude"></a>|**5.13.1**<BR>`<value>` = set longitude
-Timers<a id="Timers"></a>|**5.13.0**<BR>Timers control<BR>&emsp;  » v6.2.0<BR>`0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-Timer\<x\><a id="Timer"></a>|**5.13.0**<BR>Parameters for Timer\<x\> where x = `1..16`<BR>&emsp;  » v6.2.0<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using [JSON payload](#timerJSON) with names and values of data pairs from the [table below](#timerJSON)
+Latitude<a id="Latitude"></a>|`<value>` = set latitude
+Longitude<a id="Longitude"></a>|`<value>` = set longitude
+Timers<a id="Timers"></a>|Timers control<BR>&emsp;  » v6.2.0<BR>`0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
+Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`<BR>&emsp;  » v6.2.0<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using JSON payload with names and values of data pairs from the table below
 
 JSON Name|JSON Value
 :---|:---
