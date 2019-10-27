@@ -138,7 +138,7 @@ Since the majority of devices have a power on/off functions on dpId 1 its mapped
 
 ***Mapping a relay or switch to a dpId that is not Data Type 0x01 (simple on/off) might result in unwanted power toggling (f.e. dpId sends value of 4 which toggles the relay to Power 4 aka blink mode***
 
-More on [TuyaMCU configuration of specific devices](tuyamcu-configurations)
+### More on [TuyaMCU configuration of specific devices](tuyamcu-configurations)
 
 # TuyaSend
 **Requires latest development version, not supported in 6.7.1**
