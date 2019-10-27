@@ -507,6 +507,7 @@ KNX_CB\<x\><a id="KNX_CB"></a>|Setup Group Address to Receive Data/Commands <BR>
 
 ### [Displays](Displays)
 » v6.3.0
+
 <a id="tb-displays">Command|Parameters
 |:--- |:---
 Display<a id="Display"></a>|Show current display setting as a JSON payload
