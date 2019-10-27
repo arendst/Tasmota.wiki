@@ -116,7 +116,7 @@ Hardware and software serial interface, RF, IR and TuyaMCU are also supported ba
 
 Trigger           | When it occurs |
 ------------------|----------------|
-|TuyaMcuReceived#Data=\<hex_string><a id="SerialReceivedData"></a>| whenever \<hex_string> is received with [TuyaMCU](tuyamcu) component|
+|TuyaReceived#Data=\<hex_string><a id="TuyaReceivedData"></a>| whenever \<hex_string> is received with [TuyaMCU](tuyamcu) component|
 |SerialReceived#Data=\<string><a id="SerialReceivedData"></a>| whenever \<string> is received via hardware serial|
 |SSerialReceived#Data=\<string>| whenever \<string> is received via software serial|
 |IrReceived#Data=801<a id="IrReceivedData"></a>| whenever an IR signal for a RC5 remote control button 1 is received|
