@@ -449,7 +449,8 @@ TuyaSend\<x><a id="TuyaSend"></a>|`<dpId>,<value>`<BR>Send value to dpId when mo
 The MP3 Player driver is based on the one from DFRobot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the identical Serial Control Command structure can be used.
 
 &emsp;  » v6.6.0
-<a id="tb-mp3">Command|Parameters
+<a id="tb-mp3">
+Command|Parameters
 :---|:---
 MP3DAC<a id="MP3DAC"></a>|`0` = DAC on *(default)*<BR>`1` = DAC off
 MP3Device<a id="MP3Device"></a>|Specify playback device<BR>`1` = USB<BR>`2` = SD Card *(default (also defaults on reset or power cycle))*
