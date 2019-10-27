@@ -14,6 +14,7 @@
 [**Commands**](Commands)  
 [**Rules**](Rules)  
 [**Scripting**](Scripting-Language)  
+[**Timers**](Timers)  
 [**Buttons & Switches**](Buttons-and-Switches)  
 [**Sensors & Controllers**](Supported-Sensors)  
 [**Status LEDs**](Status-LED)  
