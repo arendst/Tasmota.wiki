@@ -13,5 +13,5 @@ In the Configuration -> Configure Module page, select **Module Type: "18 Generic
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/tasmota_module_config.jpg">
 
-# Link to Wemos hardware and documentation information
+# Link to Wemos hardware & documentation
 DOCS dot WEMOS dot CC(https://docs.wemos.cc/en/latest/)
