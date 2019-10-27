@@ -219,7 +219,7 @@ Subscribe<a id="Subscribe"></a>|Subscribes to an MQTT topic and assigns an Event
 SwitchTopic<a id="SwitchTopic"></a>|`<value>` = set MQTT switch topic (32 chars max)<BR>`0` = disable use of MQTT switch topic<BR>`1` = set MQTT switch topic to device `%topic%`<BR>`2` = reset MQTT switch topic to firmware default (`MQTT_SWITCH_TOPIC`) *(default = `0`)*<BR>[Read more](Buttons-and-switches) about this.<BR>_If using MQTT to issue this command, if it is used with the device `GroupTopic`, the command will not be executed._
 TelePeriod<a id="TelePeriod"></a>|`0` = disable telemetry messages<BR>`1` = reset telemetry period to firmware default (`TELE_PERIOD`)<BR>`10..3600` = set telemetry period in seconds *(default = `300`)*
 Topic<a id="Topic"></a>|`1` = reset MQTT topic to firmware default (`MQTT_TOPIC`) and restart<BR>`<value>` = set MQTT topic (32 chars max) **and** `ButtonTopic` and restart.<BR>*If using MQTT to issue this command, if it is used with the device `GroupTopic`, the command will not be executed.*
-Unsubscribe<a id="Unsubscribe"></a>|Unsubscribe from topics subsribed to with [`Subscribe`](#subscribe) &emsp;  » v6.5.0<BR>= unsubscribe all topics<BR>`<eventName>` = unsubscribe from a specific MQTT topic
+Unsubscribe<a id="Unsubscribe"></a>|Unsubscribe from topics subsribed to with [`Subscribe`](#subscribe) &emsp;  » v6.5.0<BR>`  ` = unsubscribe all topics<BR>`<eventName>` = unsubscribe from a specific MQTT topic
 See also|[`SetOption4`](#setoption4) - Return MQTT response as `RESULT` or `%COMMAND%` topic<BR>[`SetOption10`](#setoption10) - Main topic change behavior
 
 ### [Rules](Rules)
