@@ -197,7 +197,7 @@ ButtonTopic<a id="ButtonTopic"></a>|`<value>` = set MQTT button topic (32 chars 
 FullTopic<a id="FullTopic"></a>|`1` = reset MQTT fulltopic to firmware default (`MQTT_FULLTOPIC`) and restart<BR>`<value>` = set MQTT fulltopic (100 chars max) and restart. Use of [optional %prefix%, %topic%, %hostname%, and %id% substitution tokens](MQTT#mqtt-topic-definition) is allowed.<br>*If using MQTT to issue this command, if it is published to the device `GroupTopic`, _you must ensure uniqueness of the resulting fulltopic on each destination device by using one or more of these substitution tokens._*
 GroupTopic<a id="GroupTopic"></a>|`1` = reset MQTT group topic to firmware default (`MQTT_GRPTOPIC`) and restart<BR>`<value>` = set MQTT group topic (32 chars max) and restart
 MqttClient<a id="MqttClient"></a>|`1` = reset MQTT client to firmware config (`MQTT_CLIENT_ID`) and restart<BR>`<value>` = set MQTT client (32 chars max) and restart.<BR>You can use the `%06X` substitution token to replace with last six characters of MAC address.<BR>_If using MQTT to issue this command, if it is used with the device `GroupTopic`, the command will not be executed._
-MqttFingerprint<a id="MqttFingerprint"></a>|&emsp;  » v513.1**<BR>*TLS needs to be enabled in firmware for this command*<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)
+MqttFingerprint<a id="MqttFingerprint"></a>|*TLS needs to be enabled in firmware for this command*&emsp;  » v5.13.1<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)
 MqttHost<a id="MqttHost"></a>|`0` = clear MQTT host field and allow mDNS to find MQTT host<BR>`1` = reset MQTT host to firmware default (`MQTT_HOST`) and restart<BR>`<value>` = set MQTT host (32 chars max) and restart (do NOT use `.local`)
 MqttPassword<a id="MqttPassword"></a>|`0` = clear MQTT password<BR>`1` = reset MQTT password to firmware default (`MQTT_PASS`) and restart<BR>`<value>` = set MQTT password (32 chars max) and restart
 MqttPort<a id="MqttPort"></a>|`1` = reset MQTT port to firmware default (`MQTT_PORT`) and restart<BR>`<value>` = set MQTT port between 2 and 32766 and restart
@@ -207,8 +207,8 @@ PowerRetain<a id="PowerRetain"></a>|MQTT [power retain state](PowerOnState-Confi
 Prefix1<a id="Prefix1"></a>|`1` = reset MQTT command subscription prefix to firmware default (`SUB_PREFIX`) and restart<BR>`<value>` = set MQTT command subscription prefix (10 chars max) and restart
 Prefix2<a id="Prefix2"></a>|`1` = reset MQTT status prefix to firmware default (`PUB_PREFIX`) and restart<BR>`<value>` = set MQTT status prefix (10 chars max) and restart
 Prefix3<a id="Prefix3"></a>|`1` = Reset MQTT telemetry prefix to firmware default (`PUB_PREFIX2`) and restart<BR>`<value>` = set MQTT telemetry prefix (10 chars max) and restart
-Publish<a id="Publish"></a>|&emsp;  » v5.13.0<BR>`<topic> <payload>` = MQTT publish any topic and optional payload
-Publish2<a id="Publish2"></a>|&emsp;  » v6.2.0<BR>`<topic> <payload>` = MQTT publish any topic and optional payload with retain flag
+Publish<a id="Publish"></a>|`<topic> <payload>` = MQTT publish any topic and optional payload&emsp;  » v5.13.0
+Publish2<a id="Publish2"></a>|`<topic> <payload>` = MQTT publish any topic and optional payload with retain flag&emsp;  » v6.2.0
 SensorRetain<a id="SensorRetain"></a>|`0` = disable use of sensor MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on message `tele/%topic%/SENSOR`
 StateText1<a id="StateText1"></a>|`<value>` = set `OFF` state text (10 chars max)
 StateText2<a id="StateText2"></a>|`<value>` = set `ON` state text (10 chars max)
