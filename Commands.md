@@ -423,6 +423,7 @@ SetOption68<a id="SetOption68"></a>|Multi-channel PWM instead of a single light&
 SetOption69<a id="SetOption69"></a>|**Deprecated** in favor of [DimmerRange](#DimmerRange) &emsp;  »6.6.0.18<br>By default Tuya dimmers won't dim below 10% because some don't function very well that way.&emsp;  »6.6.0.5<BR>`0` = disable Tuya dimmer 10% lower limit<BR>`1` = enable Tuya dimmer 10% lower limit *(default)*
 SetOption71<a id="SetOption71"></a>|Set DDS238 Modbus register for active energy&emsp;  »6.6.0.14<BR>`0` = set primary register *(default)*<BR>`1` = set alternate register
 SetOption72<a id="SetOption72"></a>|Set reference used for total energy &emsp;  »6.6.0.15<BR>`0` = use firmware counter *(default)*<BR>`1` = use energy monitor (e.g., PZEM-0xx, SDM120, SDM630, DDS238, DDSU666) hardware counter
+SetOption73<a id="SetOption73"></a>|Set HTTP Cross-Origin Resource Sharing (CORS) &emsp;  »7.0.0.1<BR>`0` = disable CORS *(default)*<BR>`1` = enable CORS
 SetOption80<a id="SetOption80"></a>|[Blinds and shutters](blinds-and-shutters) support&emsp;  »6.6.0.14<BR>`0` = disable blinds and shutters support *(default)*<BR>`1` = enable blinds and shutters support
 SetOption81<a id="SetOption81"></a>|Set PCF8574 component behavior for all ports&emsp;  »6.6.0.14<BR>`0` = set as regular state *(default)*<BR>`1` = set as inverted state
 
