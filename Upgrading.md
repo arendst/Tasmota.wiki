@@ -99,8 +99,8 @@ You can set up OTA url and initiate OTA upgrade from TDM using GUI.
 
 [**OTA over SCP**](OTA-over-SCP) - setup and configure "OTA over SCP" upload for PlatformIO
 
-## Migration path
-Until now several versions of Tasmota have been released starting with the C version Sonoff-MQTT-OTA followed by Sonoff-MQTT-OTA-Arduino and Sonoff-Tasmota.
+# Migration path
+Until now several versions of Tasmota have been released starting with the C version Sonoff-MQTT-OTA followed by Sonoff-MQTT-OTA-Arduino, Sonoff-Tasmota and ultimately Tasmota.
 
 Migrating from one version to the next versions is mostly painless as the settings are saved in the same location in flash and newer settings are appended.
 
