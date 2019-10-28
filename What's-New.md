@@ -1,4 +1,4 @@
-See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/_changelog.ino) for planned features.
+See [development build changelog](https://github.com/arendst/Tasmota/blob/development/tasmota/_changelog.ino) for planned features.
 
 ## Version 6.7.0 20191025
 * Remove support for WPS and SmartConfig in favour of Web server (!) based WifiManager [#6680](#6680)
