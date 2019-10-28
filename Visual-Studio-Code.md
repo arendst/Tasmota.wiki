@@ -17,7 +17,7 @@ Download the latest Tasmota version from https://github.com/arendst/Tasmota and 
 Copy all files from the Tasmota Source code into your VSC working folder.
 
 ## Compile Tasmota
-Start VSC and select ``File`` - ``Open Folder...` to point to the working folder.
+Start VSC and select ``File`` - ``Open Folder...`` to point to the working folder.
 
 **Note:** Press `Ctrl` + `Shift` + `P` and type `PlatformIO` to see all options.
 
