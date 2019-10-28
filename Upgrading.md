@@ -107,7 +107,7 @@ Migrating from one version to the next versions is mostly painless as the settin
 As said, mostly painless. There are some deviations to this rule as I rearranged the flash. In the next list you'll find an overview of supported migrations paths.
 
 * No migration from **Sonoff-MQTT-OTA** to **Sonoff-MQTT-OTA-Arduino** or **Sonoff-Tasmota**.  
-  The settings flash lay-out and OTA image locations are different from the Arduino versions
+  The settings flash layout and OTA image locations are different from the Arduino versions
 * Easy migration from **Sonoff-MQTT-OTA-Arduino 1.0.11** to **Sonoff-Tasmota 3.9.x**.  
   After installing Sonoff-Tasmota for the first time some settings need to be adjusted via web configuration or MQTT commands.
 * Easy migration from **Sonoff-MQTT-OTA-Arduino 3.1.0** to **Sonoff-Tasmota 4.x**.  
