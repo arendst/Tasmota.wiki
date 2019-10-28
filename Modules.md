@@ -83,4 +83,4 @@ Each module is assigned a number which is used in [Template configuration](templ
 <a id="SYF05">	</a>	69	|	SYF05	|	
 <a id="SonoffL1">	</a>	70	|	Sonoff L1	|	
 <a id="SonoffIFan03">	</a>	71	|	Sonoff iFan03	|	
-<a id="EXSDimmer">	</a>	71	|	EX-Store Dimmer	|	
+<a id="EXSDimmer">	</a>	72	|	EX-Store Dimmer	|	
