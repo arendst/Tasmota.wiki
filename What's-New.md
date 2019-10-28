@@ -1,5 +1,7 @@
 See [development build changelog](https://github.com/arendst/Tasmota/blob/development/tasmota/_changelog.ino) for planned features.
-
+## Version 6.7.1 20191026
+* Fix on energy monitoring devices using PowerDelta Exception0 with epc1:0x4000dce5 = Divide by zero (#6750)
+* Fix Script array bug (#6751)
 ## Version 6.7.0 20191025
 * Remove support for WPS and SmartConfig in favour of Web server (!) based WifiManager [#6680](#6680)
 * Remove binary sonoff-classic (#6680)
