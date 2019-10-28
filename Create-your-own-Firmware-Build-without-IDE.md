@@ -197,9 +197,9 @@ The result will be here: `./.pioenvs/<build-flavour>/firmware.bin`
 .pioenvs/tasmota/firmware.bin
 .pioenvs/tasmota-minimal/firmware.bin
 .pioenvs/tasmota-basic/firmware.bin
-.pioenvs/sonoff-knx/firmware.bin
+.pioenvs/tasmota-knx/firmware.bin
 .pioenvs/tasmota-sensors/firmware.bin
-.pioenvs/sonoff-display/firmware.bin
+.pioenvs/tasmota-display/firmware.bin
 .pioenvs/tasmota-BG/firmware.bin
 .pioenvs/tasmota-BR/firmware.bin
 .pioenvs/tasmota-CN/firmware.bin
