@@ -14,7 +14,7 @@ Make sure to select the official PlatformIO.org *PlatformIO IDE* extension and s
 Download the latest Tasmota version from https://github.com/arendst/Tasmota and unzip to a known folder.
 
 ### Copy files
-Copy all files from the Tasmota release Source code into your VSC working folder.
+Copy all files from the Tasmota Source code into your VSC working folder.
 
 ## Compile Tasmota
 Start VSC and select ``File`` - ``Open Folder...` to point to the working folder.
