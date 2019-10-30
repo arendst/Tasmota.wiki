@@ -1,4 +1,4 @@
-You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for a more technical explanation. 
+You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for more. 
 
 ### Sensors
 More about [sensor configuration.](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
