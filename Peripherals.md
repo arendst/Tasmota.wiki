@@ -44,7 +44,7 @@ More about [sensor configuration.](https://github.com/arendst/Sonoff-Tasmota/wik
 - **PCF8574** 8-port I\/O Expander (I<sup>2</sup>C)
 - **PMS3003-5003-7003**  Particle Concentration sensor (Serial)
 - [**PN532**](PN532) NFC/RFID controller
-- [**PZEM-0XX**](PZEM-Energy-Monitoring-Custom-Devices) Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
+- [**PZEM-0XX**](PZEM-0XX) Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
 - [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)  Microwave Radar Presence detection
 - [**RDM6300**](Wemos-D1-Mini-and-RDM6300) 125Khz RFID Module
 - **RX-4M50RR30SF / RX-AM8SF**  RF Sensor receiver (GPIO)

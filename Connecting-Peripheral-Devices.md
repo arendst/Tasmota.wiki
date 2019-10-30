@@ -1,3 +1,3 @@
 
-- [**Sensors and Controllers**](Supported-Sensors)  
+- [**Sensors and Controllers**](Peripherals)  
 - [**Displays**](Displays)  

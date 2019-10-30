@@ -26,7 +26,7 @@ In Tasmota a `Switch` is any switch or push-button additionally connected to a f
 - [mechanical toggle switch](https://en.wikipedia.org/wiki/Switch#Toggle_switch) - also called a rocker switch
 - [capacitive touch switch](https://en.wikipedia.org/wiki/Touch_switch)  
 - [reed switch](https://en.wikipedia.org/wiki/Reed_switch) 
-- [PIR](https://en.wikipedia.org/wiki/Passive_infrared_sensor) - even though it's technically a  sensor it is configured as a switch in Tasmota
+- [PIR](https://en.wikipedia.org/wiki/Passive_infrared_sensor) - even though it's technically a  sensor it is [configured as a switch in Tasmota](PIR-Motion-Sensors)
 - [mechanical push-button](https://en.wikipedia.org/wiki/Push-button) 
 
 By default a switch toggles the corresponding relay. Every time the switch gets flipped, the relay changes its state (ON or OFF). Apart from the default toggling of the relay, switches can be configured to send messages to different MQTT topics, or send commands to other Tasmota devices. 

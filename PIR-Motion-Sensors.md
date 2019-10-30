@@ -38,9 +38,10 @@ Pin marked VOUT is connected to a free GPIO pin on the device.
 
 This PIR goes to off state after a few seconds so we need to use this rule *instead* of the one in the example. 
 ```
-Rule1 on switch1#state=1 do backlog publish stat/%topic%/PIR1 ON; RuleTimer1 30 endon on Rules#Timer=1 do publish stat/%topic%/PIR1 OFF endon`
-With this it will stay ON for 30 seconds then send OFF message and the timer restarts every time there's an ON trigger.
+Rule1 on switch1#state=1 do backlog publish stat/%topic%/PIR1 ON; RuleTimer1 30 endon on Rules#Timer=1 do publish stat/%topic%/PIR1 OFF endon
 ```
+With this it will stay ON for 30 seconds then send OFF message and the timer restarts every time there's an ON trigger.
+
 
 ## HC-SR501
 
