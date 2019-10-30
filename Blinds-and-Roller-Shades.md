@@ -26,14 +26,15 @@ There are three shutter modes which are defined according to the PulseTime and I
 **After setting the options for shutter mode, the device must be rebooted.** Otherwise, the sliders won't be available in the web UI, and the `ShutterOpenDuration<x>`and  `ShutterCloseDuration<x>` commands will report "Shutter unknown". Send `ShutterRelay<x> 1` and check what `ShutterMode` is displayed:
 ```
 Shutter accuracy digits: 1
-Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , Max Way: 20000, Opentime 10.0 [s], Closetime 10.0 [s], CoedffCalc: c0: 0, c1 200, c2: 200, c3: 0, c4: 0, binmask 3, is inverted 1, ShutterMode 0
+Shutter 0 (Relay:1): Init. Pos: 20000 [100 %], Open Vel.: 100 Close Vel.: 100 , Max Way: 20000, Opentime 10.0 [s], Closetime 10.0 [s], CoedffCalc: c0: 0, c1 200, c2: 200, c3: 0, c4: 0, binmask 3, is inverted 1, ShutterMode 0, motordelay 0
 ```
 
 ## Shutter Commands
 
 Command<BR> (x = `1..4`)|Parameters
 -|-
-ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration. Real position in cm must be put in at 30 50 70 90 percent
+ShutterMotordelay\<x><a id="ShutterMotordelay"></a>|`0.00 .. 12.75` sec *(default = `0`) define the time that a motor needs to start AFTER power has switched on.
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
@@ -80,6 +81,12 @@ There are shutters that have two relays but only need a pulse to start or stop. 
   5. `ShutterClose<x>`
   6. `ShutterSetHalfway<x> 63` (using the value from step #4 above)
   7. `Restart 1`
+
+### Dealing with delays after power on
+Some motors need up to 1 sec after power on before they start moving. You can validate the effect if moving up and down in one step is correct but doing this in smaller steps result in a shift of the position. First step validation. Report cm of opening:
+1. `Shutterposition<x> 30` your reference_position
+2. `Shutterposition<x> 80` your max_position
+3. `Shutterposition<x> 30` back to start point. Must be the same as 1. Otherwise Closeduration must be adapted.
 
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition<x>` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose<x>` and `ShutterOpen<x>` moves the shutter more or less to the limit positions and follow this procedure:
