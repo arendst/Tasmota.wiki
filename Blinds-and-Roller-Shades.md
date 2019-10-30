@@ -37,7 +37,7 @@ ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position 
 ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>Define the time, in seconds, it takes to fully close the shutter. A fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
-ShutterMotordelay\<x><a id="ShutterMotordelay"></a>|`0.00 .. 12.75` sec *(default = `0`)*<BR>Define the time, in seconds, that it takes the motor to start moving once power is turned on on.
+ShutterMotorDelay\<x><a id="ShutterMotorDelay"></a>|`0.00 .. 12.75` sec *(default = `0`)*<BR>Define the time, in seconds, that it takes the motor to start moving once power is turned on.
 ShutterOpenDuration\<x><a id="ShutterOpenDuration"></a>|`1..255` *(default = `10`)*<BR>time, in seconds, to fully open the shutter. Fraction of a second can be specified (e.g. `45.7`).
 ShutterOpen\<x><a id="ShutterOpen"></a>|Engage the relay to open the shutter. This action can be requested at any time.
 ShutterPosition\<x><a id="ShutterPosition"></a>|`0..100`<BR>`0` = Closed, `100` = Open<BR>If the shutter is inverted (e.g., if used with KNX), `100` = Closed, `0` = Open<BR>A shutter position change can be requested at any time. The shutter will stop and revert or update to the requested position. The shutter's actual position will be saved _**after**_ the movement is completed. In this case, the position will be restored during reboot. An interruption during shutter movement (e.g., a device restart) will lose the current position.
@@ -82,25 +82,6 @@ There are shutters that have two relays but only need a pulse to start or stop. 
   6. `ShutterSetHalfway<x> 63` (using the value from step #4 above)
   7. `Restart 1`
 
-### Dealing with delays after power on
-Some motors need up to 1 sec after power on before they start moving. You can validate the effect if moving up and down in one step is correct but doing this in smaller steps result in a shift of the position. First step validation. Report cm of opening:
-1. `Shutterposition<x> 30` your `reference_position`
-2. `Shutterposition<x> 80` your `max_position`
-3. `Shutterposition<x> 30` back to start point. Must be the same as 1. Otherwise, `ShutterCloseduration` must be adapted.
-4. `Shutterposition<x> 50`
-5. `Shutterposition<x> 70`
-6. `Shutterposition<x> 80` if you reach not `max_position` you have a problem with motordelay. Report position as `real_max`
-
-Calculate motordelay with the current formula. You can finetune in 0.05sec steps if required:
-
-`Shuttermotordelay =  ((max_position-real_max) / 2) / (((100/80) * max_position) / Shutteropenduration)`
-
-for example 0.65sec.
-
-7. `Shuttermotordelay<x> 0.65`
-
-Close shutter and repeat step 1. to 6.
-
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition<x>` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose<x>` and `ShutterOpen<x>` moves the shutter more or less to the limit positions and follow this procedure:
 - `ShutterSetHalfway<x> 50` (reset to default)
@@ -118,6 +99,23 @@ If you desire that the %-opening closely match what `ShutterPosition<x>` and web
 
 Notice that there is no calibration for the 10\% position. On many shutters, there is no movement during the initial phase (i.e., nearly 10% of total time). Therefore the opening could be `0`. This measurement would cause an execution DIV 0 exception. Therefore the first calibration point is 30%. In most cases this is not a large opening so the calibration will be near enough. Yes, until ~10%, the position will be a bit "off" but not enough for concern.
 
+### Motor movement delays
+Some motors need up to one second after power is turned on before they start moving. You can confirm if you are having this issue if opening and closing as a single action works properly but doing this in smaller steps result in a shift of the position.  
+1. `Shutterposition<x> 30`  
+   Measure the shutter position. This is the `reference_position`
+2. `Shutterposition<x> 80`  
+   Measure the shutter position. This is the `max_position`
+3. `Shutterposition<x> 30`  
+   Return the shutter to starting position. This must be the same position as measured in step #1 (`reference_position`). If not, `ShutterCloseDuration` must be adjusted.  
+4. `Shutterposition<x> 50`  
+5. `Shutterposition<x> 70`  
+6. `Shutterposition<x> 80`    
+   If you do not reach `max_position` you have a motor delay problem. Measure the shutter position. This is the `real_max`. Use this value in the calculation below.  
+7. `ShutterMotorDelay<x> <delay>`  
+   Motor `<delay>` calculation - fine tune in 0.05 second increments (e.g. `0.65`) as required.  
+   `<delay> =  ((max_position-real_max) / 2) / (((100/80) * max_position) / ShutterOpenDuration)`
+
+Close the shutter and repeat this procedure until the motor delay is set properly.  
 
 ## Preparation
 ### Sonoff Dual R2 Required Configuration
