@@ -88,7 +88,7 @@ Since the majority of devices have a power on/off functions on dpId 1 its mapped
 
 ***Mapping a relay or switch to a dpId that is not a simple on/off function (data Type 1) might result in unwanted power toggling (f.e. dpId sends value of 4 which toggles the relay to Power 4 aka blink mode)***
 
-###  [Device Configurations](tuyamcu-configurations)
+###  Device Configurations
 - [Dimmers](tuyamcu-configurations#dimmer)
 - [Switches or plugs](tuyamcu-configurations#switches)
 - [Curtain motors](tuyamcu-configurations#curtain-motor)
