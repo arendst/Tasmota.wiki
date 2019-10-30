@@ -1,7 +1,7 @@
 You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for more. 
 
-### Sensors
-More about [sensor configuration.](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
+### Sensors and controllers
+More about [configuration.](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
 
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*  
 - **ADS1x15**  A/D Converter (I<sup>2</sup>C)
