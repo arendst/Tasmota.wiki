@@ -13,7 +13,7 @@ If you wish to expand a device with your own component, after properly wiring ev
 
 ![GPIO assign](https://user-images.githubusercontent.com/5904370/58193269-e771b800-7cc2-11e9-9bb6-8d425a1fa3b2.png)
 
-Read more about adding specific [sensors](supported-sensors) or [adding peripherals to a device](Expanding-Sonoffs).
+Read more about adding specific [sensors](supported-sensors) or [adding peripherals to a device](Expanding-Tasmota).
 
 ### Components List
 |#|Name|Description

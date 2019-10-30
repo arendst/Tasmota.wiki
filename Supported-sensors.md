@@ -1,7 +1,7 @@
 ### [List of supported sensors](https://docs.google.com/spreadsheets/d/e/2PACX-1vRBFqaP5QAFmT8iIYBxrn-EQp7-SrkxL6tb0OjpqtBxDEsmkiWCFei3sFyA_UXoqlbs3CqtEdOfC6Pa/pubhtml?gid=1029939700&single=true)
 
 - **ADS1x15**  A/D Converter (I<sup>2</sup>C)
-- [**AM312**](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor) PIR Motion Sensor
+- [**AM312**](PIR-Motions-Sensors#AM312) PIR Motion Sensor
 - [**APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) CO<sub>2</sub> Meter Datalogger
 - [**BH1750**](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor) Luminosity Sensor
@@ -18,7 +18,7 @@
 - [**HM16/HM17**](iBeacon-driver)  Bluetooth iBeacon reader (Serial)
 - **HR-E**  Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
-- [**HC-SR501**](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor) PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="250" align="right" />
+- [**HC-SR501**](PIR-Motions-Sensors#HC-SR501) PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="250" align="right" />
 - **HTU21**  Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711**  Load Cell sensor (GPIO)
 - **INA219**  High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
@@ -69,8 +69,8 @@
 ## Expanding your devices
 *(written originally for D1 mini but the majority of the information applies to other peripherals)*  
 - [Sensor Configuration](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
-- [Wiring additional things to a module](Expanding-Sonoffs)<img src="https://user-images.githubusercontent.com/5904370/53279684-f8864980-3712-11e9-9451-da6259bae2ea.png" width="250" align="right" />
-  - [Connecting a Switch](Expanding-Sonoffs#connect-switch)
+- [Wiring additional things to a module](Expanding-Tasmota)<img src="https://user-images.githubusercontent.com/5904370/53279684-f8864980-3712-11e9-9451-da6259bae2ea.png" width="250" align="right" />
+  - [Connecting a Switch](Expanding-Tasmota#connect-switch)
   - [LEGO nightstand switch using Sonoff SV](https://jeff.noxon.cc/2018/11/21/lego-nightstand-light-switch/)
   - [Add a physical button to Sonoff Basic](https://translate.google.com/translate?hl=en&sl=auto&tl=en&u=https%3A%2F%2Fwww.domo-blog.fr%2Fajouter-un-bouton-physique-au-sonoff-basic%2F)
 - [Push Button Wiring and Control](Control-a-Sonoff-using-a-remote-button)
@@ -79,5 +79,5 @@
 - [Modify KaKu to WKaKu Power Socket](Modify-KaKu-to-WKaKu-Power-Socket)
 - [Defining new module types](Adding-new-Module-types)
 - [GPIO Locations](GPIO-Locations)
-- [Usable Pins](Expanding-Sonoffs#usable-pins)
+- [Usable Pins](Expanding-Tasmota#usable-pins)
 - [Sensor API Documentation](Sensor-API)
