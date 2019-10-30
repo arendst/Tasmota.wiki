@@ -543,8 +543,9 @@ MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns 
 
 <a id="tb-shutters">Command<BR> (x = `1..4`)|Parameters
 -|-
-ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration
-ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>time, in seconds, to fully close the shutter. Fraction of a second can be specified (e.g. `45.7`).
+ShutterCalibration\<x><a id="ShutterCalibration"></a>|Granular shutter position calibration. Real position in cm must be put in at 30 50 70 90 percent
+ShutterMotordelay\<x><a id="ShutterMotordelay"></a>|`0.00 .. 12.75` sec *(default = `0`)*<BR>Define the time, in seconds, that it takes the motor to start moving once power is turned on on.
+ShutterCloseDuration\<x><a id="ShutterCloseDuration"></a>| `1..255` *(default = `10`)*<BR>Define the time, in seconds, it takes to fully close the shutter. A fraction of a second can be specified (e.g. `45.7`).
 ShutterClose\<x><a id="ShutterClose"></a>|Engage the relay to close the shutter. This action can be requested at any time.
 ShutterInvert\<x><a id="ShutterInvert"></a>|`0` = use default shutter positioning<BR>`1` = invert shutter positioning
 ShutterOpenDuration\<x><a id="ShutterOpenDuration"></a>|`1..255` *(default = `10`)*<BR>time, in seconds, to fully open the shutter. Fraction of a second can be specified (e.g. `45.7`).
@@ -554,4 +555,4 @@ ShutterRelay\<x><a id="ShutterRelay"></a>|`<value>`<BR>`0` = disable this and al
 ShutterSetClose\<x><a id="ShutterSetClose"></a>|Set the shutter closed position. `ShutterPosition` will be reset to fully closed value (e.g., `0` when `ShutterInvert = 0`, `100` otherwise).
 ShutterSetHalfway\<x><a id="ShutterSetHalfway"></a>| `0..100` *(default = `50`)*<BR>Define shutter half open position (in percent)
 ShutterStop\<x><a id="ShutterStop"></a>|Disengage the relays to stop the shutter
-See also| [`SetOption80`](#SetOption80) - Enable blinds and shutters support
+See also| [`SetOption80`](#SetOption80) - Enable shutter support
