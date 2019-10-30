@@ -84,9 +84,22 @@ There are shutters that have two relays but only need a pulse to start or stop. 
 
 ### Dealing with delays after power on
 Some motors need up to 1 sec after power on before they start moving. You can validate the effect if moving up and down in one step is correct but doing this in smaller steps result in a shift of the position. First step validation. Report cm of opening:
-1. `Shutterposition<x> 30` your reference_position
-2. `Shutterposition<x> 80` your max_position
-3. `Shutterposition<x> 30` back to start point. Must be the same as 1. Otherwise Closeduration must be adapted.
+1. `Shutterposition<x> 30` your `reference_position`
+2. `Shutterposition<x> 80` your `max_position`
+3. `Shutterposition<x> 30` back to start point. Must be the same as 1. Otherwise, `ShutterCloseduration` must be adapted.
+4. `Shutterposition<x> 50`
+5. `Shutterposition<x> 70`
+6. `Shutterposition<x> 80` if you reach not `max_position` you have a problem with motordelay. Report position as `real_max`
+
+Calculate motordelay with the current formula. You can finetune in 0.05sec steps if required:
+
+`Shuttermotordelay =  ((max_position-real_max) / 2) / (((100/80) * max_position) / Shutteropenduration)`
+
+for example 0.65sec.
+
+7. `Shuttermotordelay<x> 0.65`
+
+Close shutter and repeat step 1. to 6.
 
 ### Increasing Calibration Granularity
 If you desire that the %-opening closely match what `ShutterPosition<x>` and web UI indicate, there is a granular calibration matrix available. Ensure that `ShutterClose<x>` and `ShutterOpen<x>` moves the shutter more or less to the limit positions and follow this procedure:
