@@ -12,8 +12,8 @@ In _Configuration -> Configure Module_ menu change `GPIO15` to `Switch1`:
 A configured PIR will not appear in the web UI in any form. To make it report like a sensor we need a rule that will send movement triggers to an MQTT topic.
 
 ```
-Switchmode1 1
-Switchtopic 0
+SwitchMode1 1
+SwitchTopic 0
 Rule1 on switch1#state=1 do publish stat/%topic%/PIR1 ON endon on switch1#state=0 do publish stat/%topic%/PIR1 OFF endon
 Rule1 1
 ```
@@ -35,6 +35,12 @@ A more [advanced example](Rule-Cookbook#Auto-off-Motion-Sense-Switch) of rules w
 ![AM312 Pinout](https://user-images.githubusercontent.com/5904370/67886972-b7b8bd00-fb4a-11e9-90ea-93fd7f5ec972.png)
 
 Pin marked VOUT is connected to a free GPIO pin on the device.
+
+This PIR goes to off state after a few seconds so we need to use this rule *instead* of the one in the example. 
+```
+Rule1 on switch1#state=1 do backlog publish stat/%topic%/PIR1 ON; RuleTimer1 30 endon on Rules#Timer=1 do publish stat/%topic%/PIR1 OFF endon`
+With this it will stay ON for 30 seconds then send OFF message and the timer restarts every time there's an ON trigger.
+```
 
 ## HC-SR501
 

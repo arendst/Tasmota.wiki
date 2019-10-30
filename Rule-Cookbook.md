@@ -19,7 +19,7 @@
   - [Make sure light is on at night](#make-sure-light-is-on-at-night)
   - [Turn On Light Before Dawn and At Dusk](#Turn-On-Light-Before-Dawn-and-At-Dusk)
   - [Enable a PIR Switch only at night](#enable-a-pir-switch-only-at-night)
-    - [PIR Configuration](PIR-Motions-Sensors#HC-SR501#alternative-tasmota-configuration-with-rules-recommended-method)
+    - [PIR Configuration](PIR-Motion-Sensors#HC-SR501#alternative-tasmota-configuration-with-rules-recommended-method)
   - [Using clock timer to control a luminance-triggered switch only in mornings](#using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
 - [Button with single press, double press, and hold](#button-with-single-press-double-press-and-hold)
 - [Perform any action on single/double press (for switches AND buttons)](#perform-any-action-on-singledouble-press-for-switches-and-buttons)
