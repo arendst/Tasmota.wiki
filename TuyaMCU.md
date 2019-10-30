@@ -89,10 +89,10 @@ Since the majority of devices have a power on/off functions on dpId 1 its mapped
 ***Mapping a relay or switch to a dpId that is not a simple on/off function (data Type 1) might result in unwanted power toggling (f.e. dpId sends value of 4 which toggles the relay to Power 4 aka blink mode)***
 
 ###  Device Configurations
-- [Dimmers](tuyamcu-configurations#dimmer)
-- [Switches or plugs](tuyamcu-configurations#switches)
-- [Curtain motors](tuyamcu-configurations#curtain-motor)
-- [Aromatherapy diffusers](aromatherapy-diffuser)
+- [Dimmers](TuyaMCU-Configurations#dimmer)
+- [Switches or plugs](TuyaMCU-Configurations#switches)
+- [Curtain motors](TuyaMCU-Configurations#curtain-motor)
+- [Aromatherapy diffusers](TuyaMCU-Configurations#aromatherapy-diffuser)
 
 # TuyaSend
 **Requires latest development version, not supported in 6.7.1**
