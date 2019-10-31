@@ -24,7 +24,8 @@
 [**Blinds & Shutters**](blinds-and-roller-shades)    
 [**Supported Devices**](supported-devices)  
 [**Smart Home Integrations**](Integrations)   
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)  
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)     
+[**Web UI**](WebUI)     
   
 **Useful Topics**  
 [**MQTT Overview**](MQTT-Overview)  
