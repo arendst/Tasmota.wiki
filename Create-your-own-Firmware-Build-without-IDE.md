@@ -165,8 +165,8 @@ Processing tasmota (framework: arduino; platform: espressif8266@1.8.0; board: es
 PlatformManager: Installing espressif8266 @ 1.8.0
 Downloading
 ...
-Environment sonoff-TW           [SUCCESS]
-Environment sonoff-UK           [SUCCESS]
+Environment tasmota-TW           [SUCCESS]
+Environment tasmota-UK           [SUCCESS]
 ==================================================================== [SUCCESS] Took 797.56 seconds ====================================================================
 ```
 
