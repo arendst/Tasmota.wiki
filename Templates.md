@@ -28,7 +28,7 @@ Time to create your template.
 ![GPIO configuration](https://i.postimg.cc/d1j4sYZp/template5.png)
  
     - Any unused GPIO that has cannot have a peripheral connected should be set to `None (0)`. In our example the device has no exposed GPIO's so the unused ones are set to `0` compared to the original BlitzWolf module.     
-    - GPIOs can have peripherals connected to (exposed GPIOs) should be set tio `User (255)`. This allows future configuration through the **Configure Module** dialog without the need to create a new template.  
+    - GPIOs that can have peripherals connected to (exposed GPIOs) should be set to `User (255)`. This allows future configuration through the **Configure Module** dialog without the need to create a new template.  
    
       > A `Sonoff TH` is a good example. It has a jack connected to GPIO4 that allows a user to plug in a sensor. Assigning GPIO4 as `255` allows a Template to have correct for this device even if nothing is plugged in. But, when a user decides to connect a sensor using the jack, GPIO4 can be set to the type of sensor through the Configure Module page.
 
@@ -68,8 +68,7 @@ When there:
 
 The device will reboot with a name reflecting your template name and `Module 0` selected which has your new template stored.
 
-![It is finished](https://i.postimg.cc/28hN4qvf/template-import3.png
-)
+![It is finished](https://i.postimg.cc/28hN4qvf/template-import3.png)
 
 ### Merge Template and module settings
 You can set up your device in module **Configuration - Configure Module** and use command `Template 255` to merge the settings of the Module with current template into a new Template named "Merged".
@@ -88,9 +87,9 @@ A user provided template can be stored in Tasmota using the [`Template`](command
 
 ``Template {"NAME":"AnotherModuleName"}`` updates the name of a stored template
 
-``Template {"FLAG":0}`` deprecated legacy option
+``Template {"FLAG":0}`` changes FLAG value
 
-``Template {"BASE":0}`` updates the base of a stored template to Generic
+``Template {"BASE":18}`` updates the base of a stored template to Generic
 
 **After setting a template in command line it is necessary to issue `Module 0` command if the device doesn't reboot on its own.**
 
@@ -131,12 +130,17 @@ See [Components](Components) for a complete list
 [Google Sheet](https://docs.google.com/spreadsheets/d/10aYCaR3P09omn_vryFGyyq7dS-XK54K2fGAcb4gruik) with the components by number or alphabetically.
 
 ## FLAG
-**This parameter is deprecated and should always be `0`**
-The FLAG value is an 8-bit mask where each bit controls a feature. Add FLAG values to set multiple bits.
+Used to configure the [ADC](ADC) type. In most templates this should be set to `0`.
 
-FLAG | Mask     | Feature description
------|----------|------------------------------
-   0 | xxxxxxxx | No special features
+FLAG |  Feature description
+-----|------------------------------
+   0 | No features
+   1 | Analog value
+   2 | Temperature
+   3 | Light
+   4 | Button
+   5 | Buttoni
+  15 | User configured (same as GPIO `255`)
 
 ## BASE
 BASE is the starting module setup for the custom template. Some modules include special programming. If your device is similar to an existing built-in module it is best to use that as a starting point. When you're not sure which BASE module is suitable for your device use the `Generic (18)` module. A list of hard-coded devices can be found in [Modules](Modules).
