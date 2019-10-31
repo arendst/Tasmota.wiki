@@ -70,7 +70,7 @@ More about [general configuration](https://github.com/arendst/Sonoff-Tasmota/wik
 - [**WS2812B/WS2813B**](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip) - LED Strip
 - **Xadow, Grove** - Multi-channel Gas sensor (I<sup>2</sup>C)
 
-[Google Sheet list of supported peripherals](https://docs.google.com/spreadsheets/d/e/2PACX-1vRBFqaP5QAFmT8iIYBxrn-EQp7-SrkxL6tb0OjpqtBxDEsmkiWCFei3sFyA_UXoqlbs3CqtEdOfC6Pa/pubhtml?gid=1029939700&single=true)
+[Google Sheet list of supported peripherals](https://docs.google.com/spreadsheets/d/1VaZrCUjNosUQGYBX0pTVoY_rkSzEIcTP8K3052smOB4/edit?usp=sharing)
 
 [Sensor API Documentation](Sensor-API)
 
