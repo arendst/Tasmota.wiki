@@ -131,7 +131,6 @@ See also|[`SetOption1`](#SetOption1) - Set button multipress mode<BR>[`SetOption
 Delay<a id="Delay"></a>|`2..3600` = set delay between two backlog commands with 0.1 second increment
 DeepSleepTime<a id="DeepSleep"></a>|Time to enter [deep sleep mode](Support-for-Deepsleep-and-Wake-Up-PIN)&emsp;  »6.6.0.18<BR>`0` = disable deep sleep mode *(default)*<BR>`10..86400` = set deep sleep mode time period in seconds
 Emulation<a id="Emulation"></a>|`0` = disable emulation *(default)*<BR>`1` = enable Belkin WeMo emulation for [Alexa](Alexa)<BR>`2` = enable Hue Bridge emulation for [Alexa](Alexa)
-Event<a id="Event"></a>|Execute an event to trigger a rule as [documented](Rules#trigger)&emsp;  »5.13.0<BR>
 FriendlyName\<x\><a id="FriendlyName"></a>|`1` = Reset friendly name to firmware default<BR>`<value>` = set friendly name (32 char limit)
 Gpios<a id="Gpios"></a>|Show list of available [components](Components#components-list) by name and index<BR>`255` / `All` Show list of all [components](Components#components-list) by name and index&emsp;  »6.6.0.12<BR>
 Gpio<a id="Gpio"></a>|Show current [component](Components#components-list) assignments of the Module's configurable GPIO<BR>`255` / `All` Show [component](Components#components-list) assignments for all the devices available GPIO&emsp;  »6.6.0.17<BR>
@@ -227,15 +226,16 @@ See also|[`SetOption4`](#setoption4) - Return MQTT response as `RESULT` or `%COM
 
 <a id="tb-rules">Command|Parameters
 :---|:---
-Rule\<x\><a id="Rule"></a>|Rules. [Read more...](Rules)&emsp;  »6.1.0<BR>`0` = disable Rule\<x\><BR>`1` = enable Rule\<x\><BR>`2` = toggle Rule\<x\><BR>`4` = disable one-shot detection (perform commands as long as trigger is met)<BR>`5` = enable one-shot (e.g., sometimes used for slow changing sensors like temperature) detection<BR>`6` = toggle one-shot detection<BR>`8` = disable stop-on-error after exception restart<BR>`9` = enable stop-on-error after exception restart<BR>`10` = toggle stop-on-error after exception restart<BR>`<value>` = define Rule\<x\><BR>`+<value>` = append to Rule\<x\><BR>` ` = clear Rule\<x\>
-RuleTimer\<x\><a id="RuleTimer"></a>|Up to eight timers to be used as countdown event (x = `1..8`)&emsp;  »5.13.0<BR>`0..32766` = set countdown rule timer in seconds
+Add\<x\><a id="Add"></a>|`<value>` = add value to Var\<x\> ([example](Rule-Cookbook/#arithmetic-commands-to-be-used-with-vars))&emsp;  »6.1.0
+CalcRes<a id="CalcRes"></a>|Current calculation resolution&emsp;  »6.4.0<BR>`0..7` = set number of decimal places to be used in `Add`, `Sub`, `Mult` and `Scale`
+Event<a id="Event"></a>|Execute an event to trigger a rule as [documented](Rules#trigger)&emsp;  »5.13.0
 Mem\<x\><a id="Mem"></a>|Manage up to 5 variables stored on flash (x = `1..5`)&emsp;  »6.1.0<BR>`Mem` returns all current values. `Mem<x>` returns the variable's current value.&emsp;  »6.6.0.2<BR>`<value>` = store a string value in a variable<BR>`"` = clear stored value in Mem\<x\>
-Var\<x\><a id="Var"></a>|Manage up to 5 variables stored in memory (x = `1..5`)&emsp;  »6.1.0<BR>`Var` returns all current values. `Var<x>` returns the variable's current value.&emsp;  »6.6.0.2<BR>`<string>` = store a string value in a variable<BR>`"` = clear stored value in Var\<x\>
-Add\<x\><a id="Add"></a>|`<value>` = add value to Var\<x\> ([example](Rule-Cookbook/#arithmetic-commands-to-be-used-with-vars))&emsp;  »6.1.0<BR>
 Sub\<x\><a id="Sub"></a>|`<value>` = subtract value to Var\<x\> ([example](Rule-Cookbook/#arithmetic-commands-to-be-used-with-vars))&emsp;  »6.1.0<BR>
 Mult\<x\><a id="Mult"></a>|`<value>` = multiply value to Var\<x\> ([example](Rule-Cookbook/#arithmetic-commands-to-be-used-with-vars))&emsp;  »6.1.0<BR>
 Scale\<x\><a id="Scale"></a>|Scale value from a low and high limit to another low and high limits and save in Var\<x\> ([example](Rule-Cookbook/#arithmetic-commands-to-be-used-with-vars))&emsp;  »6.1.0<BR>`v` = value: the number to scale<BR>`fl` = fromLow: the lower bound of the value’s current range<BR>`fh` = fromHigh: the upper bound of the value’s current range<BR>`tl` = toLow: the lower bound of the value’s target range<BR>`th` = toHigh: the upper bound of the value’s target range
-CalcRes<a id="CalcRes"></a>|Current calculation resolution&emsp;  »6.4.0<BR>`0..7` = set number of decimal places to be used in `Add`, `Sub`, `Mult` and `Scale`
+Rule\<x\><a id="Rule"></a>|Rules. [Read more...](Rules)&emsp;  »6.1.0<BR>`0` = disable Rule\<x\><BR>`1` = enable Rule\<x\><BR>`2` = toggle Rule\<x\><BR>`4` = disable one-shot detection (perform commands as long as trigger is met)<BR>`5` = enable one-shot (e.g., sometimes used for slow changing sensors like temperature) detection<BR>`6` = toggle one-shot detection<BR>`8` = disable stop-on-error after exception restart<BR>`9` = enable stop-on-error after exception restart<BR>`10` = toggle stop-on-error after exception restart<BR>`<value>` = define Rule\<x\><BR>`+<value>` = append to Rule\<x\><BR>` ` = clear Rule\<x\>
+RuleTimer\<x\><a id="RuleTimer"></a>|Up to eight timers to be used as countdown event (x = `1..8`)&emsp;  »5.13.0<BR>`0..32766` = set countdown rule timer in seconds
+Var\<x\><a id="Var"></a>|Manage up to 5 variables stored in memory (x = `1..5`)&emsp;  »6.1.0<BR>`Var` returns all current values. `Var<x>` returns the variable's current value.&emsp;  »6.6.0.2<BR>`<string>` = store a string value in a variable<BR>`"` = clear stored value in Var\<x\>
 
 ### [Timers](Timers)
 » v5.13.1
