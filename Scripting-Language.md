@@ -1,10 +1,6 @@
-Script Language for Tasmota  - An alternative to Tasmota [Rules](Rules).
+# Please use this exact paragraph (formatting and links) at the beginning of an article for a feature that is not included in precompiled builds
 
-[Script Cookbook](Script-Cookbook)
-
-:warning:**Scripting is not included in release builds of Tasmota. To use it, you must compile your own firmware.**:warning:
-
-Add the following compiler directives to `user_config_override.h`:  
+**This feature is not included in precompiled binaries.** To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
 ```
 #ifndef USE_SCRIPT
 #define USE_SCRIPT  # adds about 17k flash size, variable ram size
@@ -35,14 +31,19 @@ USE_24C256 | enables use of 24C256 I<sup>2</sup>C EEPROM to expand script buffer
 USE_SCRIPT_FATFS | enables SD card support (on SPI bus). Specify the CS pin number. Also enables 4k script buffer  
 USE_SCRIPT_FATFS_EXT | enables additional FS commands  
 SDCARD_DIR | enables support for web UI for SD card directory upload and download  
+----
 
-<BR><BR>To enter a script, go to `Configuration` =\> `Edit script` in the Tasmota web UI menu
+Scripting Language for Tasmota is an alternative to Tasmota [Rules](Rules).
+
+[Script Cookbook](Script-Cookbook)
+
+To enter a script, go to `Configuration` =\> `Edit script` in the Tasmota web UI menu
 
 The maximum script size is 1535 bytes (uses rule set buffers). If the pasted script is larger than 1535 characters, comments will be stripped to attempt to  make the script fit.  
 
 To save code space almost no error messages are provided. However it is taken care of that at least it should not crash on syntax errors.  
 
-<BR>**Features**
+**Features**
 - Up to 50 variables (45 numeric and 5 strings - this may be changed by setting a compilation `#define` directive)  
 - Freely definable variable names (all variable names are intentionally _**case sensitive**_)  
 - Nested if,then,else up to a level of 8  

@@ -13,6 +13,11 @@ Navigate to where you unpacked Tasmota and into /tasmota folder.
 Open `my_user_config.h` and uncomment (remove `//`) line with `#define USE_CONFIG_OVERRIDE`. It should look like this:    
 `#define USE_CONFIG_OVERRIDE                          // Uncomment to use user_config_override.h file. See README.md`
 
+> In PlatformIO you can edit [platformio.ini](https://github.com/arendst/Tasmota/blob/20370820b85acf282fbf7ebec38ef2a484921a16/platformio.ini#L225) instead. Go to root directory of source code and uncomment (remove `;`) line:
+>
+>`;                            -DUSE_CONFIG_OVERRIDE
+
+
 Create a new file in /tasmota folder called `user_config_override.h`.
 
 Open the file in chosen development environment for editing.
