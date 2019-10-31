@@ -106,7 +106,7 @@ esptool -cp COM5 -bm dout -cf sonoff.bin -v
 Unplug your serial programming adapter or your device and plug it back in or connect to another power source. Your device is now ready for [Initial configuration](Initial-Configuration). **For proper device initialization after the firmware upload completes, power down and power up the device.**
 
 # Flashing and compiling from source
-Tutorials for setting up development environments if you want to modify the code or default settings and compile your own binaries.
+Tutorials for setting up development environments if you want to modify the code or default settings and [compile your own binaries](compile-your-build).
 - [**PlatformIO**](PlatformIO) -  setup and configure [PlatformIO](https://platformio.org) for Tasmota compilation and upload
 - [**PlatformIO CLI**](PlatformIO-CLI) - how to flash Tasmota using the PlatformIO command line interface on Linux
 - [**PlatformIO-Core**](Create-your-own-Firmware-Build-without-IDE) - automate firmware builds using PlatformIO-Core and flash with esptool
