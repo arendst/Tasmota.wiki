@@ -3,7 +3,8 @@ You can connect peripherals (sensors, displays, switches, LED lights, ...) to av
 ### Supported peripherals
 More about [general configuration](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration).
 
-*Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*  
+*Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
+- [**ADC**](ADC) - analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
