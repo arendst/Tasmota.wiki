@@ -61,7 +61,7 @@ Automatic discovery is currently supported for:
   - As normal behavior a button will automatically turn off after `one second`
 - Switch - Announced as Home Assistant `binary sensor`
 
-Starting from release 6.7.1 to have `buttons` and `switches` discovered `switchtopic` or `buttontopic` must be set to default value `0` and they will listen to `sonoff/stat/RESULT` topic.
+Starting from release 6.7.1 to have `buttons` and `switches` discovered `switchtopic` or `buttontopic` must be set to default value `0` and they will listen to `%topic%/stat/RESULT` topic.
 ```yaml
 MQT: sonoff/stat/RESULT = {"BUTTON1":"TOGGLE"} 
 MQT: sonoff/stat/RESULT = {"POWER":"ON"} 
