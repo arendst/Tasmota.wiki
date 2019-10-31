@@ -7,9 +7,27 @@ After wiring a peripheral to A0 pin you have to configure it in **Configure Modu
 
 ![ADC configuration](https://i.postimg.cc/qqYmYG3v/ADC.png)
 
-The reading will show in web UI's sensor section as "Analog0 %value%" 
-A message will be published in `tele/%topic%/SENSOR` JSON response as `"ANALOG":{"A0":%value%}`. The pin has a 10-bit resolution, which means _%value%_ can be between `0` and `1024`.
+#|Option|WebUI display|MQTT mesage
+-|-|-|-
+0|None| none | none
+1|Analog | Analog0 _%value%_ | `{"A0":%value%}`
+2|Temperature | Temperature _%value%_ °C (°F) | `{"Temperature":%value%},"TempUnit":"C"}`
+3|Light | Illuminance _%value%_ lux | `{"Illuminance":%value%}`
+4|Button | none | none
+5|Buttoni | none | none
+
+The reading will show in web UI's sensor section as "_%option% %value%_" depending on the selected option. Tasmota calculates the values for temperature and light, analog values can be `1` to `1024`.
+
+Example: ADC as `Analog (1)`    
 ![ADC in web UI](https://i.postimg.cc/zv9jpXsL/Analog0.png)
+
+A message will be published in `tele/%topic%/SENSOR` JSON response as `"ANALOG": ` depending on the selected option.
+
+Example: ADC a Light(3)
+18:55:09 MQT: tele/tasmota/SENSOR = {"Time":"2019-10-31T18:55:09","ANALOG":{"Illuminance":8}}
+
+> Careful when setting ADC as Button, if there is constant voltage on the pin it might register as a [long press](Button-usage#long-press) and reset the device to firmware defaults
+
 ### Rule triggers
 Use these triggers in rules:    
 

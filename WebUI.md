@@ -1,0 +1,26 @@
+Tasmota's web user interface is a practical way to control and manage your tasmotised device.
+
+### Configuration
+Configuration menu allows you to configure everything from components to Wi-Fi and gives you the option to backup and restore the configuration in a secure location.
+
+### Information
+Displays a single page loaded with information about the device including: current Tasmota version, Wi-Fi AP data, MQTT host data and more
+
+### Firmware Upgrade
+An easy to use menu to initiate a firmware [upgrade](Upgrading) from an uploaded .bin or an OTA server.
+
+### Console
+Terminal access to Tasmota. Issue [commands](Commands) here or follow the information stream. Useful for debugging with [˙Weblog`](Commands#weblog) commands
+
+## Themes
+WebUI is themable starting with »6.6.0. To apply the theme copy the entire command and send it in console or via MQTT.
+
+Dark theme (default since 7.0)
+```
+WebColor {"WebColor":["#eeeeee","#181818","#4f4f4f","#000000","#dddddd","#008000","#222222","#ff0000","#008000","#ffffff","#1fa3ec","#0e70a4","#d43535","#931f1f","#47c266","#5aaf6f","#ffffff","#999999","#000000"]}
+```
+
+White theme (default until 6.7.1.)
+```
+WebColor {"WebColor":["#000000","#ffffff","#f2f2f2","#000000","#ffffff","#000000","#ffffff","#ff0000","#008000","#ffffff","#1fa3ec","#0e70a4","#d43535","#931f1f","#47c266","#5aaf6f","#ffffff","#999999"]}
+```
