@@ -110,7 +110,7 @@ Note2: After changing `entity_id` Hass must be restarted, this will be fixed in 
 
 For every device discovered with `setoption19` an informative sensor will be created automatically:
 
-![image](https://user-images.githubusercontent.com/7702766/67961156-124d2a00-fbda-11e9-8f41-19b3e98867b2.png)
+![image](https://user-images.githubusercontent.com/7702766/67965278-88ed2600-fbe0-11e9-9de5-29ecd2c78fac.png)
 
 ## Tips
 
