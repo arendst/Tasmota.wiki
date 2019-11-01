@@ -21,7 +21,7 @@
 [**Status LEDs**](Status-LED)  
 [**TuyaMCU**](TuyaMCU)    
 [**Displays**](Displays)  
-[**Blinds & Shutters**](blinds-and-roller-shades)    
+[**Blinds & Shutters**](Blinds-and-Shutters)    
 [**Supported Devices**](supported-devices)  
 [**Smart Home Integrations**](Integrations)   
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)     

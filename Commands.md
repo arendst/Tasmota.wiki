@@ -541,7 +541,7 @@ MotorMove<a id="MotorMove"></a>|`integer` Move the motor the given number of ste
 MotorRotate<a id="MotorRotate"></a>|`integer` Rotate the motor the given number of degrees (positive values: clockwise, negative values: counterclockwise)
 MotorTurn<a id="MotorMIS"></a>|`float` Spin the motor the given number of turns (positive values: clockwise, negative values: counterclockwise)
 
-### [Blinds, Shutters and Roller Shades](Blinds-and-Roller-Shades)
+### [Blinds, Shutters and Roller Shades](Blinds-and-Shutters)
 » v6.6.0.14
 
 <a id="tb-shutters">Command<BR> (x = `1..4`)|Parameters
