@@ -58,6 +58,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - **SHT1x** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) - Humidity & Temperature Sensor
 - **SI114x** - UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
+- **Si7021** - Humidity and Temperature Sensor (I<sup>2</sup>C)
 - [**Smart Meter Interface**](smart-meter-interface) - (Serial)
 - **SolaX X1** - SolaX X1 inverter (Serial)
 - **SPS30** - Particulate Matter (PM) - sensor (I<sup>2</sup>C)
