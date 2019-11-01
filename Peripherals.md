@@ -4,7 +4,7 @@ You can connect peripherals (sensors, displays, switches, LED lights, ...) to av
 More about [general configuration](https://github.com/arendst/Tasmota/wiki/Sensor-Configuration).
 
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
-- [**ADC**](ADC) - analog input over A0 pin  
+- [**ADC**](ADC) - Analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
@@ -13,9 +13,10 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - [**BME280 (BMP085, BMP180, BMP280, BME280)**](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor) - Temperature, Humidity and Pressure Sensor
    - [Sonoff Basic Wiring](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [**BME680**](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor) - Temperature, Humidity, Pressure and Gas Sensor
+- [**Buzzer**](Buzzer) - Audio Signalling Device
 - [**CC2530**](Zigbee) - Zigbee Adapter (Serial)
 - **CCS811** - Gas and Air Quality sensor (I<sup>2</sup>C)
-- [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - (I<sup>2</sup>C)
+- [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - Moisture Sensor (I<sup>2</sup>C)
 - [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right">
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor
@@ -40,7 +41,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - **MLX90614** - MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) - Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - **MPU6050** - 3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
-- [**P1 Energy Meter**](https://github.com/arendst/Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
+- [**P1 Smart Meter**](P1-Smart-Meter) - Energy Meter (serial)
 - [**PAJ7620**](PAJ7620) - Gesture & Proximity Detection Sensor
 - [**PCA9685**](PCA9685) - 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - **PCF8574** 8-port I\/O Expander (I<sup>2</sup>C)

@@ -34,7 +34,7 @@
 - **MLX90614**  MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - **MPU6050**  3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
-- [**P1 Energy Meter**](https://github.com/arendst/Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
+- [**P1 Energy Meter**](https://github.com/arendst/Tasmota/wiki/P1-Smart-Meter)
 - [**PAJ7620**](PAJ7620) Gesture & Proximity Detection Sensor
 - [**PCA9685**](PCA9685) 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - **PCF8574** 8-port I\/O Expander (I<sup>2</sup>C)
