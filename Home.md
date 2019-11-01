@@ -5,9 +5,9 @@ Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki
 ### Features
 <img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
 - Easy [initial setup](initial-configuration)
-- Browser based user interface for configuration and control
-- Firmware [updates](Upgrading) via OTA or [web UI](webui)
-- [Rules](Rules) and [Timers](commands#Timers) for on device automation
+- [Browser interface](webui) for configuration and control
+- Firmware [updates](Upgrading) via OTA or web UI
+- [Rules](Rules), [Timers](commands#Timers) or [Scripts](scripting-language) for automation
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [web requests](commands#web) or [serial terminal](commands#serial)
 - Easy configuration of devices using [Templates](Templates)
 - Connect [components](components) ([switches](Buttons-and-Switches), [sensors](Peripherals), [displays](displays),...)
