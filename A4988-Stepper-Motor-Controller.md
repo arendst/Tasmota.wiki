@@ -1,7 +1,11 @@
-Use an stepper motor controller to easily control stepper-motors like "NEMA 17" and siblings.   
-
-## Enable Stepper Motor Support  
-To enable this feature, add `#define USE_A4988_STEPPER` to your `user_config_override.h` file and compile your own firmware.  
+**This feature is not included in precompiled binaries.** To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
+```
+#ifndef USE_A4988_STEPPER
+#define USE_A4988_STEPPER    // A4988/DRV8825 stepper motor (+10k5 code)
+#endif
+```
+----
+This drives is used to control stepper-motors such as [NEMA 17](https://reprap.org/wiki/NEMA_17_Stepper_motor).   
 
 ## Connecting the motor controller
 The driverboard has several connectors: powering the controller (3.3-5.0 V), input (+/-) & output (1a/1b/2a/2b), the motor (up to 35V/2A), and to control the circuit (in order at the control side of the board):  
@@ -16,15 +20,17 @@ MS3|Microstep increment select
 EN|Enable the power supply for the motor
 SLP|Sleep (bridge to RST)
 RST|Reset (bridge to SLP)
-  
-There are six corresponding GPIO [components](Components) for this Tasmota driver. These should be configured to free GPIO pins of the device using a [Template](Templates) or [Module](Modules):  
-`A4988 DIR (170)`  
-`A4988 STP (171)`  
-`A4988 ENA (172)`  
-`A4988 MS1 (173)`  
-`A4988 MS2 (174)`  
-`A4988 MS3 (175)`  
 
+### Tasmota configuration
+There are six GPIO [components](Components) that should be configured to free GPIOs:  
+```
+A4988 DIR (170)  
+A4988 STP (171)  
+A4988 ENA (172)  
+A4988 MS1 (173)  
+A4988 MS2 (174)  
+A4988 MS3 (175)
+```
 The minimal configuration are the `DIR` and `STEP` signals. In such a configuration the motor will be permanently powered and microstepping will be set to 1/1 (full steps).
 
 ### A4988 Controller
@@ -44,8 +50,8 @@ Refer to the [Stepper Motor Commands](Commands#Stepper-Motors)
 
 `MotorRPM` is an imprecise setting due to the implementation method. Also, if the value is too high for the combination of chosen micro stepping increment (`MotorMIS`) and the number of steps the given motor needs for one revolution (`MotorSPR`), the motor will not turn but make a whining noise. You will have to experiment some to find the optimal combination for your use case.
 
-## Use cases  
-The cheap auto-feeder for my cats broke. It was a fancy plastic-thingy with voice-recording-function & programmable to feed several times a day after playing back your voice (cats don't give a sh$7 for your voice - they come when they hear the food falling into the bowl). It was never precise - a concern for the amount of nutrition it gave the cats. And it was not reliable, as the torque of the internal moving mechanism was insufficient to spin the separator/proportioning wheel through the food reliably. In addition, the batteries were always drained in a day meaning very grumpy cats when we returned!  
+## Example project
+The cheap auto-feeder for my cats broke. It was a fancy plastic-thingy with voice-recording-function & programmable to feed several times a day after playing back your voice (cats don't give a sh$7 about your voice - they come when they hear the food falling into the bowl). It was never precise - a concern for the amount of nutrition it gave the cats. And it was not reliable, as the torque of the internal moving mechanism was insufficient to spin the separator/proportioning wheel through the food reliably. In addition, the batteries were always drained in a day meaning very grumpy cats when we returned!  
 
 Thus the wish to install a high-torque stepper-motor (with shifting gear) was born. I could power it with mains instead of relying on a battery, control it over WiFi from my home automation hub. Tasmota now offers a way to do this!  
 
@@ -53,13 +59,12 @@ The **"TasmotaSmartCatFeeder"** circuit consists of a WeMos D1 mini, a A4988 con
 
 Virtually everything which has to be moved or rotated can be done now using these cheap components. It can be a window, door, shutter, cat or dog flap, a solar panel which follows the sun, a moving spotlight, PTZ-camera, or whatever.  
 
-
-
-## Wiring Diagrams
+### Wiring Diagrams
 ![Nema-17_v1](https://user-images.githubusercontent.com/34340210/66860250-d6b82c00-ef5a-11e9-8897-1a4e9d7fdf21.jpg)
-![28BYJ-48_V1](https://user-images.githubusercontent.com/34340210/66860253-d91a8600-ef5a-11e9-9195-c816e329abb8.jpg)
+![28BYJ-48_V1](https://user-images.githubusercontent.com/34340210/66860253-d91a8600-ef5a-11e9-9195-c816e329abb8.jpg)  
+
 
 ### A4988/DRV8825 Stepper Motor Control Development Boards
 [Banggood](https://www.banggood.com/A4988DRV8825-Stepper-Motor-Control-Board-Expansion-Board-For-3D-Printer-p-1238774.html)  
-[Ali Express #1](https://www.aliexpress.com/item/32908836265.html)  
-[Ali Express #1](https://www.aliexpress.com/item/32870732179.html)  
+[AliExpress #1](https://www.aliexpress.com/item/32908836265.html)  
+[AliExpress #1](https://www.aliexpress.com/item/32870732179.html)  

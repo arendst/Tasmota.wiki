@@ -1,8 +1,4 @@
-**Driver for various meters , heating devices, and reed like contacts**
-
-[Smart Meter Descriptors](Smart-Meter-Interface-Descriptors)
-
-To use, you must compile your own firmware. Add the following compiler directives to `user_config_override.h`:  
+**This feature is not included in precompiled binaries.** To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
 ```
 #ifndef USE_SCRIPT
 #define USE_SCRIPT  # adds about 17k flash size, variable ram size
@@ -14,9 +10,14 @@ To use, you must compile your own firmware. Add the following compiler directive
 #undef USE_RULES
 #endif  
 ```
+----
 
-To use this interface, connect the meter to available device GPIO pins. These GPIO must be set as `None (0)`
-components in the Tasmota Template or Module. If the interface detects that a meter descriptor GPIO conflicts with a Tasmota GPIO setting, the interface will generate a "duplicate GPIO defined" error in the log and the meter descriptor will be ignored.  
+**Driver for various meters , heating devices, and reed like contacts**
+
+[Smart Meter Descriptors](Smart-Meter-Interface-Descriptors)
+
+To use this interface, connect the meter to available GPIO pins. These GPIOs must be set as `None (0)`
+components in Tasmota. If the interface detects that a meter descriptor GPIO conflicts with a Tasmota GPIO setting, the interface will generate a "duplicate GPIO defined" error in the log and the meter descriptor will be ignored.  
 
 The Smart Meter Interface provides a means to connect many kinds of meters to Tasmota. **The following types of meter protocols are supported:**  
 - ASCII OBIS telegrams emitted from many smart meters and also from P1 meter interface  

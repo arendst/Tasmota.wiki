@@ -6,7 +6,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**ADC**](ADC) - analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
-- [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor
+- [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) - CO<sub>2</sub> Meter Datalogger
 - [**BH1750**](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor) - Luminosity Sensor
@@ -15,9 +15,10 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - [**BME680**](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor) - Temperature, Humidity, Pressure and Gas Sensor
 - [**CC2530**](Zigbee) - Zigbee Adapter (Serial)
 - **CCS811** - Gas and Air Quality sensor (I<sup>2</sup>C)
-- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor
+- [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - (I<sup>2</sup>C)
+- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right">
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
-- [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right" />
+- [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor
 - **DS18x20** - Temperature sensor (GPIO)
 - [**DS3231**](DS3231---External-RTC) - Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver) -  Bluetooth iBeacon reader (Serial)
@@ -58,7 +59,6 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) - Humidity & Temperature Sensor
 - **SI114x** - UV Index, IR and Visible Light sensor (I<sup>2</sup>C)
 - [**Smart Meter Interface**](smart-meter-interface) - (Serial)
-- [**Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - (I<sup>2</sup>C)
 - **SolaX X1** - SolaX X1 inverter (Serial)
 - **SPS30** - Particulate Matter (PM) - sensor (I<sup>2</sup>C)
 - [**A4988 Stepper Motor Controller**](A4988-Stepper-Motor-Controller) -  
