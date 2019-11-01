@@ -27,7 +27,7 @@ Note: All the commands executed _**within an IF block**_ are performed via `Back
 - `<statement>` {`;` `<statement>`}  
 
 `<statement>`  
-- {`<Sonoff-Tasmota-command>` | `<if-statement>`}  
+- {`<Tasmota-command>` | `<if-statement>`}  
 
 ## In English
 IF statement supports 3 formats:  
@@ -55,9 +55,9 @@ Parenthesis can be used to change the priority of logical expression. For exampl
   SUNSET|current sunset time (minutes past midnight)
 
 `<statement-list>`  
-- A Sonoff-Tasmota command (e.g.,`LedPower on`)  
+- A Tasmota command (e.g.,`LedPower on`)  
 - Another IF statement (`IF ... ENDIF`)  
-- Multiple Sonoff-Tasmota commands or IF statements separated by `;`. For example:  
+- Multiple Tasmota commands or IF statements separated by `;`. For example:  
   `Power1 off; LedPower on; IF (Mem1==0) Var1 Var1+1; Mem1 1 ENDIF; Delay 10; Power1 on`  
   `Backlog` is implied and is not required (saves rule set buffer space).  
 

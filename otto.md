@@ -1,4 +1,4 @@
-ʘttʘ is a web interface for controlling devices, such as Sonoff-Tasmota enabled devices, over MQTT.
+ʘttʘ is a web interface for controlling devices, such as Tasmota enabled devices, over MQTT.
 
 See [the quick-start guide](https://otto.zenly.xyz/docs/quickstart/) and [instructions for Tasmota devices](https://otto.zenly.xyz/docs/tasmota/).
 

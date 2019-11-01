@@ -2,7 +2,7 @@
 
 Sonoff supports [Domoticz](http://www.domoticz.com/) MQTT 'out of the box' for both relays and sensors.
 
-Find below the procedure to configure Domoticz and Sonoff-Tasmota.
+Find below the procedure to configure Domoticz and Tasmota.
 
 ## Prerequisites
 The following servers should be made available:
@@ -29,7 +29,7 @@ Make a new virtual switch and remeber its Idx number.
 2. On the Devices page find the new switch by it's name
     1. Remember it's Idx number
 
-## Sonoff-Tasmota
+## Tasmota
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz3.jpg" width="250" align="right" /> 
 Sonoff provides different ways to configure Domoticz parameters. Choose the method you prefer:
 

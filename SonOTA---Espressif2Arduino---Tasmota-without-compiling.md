@@ -84,7 +84,7 @@ SonOTA should say something like:
 }
 (DEBUG) ~~~ device acknowledged our action request (seq 150393500xxxx) with error code 0
 ```
-* Now, the device is connecting to your *temporary* Wifi and downloading minimal Sonoff-Tasmota image. This can take some time (2 minutes), after which device will reset and connect back to temporary Wifi.
+* Now, the device is connecting to your *temporary* Wifi and downloading minimal Tasmota image. This can take some time (2 minutes), after which device will reset and connect back to temporary Wifi.
 * Connect your PC to the *temporary* Wifi
 * Use NMAP to find the device's IP (or use Fing in Android):
 ```

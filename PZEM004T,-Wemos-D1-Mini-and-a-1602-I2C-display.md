@@ -13,13 +13,13 @@
 ## Preparation
 **You need to compile your own Tasmota firmware as none of the pre-compiled binaries have support for _display and PZEM_ module.**  
 
-**Set up your preferred IDE as described in [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing#flashing-and-compiling-from-source)**  
+**Set up your preferred IDE as described in [wiki](https://github.com/arendst/Tasmota/wiki/Flashing#flashing-and-compiling-from-source)**  
 
 ### Enable IDE to Use Custom Settings
 Create _**user_config_override.h**_ in the `sonoff` folder and paste the contents of this [sample configuration file](https://pastebin.com/WkfyKYnh).
 
 #### PlatformIO
-- Edit [_**platformio.ini**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/platformio.ini). Uncomment the statement by removing the ";" in front of the line:  
+- Edit [_**platformio.ini**_](https://github.com/arendst/Tasmota/blob/development/platformio.ini). Uncomment the statement by removing the ";" in front of the line:  
   `-DUSE_CONFIG_OVERRIDE`  
 - Enter `platformio run -e <variant-name>`  
   Examples:  
@@ -27,7 +27,7 @@ Create _**user_config_override.h**_ in the `sonoff` folder and paste the content
   - `platformio run -e sonoff-DE`  
 
 #### Arduino IDE
-- Edit [_**my_user_config.h**_](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/my_user_config.h). Uncomment the statement by removing the "//" in front of the line:
+- Edit [_**my_user_config.h**_](https://github.com/arendst/Tasmota/blob/development/sonoff/my_user_config.h). Uncomment the statement by removing the "//" in front of the line:
   `#define USE_CONFIG_OVERRIDE`
 - Click compile
 
@@ -88,4 +88,4 @@ PZEM-004T v.3.0
 <img src="https://user-images.githubusercontent.com/21192010/51847858-d4eeff80-231c-11e9-9c13-41172a6924ee.png" height="400" />
 
 ## Calibration
-[Per Theo](https://github.com/arendst/Sonoff-Tasmota/issues/3208#issuecomment-405048466) - As the PZEM is a dedicated energy monitor, device calibration in TASMOTA is currently not supported.
+[Per Theo](https://github.com/arendst/Tasmota/issues/3208#issuecomment-405048466) - As the PZEM is a dedicated energy monitor, device calibration in TASMOTA is currently not supported.

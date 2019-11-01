@@ -22,8 +22,8 @@ This wiki page is an attempt to document the Tasmota sensor API for sensor drive
 If you plan to submit a PR bigger than a simple change in one file, here is a short intro about how to do a clean PR.
 
 - fork the Tasmota repository in Github
-- `git clone https://github.com/<github_user>/Sonoff-Tasmota.git` and work on your local copy
-- `git remote add upstream https://github.com/arendst/Sonoff-Tasmota.git`
+- `git clone https://github.com/<github_user>/Tasmota.git` and work on your local copy
+- `git remote add upstream https://github.com/arendst/Tasmota.git`
 - `git checkout development`
 - `git checkout -b <temp_branch>` to create a working branch where you can push commits
 - `git push --set-upstream origin <temp_branch>`

@@ -179,7 +179,7 @@ PlatformIO seems to handle the rebuilds and dependencies well, but if you want a
 The result will be here: `./.pioenvs/<build-flavour>/firmware.bin`
 
 ```
-(platformio-core) [tasmota_builder@jtest Sonoff-Tasmota]$ find .pioenvs -name '*.bin'
+(platformio-core) [tasmota_builder@jtest Tasmota]$ find .pioenvs -name '*.bin'
 .pioenvs/tasmota-FR/firmware.bin
 .pioenvs/tasmota-GR/firmware.bin
 .pioenvs/tasmota-HE/firmware.bin

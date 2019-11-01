@@ -1,6 +1,6 @@
 [Wi-Fi Curtain Motor](https://www.aliexpress.com/item/32957276089.html)
 
-Applicable Tuya Serial Protocols Communication can be found [here](https://github.com/arendst/Sonoff-Tasmota/files/3658412/protocol_CurtainM_20190926.pdf) if you wish to explore and implement the entire functionality.  
+Applicable Tuya Serial Protocols Communication can be found [here](https://github.com/arendst/Tasmota/files/3658412/protocol_CurtainM_20190926.pdf) if you wish to explore and implement the entire functionality.  
 
 Don't forget to share what you have discovered and tested here in wiki :smiley:  
 

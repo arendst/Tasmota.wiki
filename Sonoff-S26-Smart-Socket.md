@@ -3,7 +3,7 @@
 
 ## Serial Connection
 
-Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
+Please see the [Hardware Preparation](https://github.com/arendst/Tasmota/wiki/Hardware-Preparation) page for general instructions.
 
 ## LED State
 
@@ -52,4 +52,4 @@ Running Tasmota 6.1.1 the unit reports:
 
 ## More information
 
-See issue [#2808](https://github.com/arendst/Sonoff-Tasmota/issues/2808) for user information
+See issue [#2808](https://github.com/arendst/Tasmota/issues/2808) for user information

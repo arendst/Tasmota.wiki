@@ -1,7 +1,7 @@
 You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for more. 
 
 ### Supported peripherals
-More about [general configuration](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration).
+More about [general configuration](https://github.com/arendst/Tasmota/wiki/Sensor-Configuration).
 
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**ADC**](ADC) - analog input over A0 pin  
@@ -39,7 +39,7 @@ More about [general configuration](https://github.com/arendst/Sonoff-Tasmota/wik
 - **MLX90614** - MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) - Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - **MPU6050** - 3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
-- [**P1 Energy Meter**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
+- [**P1 Energy Meter**](https://github.com/arendst/Tasmota/wiki/Wemos-D1-Mini-and-P1-Energy-Meter)
 - [**PAJ7620**](PAJ7620) - Gesture & Proximity Detection Sensor
 - [**PCA9685**](PCA9685) - 16-channel, 12-bit PWM LED controller (I<sup>2</sup>C)
 - **PCF8574** 8-port I\/O Expander (I<sup>2</sup>C)
@@ -80,7 +80,7 @@ More about [general configuration](https://github.com/arendst/Sonoff-Tasmota/wik
   - [LEGO nightstand switch using Sonoff SV](https://jeff.noxon.cc/2018/11/21/lego-nightstand-light-switch/)
   - [Add a physical button to Sonoff Basic](https://translate.google.com/translate?hl=en&sl=auto&tl=en&u=https%3A%2F%2Fwww.domo-blog.fr%2Fajouter-un-bouton-physique-au-sonoff-basic%2F)
 - [Remote button for Sonoff](Control-a-Sonoff-using-a-remote-button)
-- [Expand Sonoff S20 with a jack plug](https://github.com/arendst/Sonoff-Tasmota/issues/670)
+- [Expand Sonoff S20 with a jack plug](https://github.com/arendst/Tasmota/issues/670)
 - [Expand Sonoff 4CH with a jack plug](Expanding-4CH)
 - [Modify KaKu to WKaKu Power Socket](Modify-KaKu-to-WKaKu-Power-Socket)
 - [GPIO Locations](GPIO-Locations)

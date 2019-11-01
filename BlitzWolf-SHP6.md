@@ -7,11 +7,11 @@ Product page:
 - [Gosund SP111](https://www.gosund.store/)  
 
 Device needs exact calibration with a load >=60 Watt to gain good results!
-For further infos see [Issue #4727](https://github.com/arendst/Sonoff-Tasmota/issues/4727)
+For further infos see [Issue #4727](https://github.com/arendst/Tasmota/issues/4727)
 
 ## Serial Connection
 
-Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
+Please see the [Hardware Preparation](https://github.com/arendst/Tasmota/wiki/Hardware-Preparation) page for general instructions.
 
 ### Step 1
 **Disconnect device from power source!**

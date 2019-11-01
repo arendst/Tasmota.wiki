@@ -1,7 +1,7 @@
 [Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
 
 **Important:** The information on this page is related to:
- - Old Sonoff-Tasmota versions: development versions 6.3.0.16 or older (before 2018-12-13)
+ - Old Tasmota versions: development versions 6.3.0.16 or older (before 2018-12-13)
  - Old Home Assistant versions: prior to 0.84.2
 
 ## Hass configuration - General
@@ -16,7 +16,7 @@ This can be done either:
 - Through the UI: Configuration -> General -> Server Management -> Restart
 - From command line: On a Debian Linux based system, use the command `sudo systemctl restart home-assistant`.
 
-In the examples shown the following Sonoff-Tasmota parameters are set:
+In the examples shown the following Tasmota parameters are set:
 - ``MQTT_STATUS_OFF`` in ``user_config.h`` = ``OFF``
 - ``MQTT_STATUS_ON`` in ``user_config.h`` = ``ON``
 - ``SUB_PREFIX`` in ``user_config.h`` = ``cmnd``
@@ -39,7 +39,7 @@ If you are using a localized version (eg. de-DE) be sure to check the correct sp
 
 ## Hass configuration - MQTT broker
 
-As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
+As Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
 
 Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#embedded-broker) which is easy to set up but you may want to opt for a [separate MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#run-your-own) instead for better stability. A popular choice for this is the open-source [Eclipse Mosquitto](https://mosquitto.org/).
 
@@ -239,7 +239,7 @@ This periodic interval can be changed using the ``TelePeriod`` command (see the 
 
 #### Manual updates
 
-Another means of sensor information retrieval from Sonoff-Tasmota is using the status command ``Status 10`` or ``cmnd/sonoff/status 10``. This would result in a message like:
+Another means of sensor information retrieval from Tasmota is using the status command ``Status 10`` or ``cmnd/sonoff/status 10``. This would result in a message like:
 ```
 stat/sonoff/STATUS10 {"StatusSNS":{"Time":"2017-02-11T18:06:05", "DHT22":{"Temperature":"21.8", "Humidity":"48.0"}}}
 ```
@@ -258,7 +258,7 @@ sensor:
     value_template: "{{ value_json.StatusSNS.DHT22.Humidity }}"
     unit_of_measurement: "%"
 ```
-The Sonoff-Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/sonoff/status' -m '10'``
+The Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/sonoff/status' -m '10'``
 
 ### HTU and BMP I2C sensors
 
@@ -450,7 +450,7 @@ Configure the module as "34 MagicHome", and on the Console run:\
 Configure the module as "18 Generic module", and on the Console run:
 `SetOption17 1` - This enables decimal colors
 
-More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
+More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Tasmota/wiki/Arilux-LC02)
 
 ```yaml
 # Example configuration.yaml entry
@@ -559,9 +559,9 @@ Use the [`fan.mqtt`](https://www.home-assistant.io/components/fan.mqtt/) compone
 
 ### iFan02 - Example 1
 
-From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
+From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Tasmota/issues/2839)`
 
-Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
+Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst/Tasmota/issues/2839)`
 
 ```yaml
 # Example configuration.yaml entry
@@ -597,7 +597,7 @@ fan:
 
 ### iFan02 - Example 2 - Group with Fan + Light
 Combination of configs found in the support thread: 
-[Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
+[Support for Ifan02 #2839](https://github.com/arendst/Tasmota/issues/2839)
 and Home Assistant forum: 
 [Sonoff IFan02 (Tasmota) MQTT Fan](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083)
 

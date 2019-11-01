@@ -7,7 +7,7 @@ How to flash the Tasmota firmware onto a device using the `platformio` command l
 ## Install PlatformIO CLI
 `sudo pip install -U platformio`
 
-## Download the Sonoff-Tasmota source code
+## Download the Tasmota source code
 
 Either download the latest Tasmota Source code from https://github.com/arendst/Tasmota/ and extract it or clone the Git repository:  
 

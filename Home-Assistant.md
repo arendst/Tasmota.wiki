@@ -1,7 +1,7 @@
 [Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
 
 **Important:** The information on this page is related to:
- - Sonoff-Tasmota release 6.4.1
+ - Tasmota release 6.4.1
  - Home Assistant 0.84.2 or later
 
 Binary sonoff-basic.bin (which comes packaged with Tuya Convert) does not support autodiscovery. Please upgrade to sonoff.bin or similar release that supports this feature.
@@ -10,8 +10,8 @@ Binary sonoff-basic.bin (which comes packaged with Tuya Convert) does not suppor
 This page describes configuring Hass and Tasmota for MQTT device discovery.
 
 If you don't want to use this option, please refer to:
- - [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]] - For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
- - [[Home Assistant - Manual Config (Legacy)|Home-Assistant-‐-Manual-Config-(Legacy)]] - For older versions of Home Assistant or Sonoff-Tasmota
+ - [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]] - For Home Assistant 0.84.2 or later together with Tasmota developement version built 2018-12-13 or later
+ - [[Home Assistant - Manual Config (Legacy)|Home-Assistant-‐-Manual-Config-(Legacy)]] - For older versions of Home Assistant or Tasmota
 
 Hass configuration is not exposed in the web UI. It is done by editing the `configuration.yaml` file which is found in folder `.homeassistant` after installing and first starting of Hass (or in the `/config` folder, if you’re using Hass.io).
 
@@ -22,7 +22,7 @@ This can be done either:
 
 ## Hass configuration - MQTT broker
 
-As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
+As Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
 
 Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#embedded-broker) which is easy to set up but you may want to opt for a [separate MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#run-your-own) instead for better stability. A popular choice for this is the open-source [Eclipse Mosquitto](https://mosquitto.org/).
 
@@ -192,7 +192,7 @@ From my configuration.yaml
 # Tasmota Firmware
 # Getting Firmware from JSON for Tasmota
   - platform: rest
-    resource: https://api.github.com/repos/arendst/Sonoff-Tasmota/releases/latest
+    resource: https://api.github.com/repos/arendst/Tasmota/releases/latest
     name: Sonoff Firmware Version Available
     username: !secret githubuser
     password: !secret githubpass

@@ -230,10 +230,10 @@ MP3 Player   | 100 MP3 Player | 00 None        | 9600
 Tuya Dimmer  | 107 Tuya Tx    | 108 Tuya Rx    | 9600
 
 ## Version 6.3.0 20181030
-See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.3.0)
+See [Release Information](https://github.com/arendst/Tasmota/releases/tag/v6.3.0)
 
 ## Version 6.2.1 20180905 
-See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.2.1)
+See [Release Information](https://github.com/arendst/Tasmota/releases/tag/v6.2.1)
 
 ## Version 6.1.0 20180706
 This release expands the rule functionality with:
@@ -280,7 +280,7 @@ Updated libraries
 
 ### 20180430 - 5.13.0 - Release
 #### Rules
-To have more flexible control this release introduces rules to act on different events like activated timers, button presses or sensor readings. See the [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules) for more information and examples.
+To have more flexible control this release introduces rules to act on different events like activated timers, button presses or sensor readings. See the [wiki](https://github.com/arendst/Tasmota/wiki/Rules) for more information and examples.
 
 #### Timers
 To provide more local control 16 timers were introduced for controlling power outlets during different times during the week. Optional webinterface and Sunrise/Sunset support is also available.
@@ -288,7 +288,7 @@ To provide more local control 16 timers were introduced for controlling power ou
 #### ESP8266/Arduino core information
 The current release is compiled with core version v2.4.0. This is done to use at least a newer version of the core as it allows better interrupt support due to more free iRAM used by the Arilux Rf and Software Serial interrupt handlers. In v2.3.0 my interrupts had to use normal RAM because of lack of free iRAM which sometimes results in software watchdog restarts.
 
-Core v2.4.1 could have been used too but this version has a problem with sleep mode making the device unresponsive and only a serial firmware upload would revive it. See issue [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559) for background information. This version of Tasmota disables sleep mode on core v2.4.1
+Core v2.4.1 could have been used too but this version has a problem with sleep mode making the device unresponsive and only a serial firmware upload would revive it. See issue [#2559](https://github.com/arendst/Tasmota/issues/2559) for background information. This version of Tasmota disables sleep mode on core v2.4.1
 
 #### Under the hood
 Updated libraries
@@ -304,7 +304,7 @@ New libraries
 
 ### 20180209 - 5.12.0 - Release
 #### MQTT device discovery
-To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Sonoff-Tasmota/issues/1731)) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
+To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Tasmota/issues/1731)) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
 
 By executing command ``SetOption19 On`` this feature is enabled and after a forced reboot a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is send containing parameters used by Home Assistant to configure a switch or a light.
 
@@ -341,7 +341,7 @@ Updated libraries
 
 ### 20180107 - 5.11.1 - Release 
 
-The use of a different language from English has been revisited due to incompatible JSON messages between Tasmota and external tools [(#1473)](https://github.com/arendst/Sonoff-Tasmota/issues/1473). This has resulted in major changes to the language files which now only translate the Web GUI and Logging messages. All JSON messages will now be in English. 
+The use of a different language from English has been revisited due to incompatible JSON messages between Tasmota and external tools [(#1473)](https://github.com/arendst/Tasmota/issues/1473). This has resulted in major changes to the language files which now only translate the Web GUI and Logging messages. All JSON messages will now be in English. 
 
 The response from a HTPP command request will now be in plain JSON only. This allows for better integration with external tools. As a result the special Energy status message has been abandoned and is now provided as a Sensor status message. Useres may have to update their tools monitoring Energy values. 
 

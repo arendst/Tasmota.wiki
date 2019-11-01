@@ -9,7 +9,7 @@ To use this feature, firmware files need to be hosted on an HTTP web server (e.g
 
 Python makes available the [Flask (micro)framework](http://flask.pocoo.org) that can be used at different levels of complexity due to its modular architecture. [A simple HTTP server](http://flask.pocoo.org/docs/1.0/quickstart/#a-minimal-application) (hello-world) can be deployed with only *six* lines of Python code.  
 
-A Flask application to offer Tasmota firmware images for OTA upgrades is available as part of the available [tools](https://github.com/arendst/Sonoff-Tasmota/tree/development/tools/fw_server/).  
+A Flask application to offer Tasmota firmware images for OTA upgrades is available as part of the available [tools](https://github.com/arendst/Tasmota/tree/development/tools/fw_server/).  
 
 ## Requirements
 * Switching to superuser privileges and installing additional packages (and libraries) on a Linux/Windows box.
@@ -53,7 +53,7 @@ If your MQTT broker is hosted on a local server, you may want your firmware web 
   $ sudo su
   # mkdir /srv/tasmota/fw_server/fw
   # cd /srv/tasmota/fw_server
-  # wget https://github.com/arendst/Sonoff-Tasmota/tree/development/tools/fw_server/fw-server.py
+  # wget https://github.com/arendst/Tasmota/tree/development/tools/fw_server/fw-server.py
   ```
 - Create a new file named `tasmota.service` in `/etc/systemd/system/` and paste these lines (replace `XYZ` by your username):  
   ```
