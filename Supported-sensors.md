@@ -62,8 +62,8 @@
 - **TX20**  La Crosse Wind (Anemometer) sensor (GPIO)
 - [**VEML6070**](Wemos-D1-Mini-and-VEML6070-UV-Sensor)  UV Sensor
 - **VL53L0x**  Time of flight sensor (I<sup>2</sup>C)
-- [**WS2812B**](Wemos-D1-Mini-and-WS2812B-RGB-Shield) RGB Shield
-- [**WS2812B/WS2813B**](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip) LED Strip
+- [**WS2812B**](WS2812B-RGB-Shield) RGB Shield
+- [**WS2812B/WS2813B**](WS2812B-and-WS2813) LED Strip
 - **Xadow, Grove**  Multi-channel Gas sensor (I<sup>2</sup>C)
 
 ## Expanding your devices

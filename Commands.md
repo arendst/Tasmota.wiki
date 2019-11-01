@@ -1,23 +1,23 @@
-* [**How to Use Commands**](#how-to-use-commands)
-* [**Device Control**](#control)
-* [**Management and Configuration**](#management)
-* [**Wi-Fi**](#Wi-Fi)
-* [**MQTT**](#mqtt)
-* [**Rules**](#rules)
-* [**Timers**](#timers)
-* [**Sensors**](#sensor)
-* [**Power Monitoring**](#power-monitoring)
-* [**Lights (PWM and addressable RGB LED lights)**](#light)
-* [**RF 433MHz Bridge**](#sonoff-rf-bridge)
-* [**IR Remote Control**](#ir-remote)
-* [**SetOption List**](#setoption-overview)
-* [**Serial Bridge**](#serial-bridge)
-* [**MP3 Player**](#mp3-player)
-* [**Domoticz**](#domoticz)
-* [**KNX IP Protocol**](#knx)
-* [**Displays**](#displays)
-* [**Stepper Motors**](#Stepper-Motors)
-* [**Blinds, Shutters and Roller Shades**](#blinds-shutters-and-roller-shades)
+- [How to Use Commands](#how-to-use-commands)
+    - [Control](#control)
+    - [Management](#management)
+    - [Wi-Fi](#wi-fi)
+    - [MQTT](#mqtt)
+    - [Rules](#rules)
+    - [Timers](#timers)
+    - [Sensor](#sensor)
+    - [Power Monitoring](#power-monitoring)
+    - [Light](#light)
+    - [Sonoff RF Bridge](#sonoff-rf-bridge)
+    - [IR Remote](#ir-remote)
+    - [SetOption overview](#setoption-overview)
+    - [Serial Bridge](#serial-bridge)
+    - [mp3-player](#mp3-player)
+    - [Domoticz](#domoticz)
+    - [KNX](#knx)
+    - [Displays](#displays)
+    - [Stepper Motors](#stepper-motors)
+    - [Blinds, Shutters and Roller Shades](#blinds-shutters-and-roller-shades)
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
@@ -328,7 +328,7 @@ HsbColor3<a id="HsbColor3"></a>|`0..100` = set brightness
 Led\<x\><a id="Led"></a>|`#RRGGBB` = set Led\<x\> hex color value where `<x>` is the pixel number *(aplies only to addressable LEDs)*
 LedTable<a id="LedTable"></a>|`0` = do not use [LED gamma correction](https://learn.adafruit.com/led-tricks-gamma-correction?view=all) *(default prior to 6.5.0.9)*<BR>`1` = use gamma correction *(default)*
 Pixels<a id="Pixels"></a>|`1..512` = set amount of pixels in strip or ring and reset [`Rotation`](#rotation) *(applies only to addressable LEDs)*
-RGBWWTable<a id="RGBWWTable"></a>|Allow compensation of unbalanced PWMchannels&emsp;  »6.2.1.10<br>Used to adjust the power of each channel in case some LEDs are brighter<br>`PWM1,PWM2,PWM3,PWM4,PWM5` = channel range where `PWM<x>` = `0..255`. *(default =`255,255,255,255,255`, anything lower reduces the range)*<BR>_Range adjustment is computed **after** Gamma correction._<BR>Example:<BR> `RGBWWTable 64,64,64,64,64` limits maximum power to 25% for all 5 channels.
+RGBWWTable<a id="RGBWWTable"></a>|Control compensation of unbalanced PWM channels or  [White Blend Mode](White-Blend-Mode) &emsp;  »6.2.1.10<br>`PWM1,PWM2,PWM3,PWM4,PWM5` = channel range where: `PWM<x>` = `0..255`.<br>*(default =`255,255,255,255,255`)*<BR>Range adjustment is computed **after** Gamma correction.<BR>_Example:_<BR> `RGBWWTable 64,64,64,64,64` limits maximum power to 25% for all 5 channels.
 Rotation<a id="Rotation"></a>|`<value>` = set amount of pixels to rotate (up to `Pixels` value) *(applies only to addressable LEDs)*
 Scheme<a id="Scheme"></a>|Light effects<BR>`+` = next scheme<BR>`-` = previous scheme<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade
 ||**The following schemes are usable only with addressable LEDs, e.g. WS281X, Neopixel**<BR>`5` = clock mode ([example](https://hackaday.io/project/28194-esp-and-ws2812-based-clock))<BR>`6` = candlelight pattern<BR>`7` = RGB pattern<BR>`8` = Christmas pattern<BR>`9` = Hannukah pattern<BR>`10` = Kwanzaa pattern<BR>`11` = rainbow pattern<BR>`12` = fire pattern
@@ -337,7 +337,7 @@ Wakeup<a id="Wakeup"></a>|Start wake up sequence from OFF to stored `Dimmer` val
 WakeupDuration<a id="WakeupDuration"></a>|`1..3600` = set wake up duration in seconds
 White<a id="White"></a>|&emsp;  »6.4.0<BR>`1..100` = set white channel brightness in single white channel lights (single W or RGBW lights)
 Width\<x><a id="Width"></a>|x = `1..4`<BR>`1` - `0..4` = LED group width *([Scheme](#Scheme) `6..12` only)*<BR>`2` - `0..32` = seconds hand width *([Scheme](#Scheme) `5` only)*<BR>`3` - `0..32` = minutes hand width *([Scheme](#Scheme) `5` only)*<BR>`4` - `0..32` = hour hand width *([Scheme](#Scheme) `5` only)*
-See also|[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update without turning power on<BR>[`SetOption37`](#SetOption37) - Color remapping for led channels<BR>[`SetOption68`](#Setoption68) - PWM Channel control
+See also|[`SetOption15`](#SetOption15), [`SetOption16`](#SetOption16), [`SetOption17`](#SetOption17), [`SetOption20`](#SetOption20), [`SetOption37`](#SetOption37) and [`SetOption68`](#Setoption68) 
 
 ### [Sonoff RF Bridge](Sonoff-RF-Bridge-433)
 
@@ -379,7 +379,7 @@ SetOption10<a id="SetOption10"></a>|When the device MQTT topic changes <BR> `0` 
 SetOption11<a id="SetOption11"></a>|Swap button single and double press [functionality](Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled
 SetOption12<a id="SetOption12"></a>|Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot 
 SetOption13<a id="SetOption13"></a>|Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response (i.e., disable multipress detection). Disable by holding for 4 x button hold time (see [`SetOption32`](#setoption32)).
-SetOption15<a id="SetOption15"></a>|Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
+SetOption15<a id="SetOption15"></a>|Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands _(default)_
 SetOption16<a id="SetOption16"></a>|Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 SetOption17<a id="SetOption17"></a>|Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
 SetOption18<a id="SetOption18"></a>|Set status of signal light paired with [CO<sub>2</sub> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
@@ -415,8 +415,8 @@ SetOption60<a id="SetOption60"></a>|Enable normal sleep instead of [dynamic slee
 SetOption61<a id="SetOption61"></a>|Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set.&emsp;  »6.3.0.16<BR>`0` = disable *(default)*<BR> `1` = enable
 SetOption62<a id="SetOption62"></a>|Set retain on Button or Switch hold messages&emsp;  »6.4.1.19<BR>`0` = disable *(default)*<BR> `1` = don't use retain flag on `HOLD` messages
 SetOption63<a id="SetOption63"></a>|Set relay state feedback scan at restart ([#5594](../issues/5594), [#5663](../issues/5663))&emsp;  »6.5.0.9<BR>`0` = Scan relay power feedback state at restart *(default)*<BR> `1` = Disable relay power feedback state scanning at restart
-SetOption64<a id="SetOption64"></a>|Switch between `-` or `_` as sensor name separator&emsp;  »6.5.0.12<BR>`0` = sensor name index separator is "-" (hyphen) *(default)*<BR> `1` = sensor name index separator is "_" (underscore)<br>*Affects DS18X20, DHT, BMP and SHT3X sensor names in tele messages*
-SetOption65<a id="SetOption65"></a>|Set fast power cycle detection for device reset&emsp;  »6.6.0.20<BR>`0` = fast power cycle device recovery procedure enabled *(default)*<BR>`1` = disable fast power cycle device recovery procedure
+SetOption64<a id="SetOption64"></a>|Switch between `-` or `_` as sensor name separator&emsp;  »6.5.0.12<BR>`0` = sensor name index separator is `-` _(hyphen)_ *(default)*<BR> `1` = sensor name index separator is `_` _(underscore)_<br>*Affects DS18X20, DHT, BMP and SHT3X sensor names in tele messages*
+SetOption65<a id="SetOption65"></a>|Control [fast power cycle detection](Fast-power-cycle-device-recovery)&emsp;  »6.7.1<BR>`0` = enabled *(default)*<BR>`1` = disabled
 SetOption66<a id="SetOption66"></a>|Set publishing TuyaReceived to MQTT&emsp;  »6.7.0<BR>`0` = disable publishing `TuyaReceived` over MQTT *(default)*<BR>`1` = enable publishing `TuyaReceived` over MQTT
 SetOption67<a id="SetOption67"></a>|iFan03 Buzzer control&emsp;  »6.6.0.2<BR>`0` = disable Sonoff iFan03 buzzer *(default)*<BR>`1` = enable Sonoff iFan03 buzzer 
 SetOption68<a id="SetOption68"></a>|Multi-channel PWM instead of a single light&emsp;  »6.6.0.3<BR>`0` = Treat [PWM](#pwm) as a single light *(default)*<BR>`1` = Treat [PWM](#pwm) as separate channels. In this mode, use [`Power<x>`](#power) to turn lights on and off, and [`Channel<x>`](#channel) to change the value of each channel.<BR>[`Color`](#color) still works to set all channels at once.<BR>***Requires restart after change***
