@@ -1,7 +1,7 @@
 You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for more. 
 
 ### Supported peripherals
-More about [general configuration](https://github.com/arendst/Tasmota/wiki/Sensor-Configuration).
+More about [general configuration](Sensor-Configuration).
 
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**ADC**](ADC) - Analog input over A0 pin  
@@ -26,6 +26,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - **HR-E** - Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) - Ultrasonic Sensor
 - [**HC-SR501**](PIR-Motion-Sensors#HC-SR501) - PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="200" align="right" />
+- **Honeywell HIH** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HTU21** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711** - Load Cell sensor (GPIO)
 - **INA219** - High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
