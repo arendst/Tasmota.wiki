@@ -53,7 +53,7 @@ With Tasmota GPIO configuration provided above you may now proceed to make the n
 
 So to visualize the above:
 
-![Arduino Pro Mini](https://user-images.githubusercontent.com/470015/68074474-fbf2ca00-fda3-11e9-9f1c-14cd9825b0b3.png)
+![Arduino Pro Mini](https://user-images.githubusercontent.com/470015/68076796-fe641c80-fdc1-11e9-9b0a-20a634bb78bf.png)
 
 **Please verify your specific board's pin naming as they are not always exactly the same depending on where they came from!**
 
