@@ -320,7 +320,7 @@ Color\<x><a id="Color"></a>|`r,g,b` = set color by decimal value (`0..255`)<BR>`
 ||Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white (using RGB channels)<BR>`+` = next color<BR>`-` = previous color
 CT<a id="CT"></a>|`153..500` = set color temperature from 153 (cold) to 500 (warm) for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10
 Dimmer<a id="Dimmer"></a>|`0..100` = set dimmer value from 0 to 100%<BR>`+` = increase by 10<BR>`-` = decrease by 10
-Dimmer\<x>|**Commands available only when `SetOption37 > 128`** ([#6819](../pull/6819))&emsp;  »7.0.0.1<br>`<value>` same as in `Dimmer`<br>`Dimmer0 <value>` - set dimming for all channels<BR>`Dimmer1 <value>` - set dimming for RGB channels<BR>`Dimmer2 <value>` - set dimming for White channelss
+Dimmer\<x>|**Commands available only when `SetOption37 > 128`** ([#6819](../pull/6819))&emsp;  »7.0.0.1<br>`<value>` same as in `Dimmer`<br>`Dimmer0 <value>` - set dimming for all channels<BR>`Dimmer1 <value>` - set dimming for RGB channels<BR>`Dimmer2 <value>` - set dimming for white channels
 DimmerRange<a id="DimmerRange"></a>|Change dimming range&emsp;  »6.6.0.18<br>`<dimmerMin>,<dimmerMax>` = set dimming range from minimum to maximum value ***Does not change [`Dimmer`](#dimmer) command behavior***<BR>*Works only with TuyaMCU and PS_16_DZ serial dimmers.*
 Fade<a id="Fade"></a>|`0` = do not use fade *(default)* <BR>`1` = use fade
 HsbColor<a id="HsbColor"></a>|`<hue>,<sat>,<bri>` = set color by hue, saturation and brightness
