@@ -4,7 +4,7 @@ Lights come in various shapes (bulb, strips, ceiling lights, ...) but in Tasmota
  - [Status LEDs](#status-LEDs) 
 
 
-## Lights in webUI
+### Lights in webUI
 Tasmota' webUI displays only **Brightness**, **CT**, **White** or **PWM** level sliders depending on the light component, the number of PWM channels configured and SetOption used. 
 
 ***There are no RGB controls in the webUI.*** Use [`Color`](commands#color) commands instead.
