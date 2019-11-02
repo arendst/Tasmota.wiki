@@ -1,4 +1,4 @@
-#### [How to Use Commands](#how-to-use-commands)
+- [How to Use Commands](#how-to-use-commands)
 - [Control](#control)
 - [Management](#management)
 - [Wi-Fi](#wi-fi)
