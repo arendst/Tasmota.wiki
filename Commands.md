@@ -245,7 +245,7 @@ Var\<x\><a id="Var"></a>|Manage up to 5 variables stored in memory (x = `1..5`)&
 Latitude<a id="Latitude"></a>|`<value>` = set latitude
 Longitude<a id="Longitude"></a>|`<value>` = set longitude
 Timers<a id="Timers"></a>|Timers control<br>`0` = disable all timers&emsp;  »6.2.0<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`<BR>`0` = clear parameters for Timer\<x\>&emsp;  »6.2.0<BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using JSON payload with names and values of data pairs from the table below
+Timer\<x\><a id="Timer"></a>|Parameters for Timer\<x\> where x = `1..16`<BR>`0` = clear parameters for Timer\<x\>&emsp;  »6.2.0<BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ "name":value ; .. }` = set all or individual parameters using JSON payload with names and values of data pairs from the [table](https://github.com/arendst/Tasmota/wiki/Timers#json-payload-anatomy) 
 
 ### [Sensor](Sensor-Configuration)
 Note: Information on sensors documented below is transmitted in the Tasmota telemetry message
