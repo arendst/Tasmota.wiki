@@ -17,7 +17,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - [**CC2530**](Zigbee) - Zigbee Adapter (Serial)
 - **CCS811** - Gas and Air Quality sensor (I<sup>2</sup>C)
 - [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - Moisture Sensor (I<sup>2</sup>C)
-- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right">
+- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="200" align="right">
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor
 - **DS18x20** - Temperature sensor (GPIO)
@@ -25,7 +25,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - [**HM16/HM17**](iBeacon-driver) -  Bluetooth iBeacon reader (Serial)
 - **HR-E** - Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) - Ultrasonic Sensor
-- [**HC-SR501**](PIR-Motion-Sensors#HC-SR501) - PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="250" align="right" />
+- [**HC-SR501**](PIR-Motion-Sensors#HC-SR501) - PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="200" align="right" />
 - **HTU21** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711** - Load Cell sensor (GPIO)
 - **INA219** - High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
@@ -37,7 +37,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - **MAX44009** - Ambient Light Sensor (I<sup>2</sup>C)
 - [**MCP23008 / MCP23017**](MCP23008-MCP23017) -  I/O Expander (I<sup>2</sup>C)
 - [**MGC3130**](MGC3130) - 3D Tracking and Gesture Controller
-- [**MH-Z19B**](MH-Z19B) - CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
+- [**MH-Z19B**](MH-Z19B) - CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="200" align="right" />
 - **MLX90614** - MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) - Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - **MPU6050** - 3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)
@@ -47,7 +47,7 @@ More about [general configuration](https://github.com/arendst/Tasmota/wiki/Senso
 - **PCF8574** 8-port I\/O Expander (I<sup>2</sup>C)
 - **PMS3003-5003-7003** - Particle Concentration sensor (Serial)
 - [**PN532**](PN532) - NFC/RFID controller
-- [**PZEM-0XX**](PZEM-0XX) - Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
+- [**PZEM-0XX**](PZEM-0XX) - Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="200" align="right" />
 - [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor) -  Microwave Radar Presence detection
 - [**RDM6300**](Wemos-D1-Mini-and-RDM6300) - 125Khz RFID Module
 - **RX-4M50RR30SF / RX-AM8SF** - RF Sensor receiver (GPIO)
