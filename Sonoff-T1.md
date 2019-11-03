@@ -113,6 +113,11 @@ Pairing a new remote is the same procedure as a stock Sonoff, i.e., hold the des
 given 1 beep (approx 7 seconds), press the button on your RF remote. The Sonoff will beep to confirm the pairing.
 To unpair a remote, press until you are given 2 beeps, press the button on your RF remote. The Sonoff will beep to confirm the unpairing.
 
+### Sonoff TX 2 or 3 Gang, US
+The PCB layout for the TX model is different again from the original T1.  There is no TP2/GPIO0 test point on the back of the PCB and R19 has moved.  The basic instructions for flashing the T1 (with a USB adapter) still work.
+![Location of R19/GPIO0 on TX US 2/3 gang](https://www.pucebaboon.com/Sonoff/Sonoff-TXT0_GPIO0.jpg)
+
+
 ### Circuit
 ESP8285
 ```
