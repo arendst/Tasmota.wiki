@@ -4,17 +4,17 @@
 - [**AM312**](PIR-Motion-Sensors#AM312) PIR Motion Sensor
 - [**APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) CO<sub>2</sub> Meter Datalogger
-- [**BH1750**](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor) Luminosity Sensor
-- [**BME280 (BMP085, BMP180, BMP280, BME280)**](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor) Temperature, Humidity and Pressure Sensor
-   - [Sonoff Basic Wiring](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
-- [**BME680**](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor) Temperature, Humidity, Pressure and Gas Sensor
+- [**BH1750**](BH1750) Luminosity Sensor
+- [**BME280 (BMP085, BMP180, BMP280, BME280)**](BME280) Temperature, Humidity and Pressure Sensor
+   - [Sonoff Basic Wiring](Sonoff-Basic-and-BME280)
+- [**BME680**](BME680) Temperature, Humidity, Pressure and Gas Sensor
 - [**CC2530**](Zigbee) Zigbee Adapter (Serial)
 - **CCS811**  Gas and Air Quality sensor (I<sup>2</sup>C)
 - [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right" />
 - **DS18x20**  Temperature sensor (GPIO)
-- [**DS3231**](DS3231---External-RTC) Real-Time-Clock (I<sup>2</sup>C)
+- [**DS3231**](DS3231) Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver)  Bluetooth iBeacon reader (Serial)
 - **HR-E**  Water Meter Encoder interface (Serial)
 - [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
