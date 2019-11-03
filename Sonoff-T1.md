@@ -102,7 +102,7 @@ The jump-wire method to enter the flash mode:
 
 
 ### Sonoff TX US 2/3 Gang
-The PCB layout for the TX/T0 model is different again from the original T1.  There is no TP2/GPIO0 test point on the back of the PCB and R19 has moved.  The basic instructions for flashing the T1 (with a USB adapter) still work.
+The PCB layout for the TX/T0 model (vertical, black or white face-plate with squared-off, LED-lit buttons) is different again from the original T1.  There is no TP2/GPIO0 test point on the back of the PCB and R19 has moved.  The basic instructions for flashing the T1 (with a USB adapter) still work.
 
 ![Location of R19/GPIO0 on TX US 2/3 gang](https://www.pucebaboon.com/Sonoff/Sonoff-TXT0_GPIO0.jpg)
 
@@ -192,3 +192,10 @@ The Sonoff T1 EU with 1 to 3 gang is fully supported by Tasmota starting with ve
 * [Itead Shop](https://www.itead.cc/smart-home/sonoff-t1-us.html)
 
 The Sonoff T1 US with 1 to 3 gang was launched March 2018. 
+
+## Sonoff TX US
+
+* [Itead Product Page](https://sonoff.tech/product/wifi-smart-wall-swithes/tx-series)
+* [Itead Shop](https://www.itead.cc/smart-home/sonoff-tx-series-wifi-smart-wall-switches.html)
+
+
