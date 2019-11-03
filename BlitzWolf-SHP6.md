@@ -56,7 +56,7 @@ esptool.py --port COM3 erase_flash
 Flash Tasmota.
 
 ### Step 9
-Select the correct configuration under **Configuration -> Configure Module**
+Select the correct configuration under _Configuration -> Configure Module_
 
 ### As an alternative for steps 2 to 5: 
 The following programming adapter could be an option, which requires no soldering or significant disassembly on the SHP-6.

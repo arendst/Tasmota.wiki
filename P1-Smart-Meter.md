@@ -8,7 +8,7 @@ The transistor makes sure that the RxD signal is converted and inverted to 3.3v
 
 ### Tasmota Configuration
 
-In the **Configuration -> Configure Module** page, select module `**Generic (18)**`
+In the _Configuration -> Configure Module_ page, select module `**Generic (18)**`
 
 From the web console set the serial delimiter to 10 (newline). This makes Tasmota publish each line of the telegram separately to mqtt. 
 

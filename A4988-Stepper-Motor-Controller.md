@@ -1,4 +1,5 @@
-**This feature is not included in precompiled binaries.** To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
+**This feature is not included in precompiled binaries.**    
+To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
 ```
 #ifndef USE_A4988_STEPPER
 #define USE_A4988_STEPPER    // A4988/DRV8825 stepper motor (+10k5 code)

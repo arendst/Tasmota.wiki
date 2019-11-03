@@ -6,6 +6,7 @@ More about [general configuration](Sensor-Configuration).
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**ADC**](ADC) - Analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
+- [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) - CO<sub>2</sub> Meter Datalogger
@@ -17,9 +18,7 @@ More about [general configuration](Sensor-Configuration).
 - [**CC2530**](Zigbee) - Zigbee Adapter (Serial)
 - **CCS811** - Gas and Air Quality sensor (I<sup>2</sup>C)
 - [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - Moisture Sensor (I<sup>2</sup>C)
-- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="200" align="right">
-  - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
-- [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) - Humidity & Temperature Sensor
+- [**DHT11**](DHT11) - Temperature and Humidity Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="200" align="right">
 - **DS18x20** - Temperature sensor (GPIO)
 - [**DS3231**](DS3231) - Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver) -  Bluetooth iBeacon reader (Serial)
@@ -50,7 +49,7 @@ More about [general configuration](Sensor-Configuration).
 - [**PN532**](PN532) - NFC/RFID controller
 - [**PZEM-0XX**](PZEM-0XX) - Energy Monitor (Serial)<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="200" align="right" />
 - [**RCWL-0516**](RCWL-0516) -  Microwave Radar Presence detection
-- [**RDM6300**](Wemos-D1-Mini-and-RDM6300) - 125Khz RFID Module
+- [**RDM6300**](RDM6300) - 125Khz RFID Module
 - **RX-4M50RR30SF / RX-AM8SF** - RF Sensor receiver (GPIO)
 - **SCD30** - CO<sub>2</sub> sensor (I<sup>2</sup>C)
 - **SDM120** - Modbus Energy Meter (Serial)
@@ -66,9 +65,9 @@ More about [general configuration](Sensor-Configuration).
 - **SPS30** - Particulate Matter (PM) - sensor (I<sup>2</sup>C)
 - [**A4988 Stepper Motor Controller**](A4988-Stepper-Motor-Controller) -  
 - **TM1638** - 8 Switch, LED and 7 Segment Unit sensor (GPIO)
-- [**TSL2561**](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor) - Luminosity Sensor
+- [**TSL2561**](TSL2561) - Luminosity Sensor
 - **TX20** - La Crosse Wind (Anemometer) - sensor (GPIO)
-- [**VEML6070**](Wemos-D1-Mini-and-VEML6070-UV-Sensor) -  UV Sensor
+- [**VEML6070**](VEML6070) -  UV Sensor
 - **VL53L0x** - Time of flight sensor (I<sup>2</sup>C)
 - [**WS2812B**](WS2812B-RGB-Shield) - RGB Shield
 - [**WS2812B/WS2813B**](WS2812B-and-WS2813) - LED Strip
