@@ -101,8 +101,8 @@ The jump-wire method to enter the flash mode:
 ![](https://user-images.githubusercontent.com/36041520/50041600-25bad980-008a-11e9-840b-86e431c12968.jpg)
 
 
-### Sonoff TX US 2/3 Gang
-The PCB layout for the TX/T0 model (vertical, black or white face-plate with squared-off, LED-lit buttons) is different again from the original T1.  There is no TP2/GPIO0 test point on the back of the PCB and R19 has moved.  The basic instructions for flashing the T1 (with a USB adapter) still work.
+## Sonoff TX US 2/3 Gang
+_The PCB layout for the TX/T0 model (vertical, black or white face-plate with squared-off, LED-lit buttons) is different again from the original T1.  There is no TP2/GPIO0 test point on the back of the PCB and R19 has moved.  The basic instructions for flashing the T1 (with a USB adapter) still work.
 
 ![Location of R19/GPIO0 on TX US 2/3 gang](https://www.pucebaboon.com/Sonoff/Sonoff-TXT0_GPIO0.jpg)
 
