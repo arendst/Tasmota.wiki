@@ -25,12 +25,12 @@ Copy Tasmota firmware binary files in 'tools/fw' directory. A set of pre-built f
 Configure your Tasmota device with your firmware server URL:  
 ```
 Firmware Upgrade -> Upgrade by web server:
-     http://<ip_address>:5000/sonoff.bin
+     http://<ip_address>:5000/tasmota.bin
 ```
 
 or use the following command:  
 ```
-Backlog OTAURL http://<ip_address>:5000/sonoff.bin; Upgrade 1
+Backlog OTAURL http://<ip_address>:5000/tasmota.bin; Upgrade 1
 ```
 
 ## Usage

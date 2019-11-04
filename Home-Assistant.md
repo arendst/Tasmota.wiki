@@ -4,7 +4,7 @@
  - Tasmota release 6.4.1
  - Home Assistant 0.84.2 or later
 
-Binary sonoff-basic.bin (which comes packaged with Tuya Convert) does not support autodiscovery. Please upgrade to sonoff.bin or similar release that supports this feature.
+Binary tasmota-basic.bin (which comes packaged with Tuya Convert) does not support autodiscovery. Please upgrade to tasmota.bin or similar release that supports this feature.
 
 ## Hass configuration - General
 This page describes configuring Hass and Tasmota for MQTT device discovery.
@@ -47,7 +47,7 @@ Default username for the embedded broker is `homeassistant` while port defaults 
 As of release 0.92, the embedded broker has been marked as deprecated. This means bugs may not be fixed, and the functionality may be removed in a future release.
 
 ## Add Tasmota devices to Home Assistant
-To ease Home Assistant configuration a feature called [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) is available. _(warning: this feature is not included in `sonoff-basic.bin` and `sonoff-classic.bin`)_\
+To ease Home Assistant configuration a feature called [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) is available. _(warning: this feature is not included in `tasmota-basic.bin` and `tasmota-classic.bin`)_\
 With MQTT discovery, no user interaction or configuration file edit is needed to add new devices to Hass.
 
 Automatic discovery is currently supported for:
@@ -89,7 +89,7 @@ By executing `SetOption19 1`, the automatic discovery feature is enabled and a r
 To disable the automatic discovery feature and remove the retained message, execute `SetOption19 0` and the "homeassistant" topic is removed from Home Assistant and MQTT broker. The device topic will not revert to defaults. You have to manually change the topic structure back to `%prefix%/%topic%/` in [**MQTT Configuration**](MQTT).
 
 #### :warning: Important:
-This feature will change the default Tasmota topic `%prefix%/%topic%/<command>`, e.g. `cmnd/sonoff/POWER` to `%topic%/%prefix%/<command>`, e.g., `sonoff/cmnd/POWER`.
+This feature will change the default Tasmota topic `%prefix%/%topic%/<command>`, e.g. `cmnd/tasmota/POWER` to `%topic%/%prefix%/<command>`, e.g., `sonoff/cmnd/POWER`.
 You cannot use custom defined topics while `Setoption19` is on since it will always revert it to `%topic%/%prefix%` due to Home Assistant requirements.
 
 ## Setup Tasmota devices through Home Assistant
@@ -138,7 +138,7 @@ The automation will be triggered each time Home Assistant is (re)started althoug
 
 Note: This must use the default Tasmota topic format `%prefix%/%topic%/<command>`. After enabling SetOption19, the format will change to `%topic%/%prefix%/<command>` and those devices won't see this message.
 
-This can also be done manually in Home Assistant UI through Developer tools - ![](https://cdn.pbrd.co/images/HY47i1b.jpg) (MQTT) by posting to topic `cmnd/sonoffs/SetOption19` with payload `1`
+This can also be done manually in Home Assistant UI through Developer tools - ![](https://cdn.pbrd.co/images/HY47i1b.jpg) (MQTT) by posting to topic `cmnd/tasmotas/SetOption19` with payload `1`
 
 ```yaml
 # Example automations.yaml entry
@@ -149,7 +149,7 @@ This can also be done manually in Home Assistant UI through Developer tools - ![
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/SetOption19"
+        topic: "cmnd/tasmotas/SetOption19"
         payload: "1"
 ```
 

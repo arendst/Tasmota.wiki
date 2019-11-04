@@ -69,10 +69,10 @@ It only takes a few seconds to erase 1M of flash.
 *When the command completes the device is not in flash mode anymore.* Repeat the process of putting your device in programming mode.
 
 #### Upload firmware
-Load the chosen Tasmota firmware file with the following command (e.g., `sonoff.bin` in this example):
+Load the chosen Tasmota firmware file with the following command (e.g., `tasmota.bin` in this example):
 
 ```
-esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin
+esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 tasmota.bin
 ```
 
 Unplug your serial programming adapter or your device and plug it back in or connect to another power source. Your device is now ready for [Initial configuration](Initial-Configuration). **For proper device initialization after the firmware upload completes, power down and power up the device.**
@@ -86,7 +86,7 @@ For the purpose of simplicity only the Windows version will be explained here, b
 Download the latest release of [Esptool-CK](https://github.com/igrr/esptool-ck/releases) and extract the compressed file to a folder of your choice.
 
 ### Upload Tasmota
-Place your chosen firmware binary file (e.g., `sonoff.bin` in the example below) in the same folder as Esptool-CK to simplify the process.
+Place your chosen firmware binary file (e.g., `tasmota.bin` in the example below) in the same folder as Esptool-CK to simplify the process.
 
 The following commands use `COM5` as an example. Change `COM5` with your port designation.
 
@@ -100,7 +100,7 @@ esptool -cp COM5 -ce -v
 #### Upload firmware
 Once the erase is complete, put device back into programming mode and upload the firmware
 ```
-esptool -cp COM5 -bm dout -cf sonoff.bin -v
+esptool -cp COM5 -bm dout -cf tasmota.bin -v
 ```
 
 Unplug your serial programming adapter or your device and plug it back in or connect to another power source. Your device is now ready for [Initial configuration](Initial-Configuration). **For proper device initialization after the firmware upload completes, power down and power up the device.**

@@ -28,7 +28,7 @@
 - **MAX31855**  Thermocouple Sensor (SPI)
 - **MAX31865**  RTD Temperature Sensor Amplifier (SPI)
 - **MAX44009**  Ambient Light Sensor (I<sup>2</sup>C)
-- [**MCP23008 / MCP23017**](MCP23008-MCP23017)  I/O Expander (I<sup>2</sup>C)
+- [**MCP23008 / MCP23017**](MCP230xx)  I/O Expander (I<sup>2</sup>C)
 - [**MGC3130**](MGC3130) 3D Tracking and Gesture Controller
 - [**MH-Z19B**](MH-Z19B) CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
 - **MLX90614**  MLX IR Temperature sensor (I<sup>2</sup>C)

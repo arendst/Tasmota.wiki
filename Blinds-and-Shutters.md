@@ -62,7 +62,7 @@ To enable additional shutters, `ShutterRelay<x> <value>` must be executed for ea
 
 Disabling a shutter in the middle of the defined set of shutters will disable all other higher numbered shutters. If the disabled shutter is restored, the higher numbered shutters previously declared will also be restored. When a shutter is added or removed, a list of the active shutters, with their parameters, is output to the log. If you intend to remove shutters, explicitly remove each one beginning with the highest numbered shutter.
 
-With four shutters, eight `Relay<x>` components are needed. If manual operation switches (`Switch<x>` or `Button<x>` pairs) are also used, additional input GPIO are required. The ESP82xx device may not have enough free GPIO to support all the shutter connections required. A GPIO expander such as a PCF8574 or MCP230xx can be used.
+With four shutters, eight `Relay<x>` components are needed. If manual operation switches (`Switch<x>` or `Button<x>` pairs) are also used, additional input GPIO are required. The ESP82xx device may not have enough free GPIO to support all the shutter connections required. A GPIO expander such as a PCF8574 or [MCP230xx](MCP230xx) can be used.
 
 Using manual operation `Switch<x>` pairs may require setting `SwitchMode<x> 4` (inverse follow) for proper switch behavior.
 
@@ -143,7 +143,7 @@ If more than one shutter is configured, it is not possible to know which shutter
 
 Examples:  
 - Publish a message with the position of the shutter:
-  `Rule1 ON Shutter1#Position DO Publish status/<topic>/level {"%value%"} ENDON`
+  `Rule1 ON Shutter1#Position DO Publish status/%topic%/level {"%value%"} ENDON`
 
 - Open/Close or set a specific position for a shutter. This example drives the second shutter to the same position as the first shutter:  
   `Rule1 ON Shutter1#Position DO ShutterPosition2 %value%" ENDON`
@@ -158,14 +158,14 @@ The configuration requirements changed starting with Home Assistant version 0.82
 cover:
   - platform: mqtt
     name: "Balcony Blinds"
-    availability_topic: "tele/<topic>/LWT"
+    availability_topic: "tele/%topic%/LWT"
     payload_available: "Online"
     payload_not_available: "Offline"
-    position_topic: stat/<topic>/Shutter1
+    position_topic: stat/%topic%/Shutter1
     position_open: 100
     position_closed: 0
-    set_position_topic: "cmnd/<topic>/ShutterPosition1"
-    command_topic: "cmnd/<topic>/Backlog"
+    set_position_topic: "cmnd/%topic%/ShutterPosition1"
+    command_topic: "cmnd/%topic%/Backlog"
     payload_open: "ShutterOpen1"
     payload_close: "ShutterClose1"
     payload_stop: "ShutterStop1"
@@ -180,9 +180,9 @@ Another Home Assistant integration example:
 cover:
   - platform: mqtt
     name: "Test"
-    availability_topic: "tele/<topic>/LWT"
-    state_topic: "stat/<topic>/RESULT"
-    command_topic: "cmnd/<topic>/Backlog"
+    availability_topic: "tele/%topic%/LWT"
+    state_topic: "stat/%topic%/RESULT"
+    command_topic: "cmnd/%topic%/Backlog"
     value_template: '{{ value | int }}'
     qos: 1
     retain: false
@@ -194,9 +194,9 @@ cover:
     payload_available: "Online"
     payload_not_available: "Offline"
     optimistic: false
-    tilt_command_topic: 'cmnd/<topic>/ShutterPosition1'
-    tilt_status_topic: 'cmnd/<topic>/ShutterPosition1'
-    set_position_topic: 'cmnd/<topic>/ShutterPosition1'
+    tilt_command_topic: 'cmnd/%topic%/ShutterPosition1'
+    tilt_status_topic: 'cmnd/%topic%/ShutterPosition1'
+    set_position_topic: 'cmnd/%topic%/ShutterPosition1'
     position_topic: "stat/sonoff-cletto/SHUTTER1"
     tilt_min: 0
     tilt_max: 100
@@ -215,19 +215,19 @@ cover:
        open_cover:
          service: mqtt.publish
          data:
-           topic: 'cmnd/<topic>/ShutterOpen1'
+           topic: 'cmnd/%topic%/ShutterOpen1'
        close_cover:
          service: mqtt.publish
          data:
-           topic: 'cmnd/<topic>/ShutterClose1'
+           topic: 'cmnd/%topic%/ShutterClose1'
        stop_cover:
          service: mqtt.publish
          data:
-           topic: 'cmnd/<topic>/shutterstop1'
+           topic: 'cmnd/%topic%/shutterstop1'
        set_cover_position:
          service: mqtt.publish
          data_template:
-           topic: 'cmnd/<topic>/ShutterPosition1'
+           topic: 'cmnd/%topic%/ShutterPosition1'
            payload: '{{position}}'
 ```
 
@@ -250,9 +250,9 @@ SHT: Position in: payload 0, index 1, source 7
 SHT: lastsource 7:, realpos 20000, target 0, payload 0
 SHT: Start shutter in direction -1
 SRC: Shutter
-MQT: stat/<topic>/RESULT = {"POWER2":"ON"}
-MQT: stat/<topic>/POWER2 = ON
-MQT: stat/<topic>/RESULT = {"ShutterClose1":0}
+MQT: stat/%topic%/RESULT = {"POWER2":"ON"}
+MQT: stat/%topic%/POWER2 = ON
+MQT: stat/%topic%/RESULT = {"ShutterClose1":0}
 SHT: Shutter 0: Real Pos: 19000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 0.5  [s]
 CFG: Saved to flash at F5, Count 725, Bytes 4096
 SHT: Shutter 0: Real Pos: 17000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 1.5  [s]
@@ -265,11 +265,11 @@ SHT: Shutter 0: Real Pos: 5000, Target 0, source: Shutter, start-pos: 100 %, dir
 SHT: Shutter 0: Real Pos: 3000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 8.5  [s]
 SHT: Shutter 0: Real Pos: 1000, Target 0, source: Shutter, start-pos: 100 %, direction: -1, rtcshutter: 9.5  [s]
 SHT: Shutter 0: Real Pos. 0, Stoppos: 0, relay: 1, direction -1, pulsetimer: 0, rtcshutter: 10.1 [s], operationtime 0
-MQT: stat/<topic>/SHUTTER1 = 0
+MQT: stat/%topic%/SHUTTER1 = 0
 SRC: Shutter
-MQT: stat/<topic>/RESULT = {"POWER2":"OFF"}
-MQT: stat/<topic>/POWER2 = OFF
-MQT: tele/<topic>/RESULT = {"Shutter1":{"Position":0,"direction":0}}
+MQT: stat/%topic%/RESULT = {"POWER2":"OFF"}
+MQT: stat/%topic%/POWER2 = OFF
+MQT: tele/%topic%/RESULT = {"Shutter1":{"Position":0,"direction":0}}
 CFG: Saved to flash at F4, Count 726, Bytes 4096
 ....
 CMD: ShutterPosition 50
@@ -278,9 +278,9 @@ SHT: Position in: payload 50, index 1, source 23
 SHT: lastsource 23:, realpos 0, target 10000, payload 50
 SHT: Start shutter in direction 1
 SRC: Shutter
-MQT: stat/<topic>/RESULT = {"POWER1":"ON"}
-MQT: stat/<topic>/POWER1 = ON
-MQT: stat/<topic>/RESULT = {"ShutterPosition1":50}
+MQT: stat/%topic%/RESULT = {"POWER1":"ON"}
+MQT: stat/%topic%/POWER1 = ON
+MQT: stat/%topic%/RESULT = {"ShutterPosition1":50}
 SHT: Shutter 0: Real Pos: 1500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 0.8  [s]
 CFG: Saved to flash at FB, Count 727, Bytes 4096
 SHT: Shutter 0: Real Pos: 3500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 1.8  [s]
@@ -288,10 +288,10 @@ SHT: Shutter 0: Real Pos: 5500, Target 10000, source: Shutter, start-pos: 0 %, d
 SHT: Shutter 0: Real Pos: 7500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 3.7  [s]
 SHT: Shutter 0: Real Pos: 9500, Target 10000, source: Shutter, start-pos: 0 %, direction: 1, rtcshutter: 4.7  [s]
 SHT: Shutter 0: Real Pos. 10000, Stoppos: 50, relay: 0, direction 1, pulsetimer: 0, rtcshutter: 5.0 [s], operationtime 2
-MQT: stat/<topic>/SHUTTER1 = 50
+MQT: stat/%topic%/SHUTTER1 = 50
 SRC: Shutter
-MQT: stat/<topic>/RESULT = {"POWER1":"OFF"}
-MQT: stat/<topic>/POWER1 = OFF
-MQT: tele/<topic>/RESULT = {"Shutter1":{"Position":50,"direction":0}}
+MQT: stat/%topic%/RESULT = {"POWER1":"OFF"}
+MQT: stat/%topic%/POWER1 = OFF
+MQT: tele/%topic%/RESULT = {"Shutter1":{"Position":50,"direction":0}}
 CFG: Saved to flash at FA, Count 728, Bytes 4096
 ```

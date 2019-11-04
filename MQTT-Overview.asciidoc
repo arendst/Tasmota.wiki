@@ -191,7 +191,7 @@ if not client.is_connected:
     print("problem connecting to the MQTT server; please check your settings")
     sys.exit(1)
 
-# edit subscribe and publish lines and use yours like "stat/sonoff/POWER"
+# edit subscribe and publish lines and use yours like "stat/tasmota/POWER"
 client.subscribe("stat/my_house_living_room/POWER")
 client.publish("cmnd/my_house_living_room/power","1")
 
@@ -207,7 +207,7 @@ client.publish("cmnd/my_house_living_room/status",None)
 # now wait for a time stamp from the sonoff; this could take an hour
 client.subscribe("tele/my_house_living_room/+")
 
-# if using sonoff-sensors.bin next section will not work unless you replace "STATE" with "SENSOR"
+# if using tasmota-sensors.bin next section will not work unless you replace "STATE" with "SENSOR"
 while 1:
     if last_topic.startswith("tele/") and last_topic.endswith("STATE"):
         locate_time = last_payload.find(b'"Time":')

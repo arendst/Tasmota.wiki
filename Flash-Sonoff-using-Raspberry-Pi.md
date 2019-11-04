@@ -93,16 +93,16 @@ This is how it looks in real-life 😆
 
    ```bash
    # if using Raspberry Pi 1/2 use
-   # esptool.py --port /dev/ttyAMA0 write_flash -fm dout 0x0 /path/to/downloaded/sonoff.bin
+   # esptool.py --port /dev/ttyAMA0 write_flash -fm dout 0x0 /path/to/downloaded/tasmota.bin
 
    # if using Raspberry Pi 3 use
-   esptool.py --port /dev/ttyS0 write_flash -fm dout 0x0 /path/to/downloaded/sonoff.bin
+   esptool.py --port /dev/ttyS0 write_flash -fm dout 0x0 /path/to/downloaded/tasmota.bin
    ```
 
    You should see output like this:
 
    ```bash
-   ➜  ~ esptool.py --port /dev/ttyAMA0 write_flash -fm dout 0x0 sonoff.bin
+   ➜  ~ esptool.py --port /dev/ttyAMA0 write_flash -fm dout 0x0 tasmota.bin
    esptool.py v2.5.1
    Serial port /dev/ttyAMA0
    Connecting.....

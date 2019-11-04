@@ -6,7 +6,7 @@ More about [general configuration](Sensor-Configuration).
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**ADC**](ADC) - Analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
-- [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor (Single wire)
+- [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor (single wire)
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor (single wire)<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) - CO<sub>2</sub> Meter Datalogger
@@ -19,7 +19,7 @@ More about [general configuration](Sensor-Configuration).
 - **CCS811** - Gas and Air Quality sensor (I<sup>2</sup>C)
 - [**Chirp! Soil Moisture Sensor**](Moisture-Sensor-and-Chirp!-Sensor) - Moisture Sensor (I<sup>2</sup>C)
 - [**DHT11**](DHT11) - Temperature and Humidity Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="200" align="right">
-- **[DS18x20](DS18x20)** - Temperature sensor (single wire)
+- **[DS18x20](DS18x20)** - Temperature sensor (1-Wire)
 - [**DS3231**](DS3231) - Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver) -  Bluetooth iBeacon reader (serial)
 - **HR-E** - Water Meter Encoder interface (serial)
@@ -35,9 +35,9 @@ More about [general configuration](Sensor-Configuration).
 - **MAX31855** - Thermocouple Sensor (SPI)
 - **MAX31865** - RTD Temperature Sensor Amplifier (SPI)
 - **MAX44009** - Ambient Light Sensor (I<sup>2</sup>C)
-- [**MCP23008 / MCP23017**](MCP23008-MCP23017) -  I/O Expander (I<sup>2</sup>C)
-- [**MGC3130**](MGC3130) - 3D Tracking and Gesture Controller
-- [**MH-Z19B**](MH-Z19B) - CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="200" align="right" />
+- [**MCP23008 / MCP23017**](MCP230xx) -  I/O Expander (I<sup>2</sup>C)
+- [**MGC3130**](MGC3130) - 3D Tracking and Gesture Controller<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="200" align="right" />
+- [**MH-Z19B**](MH-Z19B) - CO<sub>2</sub> Sensor
 - **MLX90614** - MLX IR Temperature sensor (I<sup>2</sup>C)
 - [**MPR121**](MPR121) - Proximity Capacitive Touch Sensor Controller (I<sup>2</sup>C)
 - **MPU6050** - 3-Axis Gyroscope and 3-Axis Accelerometer sensor (I<sup>2</sup>C)

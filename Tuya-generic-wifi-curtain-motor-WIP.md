@@ -6,7 +6,7 @@ Don't forget to share what you have discovered and tested here in wiki :smiley:
 
 functionId and dpId Setup:  
 ```
-stat/sonoff/RESULT = [{"fnId":11, "dpId":1},{"fnId":12, "dpId":101},{"fnId":13, "dpId":103}]
+stat/tasmota/RESULT = [{"fnId":11, "dpId":1},{"fnId":12, "dpId":101},{"fnId":13, "dpId":103}]
 ```
 
 `55aa0007000501010001010f` -> auto power mode is on (TBD)  

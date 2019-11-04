@@ -128,7 +128,7 @@ When changing the state of the switch an MQTT message is sent to the device topi
 
 *Example: Device topic `sonoff`, `SwitchMode 3` yields the following message.*
 
-```MQT: cmnd/sonoff/POWER = TOGGLE```
+```MQT: cmnd/tasmota/POWER = TOGGLE```
 
 *Notice the ***`cmnd`*** instead of the `stat` at the beginning.*
 

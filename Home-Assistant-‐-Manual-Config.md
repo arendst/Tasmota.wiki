@@ -78,17 +78,17 @@ Use this automation to get all your devices in sync, including power state, **im
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/state"
+        topic: "cmnd/tasmotas/state"
         payload: ""
     - service: mqtt.publish
       data:
-        topic: cmnd/sonoffs/POWER
+        topic: cmnd/tasmotas/POWER
     - service: mqtt.publish
       data:
-        topic: cmnd/sonoffs/POWER2
+        topic: cmnd/tasmotas/POWER2
     - service: mqtt.publish
       data:
-        topic: cmnd/sonoffs/POWER3  
+        topic: cmnd/tasmotas/POWER3  
 ```
 
 This automation posts to the default "sonoffs" group topic.  Each device will send back their status message which contains relay power and light status.
@@ -121,7 +121,7 @@ Automation to have each device to push out the firmware version on Home Assistan
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/STATUS"
+        topic: "cmnd/tasmotas/STATUS"
         payload: "2"
 ```
 
@@ -137,7 +137,7 @@ The script:
   alias: Get Sonoff New IP (sonoff)	
   sequence:	
   - data:	
-      topic: cmnd/sonoff/ipaddress	
+      topic: cmnd/tasmota/ipaddress	
     service: mqtt.publish	
 ```	
 topic: cmnd/_the PROJECT NAME_/ipaddress	
@@ -148,7 +148,7 @@ The sensor:
 sensor:
   - platform: mqtt
     name: "SonOff IP"
-    state_topic: 'stat/sonoff/RESULT'
+    state_topic: 'stat/tasmota/RESULT'
     value_template: "{{ value_json.IPAddress1.split(' ')[1].replace('(','').replace(')','') }}"
 ```
 Put it into a group
@@ -193,10 +193,10 @@ Configure the module, and on the Console run:\
 switch:
   - platform: mqtt
     name: "Sonoff power"
-    state_topic: "stat/sonoff/RESULT"
+    state_topic: "stat/tasmota/RESULT"
     value_template: "{{ value_json.POWER }}"
-    command_topic: "cmnd/sonoff/POWER"
-    availability_topic: "tele/sonoff/LWT"
+    command_topic: "cmnd/tasmota/POWER"
+    availability_topic: "tele/tasmota/LWT"
     qos: 1
     payload_on: "ON"
     payload_off: "OFF"
@@ -215,7 +215,7 @@ Use the [`sensor.mqtt`](https://www.home-assistant.io/components/sensor.mqtt/) c
 
 A DHT22 Temperature and Humidity sensor connected to a Sonoff TH10 will send in [`TelePeriod`](commands#teleperiod) set intervals the following information to the MQTT broker:
 ```
-tele/sonoff/SENSOR = {"Time":"2017-02-12T16:11:12", "DHT22":{"Temperature":23.9, "Humidity":34.1}}
+tele/tasmota/SENSOR = {"Time":"2017-02-12T16:11:12", "DHT22":{"Temperature":23.9, "Humidity":34.1}}
 ```
 To make the information visible in HA add the following lines to the configuration file.
 ```yaml
@@ -223,27 +223,27 @@ To make the information visible in HA add the following lines to the configurati
 sensor:
   - platform: mqtt
     name: "Tele Temperature"
-    state_topic: "tele/sonoff/SENSOR"
+    state_topic: "tele/tasmota/SENSOR"
     value_template: "{{ value_json['DHT22'].Temperature }}"
     unit_of_measurement: "°C"
-    availability_topic: "tele/sonoff/LWT"
+    availability_topic: "tele/tasmota/LWT"
     payload_available: "Online"
     payload_not_available: "Offline"
   - platform: mqtt
     name: "Tele Humidity"
-    state_topic: "tele/sonoff/SENSOR"
+    state_topic: "tele/tasmota/SENSOR"
     value_template: "{{ value_json['DHT22'].Humidity }}"
     unit_of_measurement: "%"
-    availability_topic: "tele/sonoff/LWT"
+    availability_topic: "tele/tasmota/LWT"
     payload_available: "Online"
     payload_not_available: "Offline"
 ```
 
 #### Manual updates
 
-Another means of sensor information retrieval from Tasmota is using the status command ``Status 10`` or ``cmnd/sonoff/status 10``. This would result in a message like:
+Another means of sensor information retrieval from Tasmota is using the status command ``Status 10`` or ``cmnd/tasmota/status 10``. This would result in a message like:
 ```
-stat/sonoff/STATUS10 {"StatusSNS":{"Time":"2017-02-11T18:06:05", "DHT22":{"Temperature":"21.8", "Humidity":"48.0"}}}
+stat/tasmota/STATUS10 {"StatusSNS":{"Time":"2017-02-11T18:06:05", "DHT22":{"Temperature":"21.8", "Humidity":"48.0"}}}
 ```
 The HA configuration would then look like this:
 ```yaml
@@ -251,16 +251,16 @@ The HA configuration would then look like this:
 sensor:
   - platform: mqtt
     name: "Stat Temperature"
-    state_topic: "stat/sonoff/STATUS10"
+    state_topic: "stat/tasmota/STATUS10"
     value_template: "{{ value_json.StatusSNS.DHT22.Temperature }}"
     unit_of_measurement: "°C"
   - platform: mqtt
     name: "Stat Humidity"
-    state_topic: "stat/sonoff/STATUS10"
+    state_topic: "stat/tasmota/STATUS10"
     value_template: "{{ value_json.StatusSNS.DHT22.Humidity }}"
     unit_of_measurement: "%"
 ```
-The Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/sonoff/status' -m '10'``
+The Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/tasmota/status' -m '10'``
 
 ### HTU and BMP I2C sensors
 

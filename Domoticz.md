@@ -40,9 +40,9 @@ Sonoff provides different ways to configure Domoticz parameters. Choose the meth
     2. Set ```Out topic``` to ```domoticz/out``` as hardcoded in Domoticz
     3. Configure ```Idx 1``` to the value read in step 2.i
 - Use MQTT and execute commands (if necessary, replace ```sonoff``` with unique topic you configured in Initital Configuration, see point 5 [there](Initital-Configuration)):
-    1. ```cmnd/sonoff/DomoticzInTopic``` with payload ```domoticz/in``` as hardcoded in Domoticz
-    2. ```cmnd/sonoff/DomoticzOutTopic``` with payload ```domoticz/out``` as hardcoded in Domoticz
-    3. ```cmnd/sonoff/DomoticzIdx1``` with payload value read in step 2.i
+    1. ```cmnd/tasmota/DomoticzInTopic``` with payload ```domoticz/in``` as hardcoded in Domoticz
+    2. ```cmnd/tasmota/DomoticzOutTopic``` with payload ```domoticz/out``` as hardcoded in Domoticz
+    3. ```cmnd/tasmota/DomoticzIdx1``` with payload value read in step 2.i
 - Use the serial interface and execute commands:
     1. ```DomoticzInTopic``` with ```domoticz/in``` as hardcoded in Domoticz
     2. ```DomoticzOutTopic``` with ```domoticz/out``` as hardcoded in Domoticz

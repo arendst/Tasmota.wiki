@@ -13,7 +13,7 @@ There are two culprits of this:
 
 After soldering out (removing) R2, the module ran smoothly and flashing Tasmota firmware was easy:
 
-` esptool.py --port /dev/ttyUSB0 write_flash -fs 1MB -fm dout 0x0 sonoff.bin
+` esptool.py --port /dev/ttyUSB0 write_flash -fs 1MB -fm dout 0x0 tasmota.bin
 `
 
 Connect DS18B20 to the GPIO2 (see diagram below - **soldering not necessary**, it is possible to put the wires and the resistor directly in to the female part of the connector together with ESP 01S module pins)
@@ -25,7 +25,7 @@ After flashing, set up Tasmota (see images below):
 
 Retrieving the temperature via HTTP 
 
-`http://sonoff-ip/cm?user=<USER>&password=<PASS>&cmnd=status%2010`
+`http://tasmota-ip/cm?user=<USER>&password=<PASS>&cmnd=status%2010`
 
 The temperature information will put published by MQTT to the
 tele/<SONOFFDEVICE>/SENSOR in the format of:

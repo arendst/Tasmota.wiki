@@ -57,7 +57,7 @@ end quote
 
 if you care led 2 is blue and led 1 is red 
 
-I flashed the standard sonoff.bin  file to it with out any problems with both the esptools and with arduino 
+I flashed the standard tasmota.bin  file to it with out any problems with both the esptools and with arduino 
 the one benefit to using arduino is that I was able to configure my wifi in advance
 
 I hope to update this and clean it up but I thought I should get it up here as I found nothing about this plug before I forget to post and I can't remember any details.

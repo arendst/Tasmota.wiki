@@ -136,8 +136,8 @@ See [development build changelog](https://github.com/arendst/Tasmota/blob/develo
  * Add Http#Initialized rule trigger
  * Add System#Save rule trigger executed just before a planned restart
  * Add support for single JSON value pair allowing for trigger such as SSerialReceived#Data=on
- * Add define USE_COUNTER to reduce program size in sonoff-basic.bin and sonoff-minimal.bin
- * Add define USE_DHT to reduce program size in sonoff-basic.bin
+ * Add define USE_COUNTER to reduce program size in tasmota-basic.bin and tasmota-minimal.bin
+ * Add define USE_DHT to reduce program size in tasmota-basic.bin
  * Add defines USE_EMULATION_WEMO and USE_EMULATION_HUE to control emulation features
  * Add Toggle functionality to button double press when more devices are detected
  * Add device OverTemp (>73 Celsius) detection to Energy Monitoring devices with temperature sensor
@@ -321,10 +321,10 @@ To keep Tasmota this small I had to reduce redundancy as much as possible. I als
 
 This worked kind of fine until version 2.4.0 of the [ESP8266/Arduino board manager](https://github.com/esp8266/Arduino) came along. This version needs an extra 22k for it's libraries and functionality. To provide easy OTA updates I had to tweak Tasmota even further to the point that major features like Emulation almost had to be disabled by default.
 
-Luckily the ESP8266/Arduino board manager software adjusts it's free flash space based on the current program space. This means that a small program has more OTA flash space to use than a large program. I used this feature by providing the sonoff-minimal.bin firmware image containing only MQTT and a webserver which allows for larger Tasmota images by using a two step OTA approach.
+Luckily the ESP8266/Arduino board manager software adjusts it's free flash space based on the current program space. This means that a small program has more OTA flash space to use than a large program. I used this feature by providing the tasmota-minimal.bin firmware image containing only MQTT and a webserver which allows for larger Tasmota images by using a two step OTA approach.
 
-- First OTA upload the _sonoff-minimal.bin_ image in the small free space area
-- Then OTA upload the final _sonoff.bin_ image in the larger free space area
+- First OTA upload the _tasmota-minimal.bin_ image in the small free space area
+- Then OTA upload the final _tasmota.bin_ image in the larger free space area
 
 This process is now automated if used with an external OTA server.
 

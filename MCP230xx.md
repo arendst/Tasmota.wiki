@@ -53,7 +53,7 @@ One that is complete you may want to confirm that the Tasmota firmware is findin
 `I2Cscan`
 
 You should see a response giving you an address within the range of the MCP23008/MCP23017 chip (0x20 through 0x27) which may look as follows  
-`MQT: stat/sonoff/RESULT = {"I2CScan":"Device(s) found at 0x20"}`
+`MQT: stat/tasmota/RESULT = {"I2CScan":"Device(s) found at 0x20"}`
 
 If the extender is not detected, check your wiring and pin configuration.
 
@@ -76,12 +76,12 @@ Sensor29<a id="Sensor29"></a>|MCP23008 / MCP23017 I<sup>2</sup>C GPIO Expander c
 
 Examples:  
 `Sensor29 Reset1`  
-`MQT: stat/sonoff/RESULT = {"Sensor29_D99":{"MODE":1,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":""}}`  
+`MQT: stat/tasmota/RESULT = {"Sensor29_D99":{"MODE":1,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":""}}`  
 Pin and State is reported as 99 because it is set across all pins.  
 Mode should correspond with the reset pinmode option used.  
 
 `Sensor29 0,?`  
-`MQT: stat/sonoff/RESULT = {"Sensor29_D0":{"MODE":1,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":"ON"}}`  
+`MQT: stat/tasmota/RESULT = {"Sensor29_D0":{"MODE":1,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":"ON"}}`  
 Confirming that the pin is in pinmode 1 and that the pull-up resistor is not enabled.  
 INT_MODE indicates the interrupt mode for pins which are interrupt enabled (pinmode 2 through 4) - In the example above it is disabled for pin mode 1 (INPUT without INTERRUPT)  
 The current STATE of the pin as ON or OFF is reported as at the time the command is issued is also reported.  
@@ -105,7 +105,7 @@ Pull-up resistor support is valid for all modes from 1 through 4
 
 Default telemetry logging will occur for all pins as per the configured logging interval of the ESP8266 as configured in the Tasmota firmware options. The telemetry logging will push out to log and MQTT a JSON as follows:
 ```
-tele/sonoff/SENSOR = {"Time":"2018-08-18T16:13:47","MCP230XX": "D0":0,"D1":0,"D2":1,"D3":0,"D4":0,"D5":0,"D6":0,"D7":1}}
+tele/tasmota/SENSOR = {"Time":"2018-08-18T16:13:47","MCP230XX": "D0":0,"D1":0,"D2":1,"D3":0,"D4":0,"D5":0,"D6":0,"D7":1}}
 ```
 
 Again, this will depend on whether an MCP23008 or MCP23017 is used insofar that the number of pins/bits reported will be 8 (0 to 7) or 16 (0 to 15) respectively.
@@ -116,11 +116,11 @@ Interrupts will report for individual pins as and when the conditions which were
 
 Interrupt message on HIGH for input pin 0
 ```
-MQT: stat/sonoff/RESULT = {"Time":"2018-08-19T16:04:50","MCP230XX_INT":{"D0":1,"MS":301}}
+MQT: stat/tasmota/RESULT = {"Time":"2018-08-19T16:04:50","MCP230XX_INT":{"D0":1,"MS":301}}
 ```
 Interrupt message on LOW for input pin 1
 ```
-MQT: stat/sonoff/RESULT = {"Time":"2018-08-19T16:04:50","MCP230XX_INT":{"D1":0,"MS":519}}
+MQT: stat/tasmota/RESULT = {"Time":"2018-08-19T16:04:50","MCP230XX_INT":{"D1":0,"MS":519}}
 ```
 
 The state of the pin captured during the interrupt is reported as Dx=y where x is the pin number and y is the state of the pin. In addition the number of milliseconds since the last interrupt occurred for the particular pin is also reported as MS=xx where xx is the number of milliseconds recorded.
@@ -134,16 +134,16 @@ Where xx = the pin number from 0 through 7 (MCP23008) or 0 through 15 (MCP23017)
 The complete output for an interrupt enabled pin would look like this:
 
 ```
-MQT: stat/sonoff/RESULT = {"Time":"2018-08-19T16:08:28","MCP230XX_INT":{"D0":0,"MS":217353}}
+MQT: stat/tasmota/RESULT = {"Time":"2018-08-19T16:08:28","MCP230XX_INT":{"D0":0,"MS":217353}}
 SRC: Rule
 RSL: Group 0, Index 1, Command EVENT, Data MCPINT_D0=0
-MQT: stat/sonoff/RESULT = {"Event":"Done"}
+MQT: stat/tasmota/RESULT = {"Event":"Done"}
 ```
 ```
-MQT: stat/sonoff/RESULT = {"Time":"2018-08-19T16:08:46","MCP230XX_INT":{"D0":1,"MS":18101}}
+MQT: stat/tasmota/RESULT = {"Time":"2018-08-19T16:08:46","MCP230XX_INT":{"D0":1,"MS":18101}}
 SRC: Rule
 RSL: Group 0, Index 1, Command EVENT, Data MCPINT_D0=1
-MQT: stat/sonoff/RESULT = {"Event":"Done"}
+MQT: stat/tasmota/RESULT = {"Event":"Done"}
 ```
 
 The latter makes it possible to integrate interrupt responses with rules for example:
@@ -188,7 +188,7 @@ If you want to reduce the number of interrupt polls per second you may use the I
 
 Will give you the current setting via JSON response as follows:
 
-`MQT: stat/sonoff/RESULT = {"MCP230xx_INTPRI":{"D_99":0}}`
+`MQT: stat/tasmota/RESULT = {"MCP230xx_INTPRI":{"D_99":0}}`
 
 To change the value you may use command as follows:
 
@@ -288,7 +288,7 @@ sensor29 0,6,1  // Configure pin 0 as INVERTED OUTPUT and default to OFF on rese
 
 Confirmation will be sent using MQT, for example:
 ```
-MQT: stat/sonoff/RESULT = {"Sensor29_D2":{"MODE":5,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":"OFF"}}
+MQT: stat/tasmota/RESULT = {"Sensor29_D2":{"MODE":5,"PULL_UP":"OFF","INT_MODE":"DISABLED","STATE":"OFF"}}
 ```
 
 The only difference between pinmode 5 and pinmode 6 is that pinmode 5 will result in normal output state, i.e. pin will be LOW when OFF whereas pinmode 6 will cause the pin to be HIGH when OFF. This is useful when using relays which have inverted inputs.
@@ -304,9 +304,9 @@ sensor29 0,T    // Toggle the current state of pin from ON to OFF, or OFF to ON
 
 Telemetry response will be provided accordingly, for example:
 ```
-MQT: stat/sonoff/RESULT = {"S29cmnd_D0":{"COMMAND":"ON","STATE":"ON"}}
-MQT: stat/sonoff/RESULT = {"S29cmnd_D0":{"COMMAND":"OFF","STATE":"OFF"}}
-MQT: stat/sonoff/RESULT = {"S29cmnd_D0":{"COMMAND":"TOGGLE","STATE":"ON"}}
+MQT: stat/tasmota/RESULT = {"S29cmnd_D0":{"COMMAND":"ON","STATE":"ON"}}
+MQT: stat/tasmota/RESULT = {"S29cmnd_D0":{"COMMAND":"OFF","STATE":"OFF"}}
+MQT: stat/tasmota/RESULT = {"S29cmnd_D0":{"COMMAND":"TOGGLE","STATE":"ON"}}
 ```
 
 `COMMAND = Command which was sent`
@@ -316,8 +316,8 @@ MQT: stat/sonoff/RESULT = {"S29cmnd_D0":{"COMMAND":"TOGGLE","STATE":"ON"}}
 Telemetry data is provided for pins which are enabled for output. For example, if pin 0 was enabled for OUTPUT the following additional telemetry message will be sent by MQTT at the same time as the normal telemetry interval occurs which reports the current states of pins.
 
 ```
-MQT: tele/sonoff/SENSOR = {"Time":"2018-08-18T16:41:20","MCP230XX":{"D0":0,"D1":0,"D2":1,"D3":0,"D4":0,"D5":0,"D6":0,"D7":0}}
-MQT: tele/sonoff/SENSOR = {"Time":"2018-08-18T16:41:20","MCP230_OUT": {"OUT_D4":"OFF","END":1}}
+MQT: tele/tasmota/SENSOR = {"Time":"2018-08-18T16:41:20","MCP230XX":{"D0":0,"D1":0,"D2":1,"D3":0,"D4":0,"D5":0,"D6":0,"D7":0}}
+MQT: tele/tasmota/SENSOR = {"Time":"2018-08-18T16:41:20","MCP230_OUT": {"OUT_D4":"OFF","END":1}}
 ```
 
 Note the MCP230XX telemetry which provides the current logic state of all the pins and then the second MQT telemetry as MCP230_OUT which indicates the current state of pins configured for OUTPUT - In this case pin 4 or D4

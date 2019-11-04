@@ -1,6 +1,7 @@
 Easily upgrade Tasmota to a newer version or different build while keeping all your settings.
 
-The first rule of upgrading: _**If it ain't broke, don't fix it!**_ In other words, ensure that there is a good reason to mess with a working installation (e.g., a need to use a new feature or address a found problem fixed in a more current version).
+_**The first rule of upgrading: If it ain't broke, don't fix it!**_    
+In other words, ensure that there is a good reason to mess with a working installation (e.g., a need to use a new feature or address a found problem fixed in a more current version).
 
 Any time you upgrade it is highly recommended that you [back up your device settings](#device-settings). This is found in the web UI under the `Configuration` menu.
 
@@ -30,7 +31,7 @@ If you want to upgrade to the latest release version click the first **Start Upg
 
   ![image](https://user-images.githubusercontent.com/5904370/55827075-ac983400-5b09-11e9-83d7-e6d576676db6.png) 
 
-During this process Tasmota will download the new firmware from the url and install it. It might need to download **`sonoff-minimal.bin`** first but all that happens automatically. All you have to do is **wait 2 to 5 minutes**. 
+During this process Tasmota will download the new firmware from the url and install it. It might need to download **`tasmota-minimal.bin`** first but all that happens automatically. All you have to do is **wait 2 to 5 minutes**. 
 
 After the upgrade is completed you can reconnect back to the Web UI and check the firmware version on the bottom of the page.
 
@@ -38,20 +39,20 @@ After the upgrade is completed you can reconnect back to the Web UI and check th
 If you wish to switch to a different [build](Builds) you have to change OtaUrl to the desired binary from our [OTA Server](http://thehackbox.org/tasmota/).
 
 It is possible to create your own simple http OTA server (https is not supported) using Python and perform upgrades from there. 
-Install Python and from the folder where the binary (make sure `sonoff-minimal.bin` is located there too) is located run :
+Install Python and from the folder where the binary resides (make sure `tasmota-minimal.bin` is located there too) run:
 ```
 python -m http.server 8000
 ```
 Change your OtaUrl to http://ipoftheserver:8000/yourbinary.bin and start the upgrade process.
 
 ## Upgrade by file upload
-This process requires you to have a minimal build ([`sonoff-minimal.bin`](http://thehackbox.org/tasmota/sonoff-minimal.bin)) of the firmware since the upload process needs the space in flash memory to upload the new binary. 
+This process requires you to have a minimal build ([`tasmota-minimal.bin`](http://thehackbox.org/tasmota/release/tasmota-minimal.bin)) of the firmware since the upload process needs the space in flash memory to upload the new binary. 
 
 When you try to immediately upgrade to a new binary without using minimal firmware you will be greeted with this error.
 
 ![Upload error](https://user-images.githubusercontent.com/5904370/55827974-b327ab00-5b0b-11e9-968b-a654c4241ee9.png)
 
-Browse to the minimal binary with **Choose File**. The chosen filename should be visible. *In our example we use **`sonoff-minimal.bin`***
+Browse to the minimal binary with **Choose File**. The chosen filename should be visible. *In our example we use **`tasmota-minimal.bin`***
 
 ![minimal upgrade](https://user-images.githubusercontent.com/5904370/55828203-29c4a880-5b0c-11e9-8315-dff8a3aa9134.png)
 
@@ -59,7 +60,7 @@ Wait until the device restarts. Web UI will display this warning message on top.
 
 ![minimal message](https://user-images.githubusercontent.com/5904370/55828993-e834fd00-5b0d-11e9-9221-b106f622c9fb.png)
 
-Go to **Firmware Upgrade** again. This time browse to the binary you want to upgrade to with **Choose File** and click **Start upgrade**. *In our example we use **`sonoff-sensors.bin`*** 
+Go to **Firmware Upgrade** again. This time browse to the binary you want to upgrade to with **Choose File** and click **Start upgrade**. *In our example we use **`tasmota-sensors.bin`*** 
 
 ![image](https://user-images.githubusercontent.com/5904370/55827836-68a62e80-5b0b-11e9-830b-9240d83ba11e.png)
 
@@ -69,7 +70,7 @@ Your device can be upgraded using [commands](Commands) via MQTT, web requests or
 
 [OtaUrl](Commands#OtaUrl) is used to set your OTA address. 
 ```lua
-otaurl http://thehackbox.org/tasmota/sonoff-sensors.bin
+otaurl http://thehackbox.org/tasmota/tasmota-sensors.bin
 ```
 *In this example we chose a development branch version with additional sensors support*
 
