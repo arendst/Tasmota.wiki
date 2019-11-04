@@ -1,4 +1,4 @@
-<img align=right src=https://user-images.githubusercontent.com/5904370/68094662-211a3200-fea3-11e9-8ec8-e073fcc1acce.png>
+<img align=right src=https://user-images.githubusercontent.com/5904370/68094662-211a3200-fea3-11e9-8ec8-e073fcc1acce.png width=250>
 
 Sonoff-T1 seems to be an evolution of Sonoff Touch and exists in one, two or three button variations and contains a 433MHz receiver.
 
