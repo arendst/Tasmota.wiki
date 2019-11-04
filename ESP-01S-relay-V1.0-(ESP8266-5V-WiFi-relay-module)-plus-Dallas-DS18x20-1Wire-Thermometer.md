@@ -37,9 +37,3 @@ Display current interval: TelePeriod
 Set interval: TelePeriod <seconds>
 You can change PulseTime by typing `PulseTime 30` in the Console at the Tasmota Webinterface.
 
-[Original manual](http://himalayansolution.com/storage/downloads/NomDs7GLRitLwuwktZp273kYf8N33o9gTRKntDAX.pdf)
-
-![](https://lh6.googleusercontent.com/Bandy8pLHqZ3uad9rNleJ4LlEuNI7S2uycsVtV6xd6O0Zws2_hmcKfJ8WI0_-J4QUI10Fc5ORnfW5TNZdvKA1Jzh-5G8mfNOj2gJVtVx)
-![](https://lh5.googleusercontent.com/6BwINP-ki2jy0RagQ0ZiGOGERAHIFst8XOy0-C2WYC87O7yNDO2YrkXXKqort5GnDE-Ch2cUOBKEI8frYhrdoM5TQTaZDkqgUDndpZhY)
-![](https://lh4.googleusercontent.com/vBrPr5BcRLGFit5QSVlVeZThjdbUFzUV1epLHtbarLjruP00HOEp7xYIM8EoyDya4xdFRPzatWL1LSr4IGnGSxJsurZnpJIzlvl1BL-Y)
-![](https://lh5.googleusercontent.com/JFSkBO2eHuQFit-uVlvuY5Taxj_eXb3o-Kr-BoeWzbxhWak6PzvlPsXnRaspNjrBqwxxfU8mKUuWcadvGWkBJhgNIJL8Y-RtR9iMidk8)
