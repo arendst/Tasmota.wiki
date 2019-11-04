@@ -29,7 +29,7 @@ More about [general configuration](Sensor-Configuration).
 - **HTU21** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711** - Load Cell sensor (single wire)
 - **INA219** - High-Side DC Current and Voltage sensor (I<sup>2</sup>C)
-- [**IR Remote Control**](https://github.com/altelch/SonoffIR) - DIY IR transmitter
+- [**IR Remote**](IR-Remote) - IR transmitter and receiver
 - **K30, K70, S8** - CO<sub>2</sub> sensor (I<sup>2</sup>C) - 
 - [**LM75AD**](LM75AD) -  Temperature Sensor (I<sup>2</sup>C)
 - **MAX31855** - Thermocouple Sensor (SPI)

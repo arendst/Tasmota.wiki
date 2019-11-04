@@ -1,0 +1,65 @@
+IR Remote driver enables sending IR codes through an IR transmitter and receiving them through an IR receiver via [IRremoteESP8266 library](https://github.com/crankyoldgit/IRremoteESP8266).
+
+A [specialized version of Tasmota](Tasmota-IR) can be compiled which supports almost all of the IR protocols available in the [`IRremoteESP8266` library](https://github.com/crankyoldgit/IRremoteESP8266).
+
+
+# IR Transmitter
+## Configuration
+The prebuilt transmitter modules have a weak IR LED, effective transmit distance is really short. If you need range, either look for a breakout board with a TSAL6x00 LED or build your own.
+
+## Wiring
+| IR   | ESP266 |
+|---|---|
+|S   |GPIOx   |
+|+   | 5v  |
+|-  |GND    |
+
+## Tasmota
+In the _Configuration -> Configure Module_ page assign:
+- GPIOx to `IRsend (8)`   
+
+See [IR commands](Commands#ir-remote) for use. 
+
+# IR Receiver
+<img src="https://user-images.githubusercontent.com/5904370/68152195-7443c180-ff43-11e9-95dc-0268d5e5dd3c.png" align=right></img>
+
+IR Receiver is used to capture IR codes. Those codes can be sent using [`IRSend`](commands#irsend) or used as a [rule](Rules) trigger.   
+
+> Example uses the widely available [KY-022](https://arduinomodules.info/ky-022-infrared-receiver-module/) breakout board.
+
+## Wiring
+| KY-022   | ESP266 |
+|---|---|
+|S   |GPIOx   |
+|+   | 5v  |
+|-  |GND    |
+
+## Tasmota
+In the _Configuration -> Configure Module_ page assign:
+- GPIOx to `IRrecv (51)`   
+
+On a captured code IR receiver sends a `tele/%topic%/RESULT` JSON reponse:
+
+```json
+{
+  "Time": "2019-01-01T00:00:00",
+  "IrReceived": {
+    "Protocol": "NEC",
+    "Bits": 32,
+    "Data": "0x00FF00FF"
+  }
+}
+
+```
+### Further Reading
+This covers only the basic IR protocols. Read [Complete IR Remote Protocols](Tasmota-IR) for more advanced applications.
+
+[IR Send RAW configuration and use](IRSend-RAW-Encoding)
+
+User maintained [codes database for IR](Codes-for-IR-Remotes-(for-YTF-IR-Bridge))
+
+[Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information. 
+
+### Other Projects
+- [IR Blaster with Tasmota](http://www.asknoone.com/ir-blaster-with-tasmota/)
+- [Sonoff Basic IR "hat"](https://github.com/altelch/SonoffIR)
