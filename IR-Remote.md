@@ -20,7 +20,7 @@ In the _Configuration -> Configure Module_ page assign:
 See [IR commands](Commands#ir-remote) for use. 
 
 # IR Receiver
-<img src="https://user-images.githubusercontent.com/5904370/68152195-7443c180-ff43-11e9-95dc-0268d5e5dd3c.png" align=right></img>
+<img src="https://user-images.githubusercontent.com/5904370/68152195-7443c180-ff43-11e9-95dc-0268d5e5dd3c.png" align=right width=170></img>
 
 IR Receiver is used to capture IR codes. Those codes can be sent using [`IRSend`](commands#irsend) or used as a [rule](Rules) trigger.   
 
