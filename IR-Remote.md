@@ -5,7 +5,8 @@ A [specialized version of Tasmota](Tasmota-IR) can be compiled which supports al
 
 # IR Transmitter
 ## Configuration
-The prebuilt transmitter modules have a weak IR LED, effective transmit distance is really short. If you need range, either look for a breakout board with a TSAL6x00 LED or build your own.
+The prebuilt transmitter modules have a weak IR LED, effective transmit distance is really short. If you need range, either look for a breakout board with a TSAL6x00 LED or build your own. 
+> YT-IRTM transmitter/receiver board is serial only and does not work with this driver (its also limited only to NEC IR protocol).
 
 ## Wiring
 | IR   | ESP266 |
