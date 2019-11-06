@@ -17,7 +17,7 @@
 - [**DS3231**](DS3231) Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver)  Bluetooth iBeacon reader (Serial)
 - **HR-E**  Water Meter Encoder interface (Serial)
-- [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
+- [**HC-SR04 (SR04+, SR04T)**](HC-SR04) Ultrasonic Sensor
 - [**HC-SR501**](PIR-Motion-Sensors#HC-SR501) PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="250" align="right" />
 - **HTU21**  Temperature and Humidity sensor (I<sup>2</sup>C)
 - **HX711**  Load Cell sensor (GPIO)

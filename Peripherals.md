@@ -24,7 +24,7 @@ More about [general configuration](Sensor-Configuration).
 - [**DS3231**](DS3231) - Real-Time-Clock (I<sup>2</sup>C)
 - [**HM16/HM17**](iBeacon-driver) -  Bluetooth iBeacon reader (serial)
 - **HR-E** - Water Meter Encoder interface (serial)
-- [**HC-SR04 (SR04+, SR04T)**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) - Ultrasonic Sensor
+- [**HC-SR04 (HC-SR04P, JSN-SR04T)**](HC-SR04) - Ultrasonic Sensor
 - [**HC-SR501**](PIR-Motion-Sensors#HC-SR501) - PIR Motion Sensor<img src="https://user-images.githubusercontent.com/5904370/53279530-8c571600-3711-11e9-85c0-27d35be2df48.png" width="200" align="right" />
 - **Honeywell HIH** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - **Honeywell HPMA115S0** - Particulate Matter Sensor (serial)
