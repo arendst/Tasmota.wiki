@@ -1,39 +1,12 @@
-# Zigbee Commands
-
 > **:warning: page under construction :warning:**  
 
+## Operation
+Refer to the [Zigbee Commands](Commands#zigbee)  
 
-Here are the additional commands available when Zigbee is activated. Note: Zigbee will automatically boot the CC2530 device, configure it and wait for Zigbee messages.
-
-
-|Command|Paramaters|
-|---|---|
-|ZigbeePermitJoin|Enables or disables pairing of new devices, see below.<BR><BR>`ZigbeePermitjoin 1` enables pairing for 60 seconds<BR>`ZigbeePermitJoin 99` enables pairing until next boot<BR>`ZigbeePermitJoin 0` disables pairing|
-|ZigbeeReset|Does a factory reset and reconfiguration of the CC2530. Warning: you will need to re-pair all Zigbee devices<BR><BR>Ex: `ZigbeeReset 1`|
-|ZigbeeStatus|Shows data collected from connected Zigbee devices, see examples below.<BR><BR>`ZigbeeStatus` shows the list of all Zigbee devices seen on the network until last boot, with their short address and friendly name.<BR>`ZigbeeStatus 1` adds Manufacturer ID and Model ID of each devices<BR>`ZigbeeStatus 2` adds list of endpoints of each device and the clusterIds supported in each endpoint.|
-|ZigbeeZCLSend|Send a raw ZCL message to a Zigbee device. This is a low-level command, and requires to manually build the ZCL parameters. Most common usage will be provided as high-level functions.|
+Note: Zigbee will automatically boot the CC2530 device, configure it and wait for Zigbee messages.  
 
 ### Z2T Status
-You can inspect the log output to determine whether Z2T started correctly. Z2T sends several `ZigbeeStatus` messages to inform the MQTT host about initialization:  
-Ex: ```{"ZigbeeStatus":{"Status":1,"Message":"CC2530 booted","RestartReason":"Watchdog","MajorRel":2,"MinorRel":6}}```
-- `Status` contains a numeric code about the status message
-  - `0`: initialization complete, **Z2T is running normally**
-  - `1`: booting
-  - `2`: resetting CC2530 configuration
-  - `3`: starting Zigbee coordinator
-  - `20`: disabling Permit Join
-  - `21`: allowing Permit Join for 60 seconds
-  - `22`: allowing Permit Join until next boot
-  - `30`: Zigbee device connects or reconnects
-  - `31`: Received Node Descriptor information for a Zigbee device
-  - `32`: Received the list of active endpoints for a Zigbee device
-  - `33`: Received the simple Descriptor with active ZCL clusters for a Zigbee device
-  - `50`: reporting CC2530 firmware version
-  - `51`: reporting CC2530 device information and associated devices
-  - `98`: error, unsupported CC2530 firmware
-  - `99`: general error, **Z2T was unable to start**
-- `Message` (optional) a human-readable message
-- other fields depending on the message (Status=50 or Status=51)
+You can inspect the log output to determine whether Z2T started correctly. Z2T sends several [`ZigbeeStatus`](Commands#zigbee) messages to inform the MQTT host about initialization.  
 
 ### Permit Join
 By default, and for security reasons, the Zigbee coordinator does not automatically accept new devices. To pair new devices, use one of the following commands:  
