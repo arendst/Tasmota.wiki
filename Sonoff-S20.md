@@ -24,8 +24,8 @@ Connect the jumper wires.
 
 From top to bottom (see image below):
 - Vcc (3,3V)
-- TXD
 - RXD
+- TXD
 - GND
 
 ![S20 Board](https://raw.githubusercontent.com/reloxx13/reloxx13.github.io/master/media/tasmota-wiki-beginner-guide/20160722_195356x-624x415.jpg)
