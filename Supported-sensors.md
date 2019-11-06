@@ -3,7 +3,7 @@
 - **ADS1x15**  A/D Converter (I<sup>2</sup>C)
 - [**AM312**](PIR-Motion-Sensors#AM312) PIR Motion Sensor
 - [**APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
-- [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) CO<sub>2</sub> Meter Datalogger
+- [**AZ-7798**](AZ 7798) CO<sub>2</sub> Meter Datalogger
 - [**BH1750**](BH1750) Luminosity Sensor
 - [**BME280 (BMP085, BMP180, BMP280, BME280)**](BME280) Temperature, Humidity and Pressure Sensor
    - [Sonoff Basic Wiring](Sonoff-Basic-and-BME280)

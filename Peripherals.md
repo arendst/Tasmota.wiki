@@ -10,7 +10,7 @@ More about [general configuration](Sensor-Configuration).
 - [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor (single wire)
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor (single wire)<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
-- [**AZ-7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) - CO<sub>2</sub> Meter Datalogger
+- [**AZ 7798**](AZ-7798) - CO<sub>2</sub> Meter Datalogger
 - [**BH1750**](BH1750) - Luminosity Sensor
 - [**BMP280 (BMP085, BMP180)**](BME280) - Pressure Sensor
 - [**BME280**](BME280) - Temperature, Humidity and Pressure Sensor
