@@ -328,7 +328,7 @@ ZIG: zigbee device ready, listening...
 ```
 
 # Using Zigbee to Tasmota
-Read more on [Zigbee to Tasmota commands and zigbee device configuration](Zigbee-Commands).
+Read more on [Zigbee to Tasmota commands and Zigbee device configuration](Zigbee-Operation).
 
 ## Why another Zigbee project?  
 There are several excellent open-source Zigbee to MQTT solutions like the widely used [Zigbee2mqtt](https://www.zigbee2mqtt.io/) or [Aqara Hub](https://github.com/Frans-Willem/AqaraHub). Zigbee2mqtt is a comprehensive solution but requires at least a Raspberry Pi to run it. Z2T is a lightweight solution running on an ESP82xx Wi-Fi chip. Hence it is easier to deploy in your living room or around your home.
