@@ -49,7 +49,7 @@ D7|13|HIGH, go LOW if resistance to ground < infinite
 D8|15|LOW
 
 ## Log Output Explanation
-_(logging level `5`)_  
+_(logging level `4`)_  
 
 When MQTT connects at 13:08:38, this sets the system to READY.  
 ```
