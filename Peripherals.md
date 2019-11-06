@@ -56,7 +56,7 @@ More about [general configuration](Sensor-Configuration).
 - **SCD30** - CO<sub>2</sub> sensor (I<sup>2</sup>C)
 - **SDM120** - Modbus Energy Meter (serial)
 - **SDM630** - Modbus Energy Meter (serial)
-- [**SDS011 (SDS021)**](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) - Laser Dust Sensor
+- [**SDS011 (SDS021)**](SDS011) - Laser Dust Sensor
 - **SGP30** - Gas and Air Quality sensor (I<sup>2</sup>C)
 - **SHT1x** - Temperature and Humidity sensor (I<sup>2</sup>C)
 - [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) - Humidity & Temperature Sensor
