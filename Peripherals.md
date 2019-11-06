@@ -4,6 +4,7 @@ You can connect peripherals (sensors, displays, switches, LED lights, ...) to av
 More about [general configuration](Sensor-Configuration).
 
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
+- [**A4988**](A4988-Stepper-Motor-Controller) - Stepper Motor Controller 
 - [**ADC**](ADC) - Analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
 - [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor (single wire)
@@ -63,7 +64,6 @@ More about [general configuration](Sensor-Configuration).
 - [**Smart Meter Interface**](smart-meter-interface) - (serial)
 - **SolaX X1** - SolaX X1 inverter (serial)
 - **SPS30** - Particulate Matter (PM) - sensor (I<sup>2</sup>C)
-- [**A4988 Stepper Motor Controller**](A4988-Stepper-Motor-Controller) -  
 - **TM1638** - 8 Switch, LED and 7 Segment Unit sensor (single wire)
 - [**TSL2561**](TSL2561) - Luminosity Sensor (I<sup>2</sup>C)
 - **TX20** - La Crosse Wind (Anemometer) - sensor (single wire)
