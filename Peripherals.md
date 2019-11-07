@@ -72,7 +72,7 @@ More about [general configuration](Sensor-Configuration).
 - **VL53L0x** - Time of flight sensor (I<sup>2</sup>C)
 - [**WS2812B**](WS2812B-RGB-Shield) - Wemos RGB LED Shield
 - [**WS2812B/WS2813B**](WS2812B-and-WS2813) - LED Strip
-- **Xadow, Grove** - Multi-channel Gas sensor (I<sup>2</sup>C)
+- **Xadow (Grove) Mutichannel Gas Sensor** - gas sensor (I<sup>2</sup>C)
 
 [Google Sheet list of supported peripherals](https://docs.google.com/spreadsheets/d/1VaZrCUjNosUQGYBX0pTVoY_rkSzEIcTP8K3052smOB4/edit?usp=sharing)
 
