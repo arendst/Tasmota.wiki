@@ -55,6 +55,8 @@ Automatic configuration:
 | Field | Value | Function |
 |---|---|---|
 |Module type|37 Arilux LC01|Module type|
+|Module type|37 Arilux LC01|Module type|
+
 
 Manual configuration:
 | Field | Value | Function |
