@@ -32,15 +32,16 @@ See [MQTT](MQTT) wiki to find out more.
 
 ### Sending commands with web requests
 
-Commands can be executed via web (HTTP) requests, for example:
-
+Commands can be executed via web (HTTP) requests, for example:  
 ```
 http://<ip>/cm?cmnd=Power%20TOGGLE
 http://<ip>/cm?cmnd=Power%20On
 http://<ip>/cm?cmnd=Power%20off
 http://<ip>/cm?user=admin&password=joker&cmnd=Power%20Toggle
 ```
-If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so: 
+Any spaces or special characters (e.g., `;`) must be replaced with their respective ASCII hex codes.  
+
+If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so:  
 ```
 http://<ip>/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
