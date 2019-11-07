@@ -63,3 +63,12 @@ ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":1} }
 ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":false} }
 ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":"Toggle"} }
 ```
+
+**Philips Hue buld**
+
+```
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Power":"Off"} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":128} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":254} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":0} }
+```
