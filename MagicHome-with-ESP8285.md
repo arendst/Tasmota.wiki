@@ -13,6 +13,21 @@ Looking closely you can see it's an ESP8285, on the main board, it has the part 
 <img width="40%" src="https://user-images.githubusercontent.com/816454/43895058-6fcb4e10-9c17-11e8-8c9c-b99c57a39c55.jpg" alt="board top 1"> 
 <img width="40%" src="https://user-images.githubusercontent.com/816454/43895059-6ffdd7b8-9c17-11e8-994e-aeb8f65f47ef.jpg" alt="board top 2">
 
+## Arilux devices
+
+The devices are more to the Arilux devices. Here is an overview:
+
+| Model | Color Support | Voltages | Remote | Price | Link                      |
+|-------|---------------|----------|--------|-------|---------------------------|
+| LC01  | RGB           | 5-28V    | None   | ~$8   | [Banggood][LC01-banggood] |
+| LC02  | RGBW          | 9-12V    | None   | ~$11  | [Banggood][LC02-banggood] |
+| LC03  | RGB           | 5-28V    | IR     | ~$12  | [Banggood][LC03-banggood] |
+| LC04  | RGBW          | 9-12V    | IR     | ~$13  | [Banggood][LC04-banggood] |
+| LC08  | RGBWW         | 5-28V    | None   | ~$12  | [Banggood][LC08-banggood] |
+| LC09  | RGB           | 5-28V    | RF     | ~$12  | [Banggood][LC09-banggood] |
+| LC10  | RGBW          | 9-28V    | RF     | ~$14  | [Banggood][LC10-banggood] |
+| LC11  | RGBWW         | 9-28V    | RF     | ~$15  | [Banggood][LC11-banggood] |
+
 ## Flashing
 
 I found that on the back it has pads to solder to so you can flash it.
