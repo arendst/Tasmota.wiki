@@ -29,3 +29,9 @@ Device|Endpoint
 -|-
 OSRAM Plug|`0x03`
 Philips Hue Bulb|`0x0B`
+
+**Supported Zigbee Commands**
+
+Send=<cmd>|Parameters
+-|-
+Power|`1\|true\|"true"\|"on"`: On<BR>`0\|false\|"false"\|"off"`: Off<BR>`2\|"Toggle"`: Toggle
