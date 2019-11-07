@@ -42,3 +42,13 @@ DimmerStop|`null`: no parameter. Stops any running increase of decrease of dimme
 ResetAlarm|`<alarmcode>,<clusterid>`: (to be documented later)|0x0009
 ResetAllAlarms|`null`: no parameter, (to be documented later)|0x0009
 Hue|`0..254`: change Hue value|0x0300
+Sat|`0..254`: change Sat value|0x0300
+HueSat|`0..254,0..254`: change both Hue and Sat values|0x0300
+Color|`0..65534,0..65534`: change the color using [x,y] coordinates|0x0300
+CT|`0..65534`: change the white color-temperature in Mireds|0x0300
+Shutter|`0..254`: send any Shutter command (prefer the commands below)|0x0102
+ShutterOpen|`null`: no parameter, open shutter|0x0102
+ShutterClose|`null`: no parameter, close shutter|0x0102
+ShutterStop|`null`: no parameter, stop shutter movement|0x0102
+ShutterLift|`0..100`: move shutter to a specific position in percent. 0%=open, 100%=closed|0x0102
+ShutterTilt|`0..100`: move the shutter to the specific tilt position in percent|0x0102
