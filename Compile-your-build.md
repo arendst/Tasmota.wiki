@@ -74,4 +74,4 @@ Example: disable Domoticz support
 Save file, compile the custom binary and flash it
 
 :warning:     
-***There are limits to how many features can be included, if you go overboard firmware might not compile due to features conflicting or might not be able to be flashed if it exceeds flash and/or iRAM size***
+***There are limits to how many features can be included, if you go overboard firmware might not compile due to features conflicting or might not be able to be flashed if it exceeds flash size***
