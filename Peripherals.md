@@ -1,8 +1,8 @@
 You can connect peripherals (sensors, displays, switches, LED lights, ...) to available pins of the device. [Read here](Expanding-Tasmota) for more. 
 
-### Supported peripherals
-More about [general configuration](Sensor-Configuration).
+More about [general configuration](Sensor-Configuration) of peripherals.
 
+### Supported peripherals
 *Some of the articles were written originally for D1 mini but the information still applies except the wiring instructions*
 - [**A4988**](A4988-Stepper-Motor-Controller) - Stepper Motor Controller 
 - [**ADC**](ADC) - Analog input over A0 pin  
