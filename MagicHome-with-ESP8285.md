@@ -15,14 +15,14 @@ Looking closely you can see it's an ESP8285, on the main board, it has the part 
 
 ## Arilux devices
 
-The devices are more to the Arilux devices. Here is an overview:
+The devices are similar to the Arilux devices. Here is an overview:
 
-| Model | Color Support | Voltages | Remote | Price | Link                      |
+| Model | Color Support | Voltages (sometimes) | Remote | Price | Link                      |
 |-------|---------------|----------|--------|-------|---------------------------|
 | LC01  | RGB           | 5-28V    | None   | ~$8   | [Banggood][LC01-banggood] |
-| LC02  | RGBW          | 9-12V    | None   | ~$11  | [Banggood][LC02-banggood] |
+| LC02  | RGBW          | 9-12V (5-28V)    | None   | ~$11  | [Banggood][LC02-banggood] |
 | LC03  | RGB           | 5-28V    | IR     | ~$12  | [Banggood][LC03-banggood] |
-| LC04  | RGBW          | 9-12V    | IR     | ~$13  | [Banggood][LC04-banggood] |
+| LC04  | RGBW          | 9-12V (5-28V)    | IR     | ~$13  | [Banggood][LC04-banggood] |
 | LC08  | RGBWW         | 5-28V    | None   | ~$12  | [Banggood][LC08-banggood] |
 | LC09  | RGB           | 5-28V    | RF     | ~$12  | [Banggood][LC09-banggood] |
 | LC10  | RGBW          | 9-28V    | RF     | ~$14  | [Banggood][LC10-banggood] |
