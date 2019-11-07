@@ -27,7 +27,7 @@ The `IO0` port is `GPIO0` that needs to be pulled to ground when powered on for 
 
 Once flashed, I configured it as follows (using Tasmota v6.1.1):
 
-ZJ-WFMN-B V1.1 (RGBW-Version)
+**ZJ-WFMN-B V1.1 (RGBW-Version)**
 
 | Field | Value |
 |---|---|
@@ -37,7 +37,7 @@ ZJ-WFMN-B V1.1 (RGBW-Version)
 |D7 GPIO13|40 PWM4|
 |D5 GPIO14|37 PWM1|
 
-ZJ-WFMN-A V1.1 (RGBW Version with RF)
+**ZJ-WFMN-A V1.1 (RGBW Version with RF)**
 
 | Field | Value | Function |
 |---|---|---|
@@ -49,7 +49,7 @@ ZJ-WFMN-A V1.1 (RGBW Version with RF)
 |D8 GPIO15|40 PWM4|WHITE|
 
 
-ZJ-WFMN-A V1.1 (RGB version) alias Arilux LC01
+**ZJ-WFMN-A V1.1 (RGB version) alias Arilux LC01**
 
 Automatic configuration:
 
@@ -67,7 +67,7 @@ Manual configuration:
 |D7 GPIO13|39 PWM3|BLUE|
 
 
-ZJ-WFMN-A V1.1 (RGB version with RF)
+**ZJ-WFMN-A V1.1 (RGB version with RF)**
 
 | Field | Value | Function |
 |---|---|---|
@@ -77,7 +77,7 @@ ZJ-WFMN-A V1.1 (RGB version with RF)
 |D6 GPIO12|38 PWM2|GREEN|
 |D7 GPIO13|39 PWM3|BLUE|
 
-ZJ-WFMN-C V1.1 (monochrome version)
+**ZJ-WFMN-C V1.1 (monochrome version)**
 
 | Field | Value |
 |---|---|
