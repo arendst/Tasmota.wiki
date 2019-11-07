@@ -27,7 +27,7 @@ The `IO0` port is `GPIO0` that needs to be pulled to ground when powered on for 
 
 Once flashed, I configured it as follows (using Tasmota v6.1.1):
 
-**ZJ-WFMN-B V1.1 (RGBW-Version)**
+**ZJ-WFMN-B V1.1 (RGBW-Version) alias Arilux LC02**
 
 | Field | Value |
 |---|---|
@@ -37,7 +37,7 @@ Once flashed, I configured it as follows (using Tasmota v6.1.1):
 |D7 GPIO13|40 PWM4|
 |D5 GPIO14|37 PWM1|
 
-**ZJ-WFMN-A V1.1 (RGBW Version with RF)**
+**ZJ-WFMN-A V1.1 (RGBW Version with IR) alias Arilux LC04**
 
 | Field | Value | Function |
 |---|---|---|
@@ -67,7 +67,7 @@ Manual configuration:
 |D7 GPIO13|39 PWM3|BLUE|
 
 
-**ZJ-WFMN-A V1.1 (RGB version with RF)**
+**ZJ-WFMN-A V1.1 (RGB version with IR) alias Arilux LC03**
 
 | Field | Value | Function |
 |---|---|---|
