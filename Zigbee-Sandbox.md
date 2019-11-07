@@ -50,5 +50,5 @@ Shutter|`0..254`: send any Shutter command (prefer the commands below)|0x0102
 ShutterOpen|`null`: no parameter, open shutter|0x0102
 ShutterClose|`null`: no parameter, close shutter|0x0102
 ShutterStop|`null`: no parameter, stop shutter movement|0x0102
-ShutterLift|`0..100`: move shutter to a specific position in percent. 0%=open, 100%=closed|0x0102
+ShutterLift|`0..100`: move shutter to a specific position in percent<BR>`0`%=open, `100`%=closed|0x0102
 ShutterTilt|`0..100`: move the shutter to the specific tilt position in percent|0x0102
