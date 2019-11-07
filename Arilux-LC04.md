@@ -1,8 +1,6 @@
 # Arilux AL-LC04 (WIFI Smart RGBW Controller With 24-key IR Remote, Working Voltage: DC 9-12V, Output Current: RGBW, 4*4A)
 
-* [Learn more about Arilux devices](https://github.com/arendst/Tasmota/wiki/MagicHome-with-ESP8285-(Arilux))
-
-* [Shopping](https://www.banggood.com/AL-LC04-1060231.html)
+[Learn more about Arilux devices](https://github.com/arendst/Tasmota/wiki/MagicHome-with-ESP8285-(Arilux))
 
 These devices can be configured as "generic module" with this GPIO configuration:
 * GPIO04 = [51] IRrecv
