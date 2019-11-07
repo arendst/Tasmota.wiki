@@ -7,7 +7,7 @@ More about [general configuration](Sensor-Configuration).
 - [**A4988**](A4988-Stepper-Motor-Controller) - Stepper Motor Controller 
 - [**ADC**](ADC) - Analog input over A0 pin  
 - **ADS1x15** - A/D Converter (I<sup>2</sup>C)
-- [**AM2301 (DHT21), AM2302 (DHT22), AM2321)**](AM2301) - Temperature and Humidity Sensor (single wire)
+- [**AM2301 (DHT21), AM2302 (DHT22), AM2321**](AM2301) - Temperature and Humidity Sensor (single wire)
 - [**AM312**](PIR-Motion-Sensors#AM312) - PIR Motion Sensor (single wire)<img src="https://i.postimg.cc/qRLyPy1n/APDS-9960-1-720x533.jpg" align=right>
 - [**APDS-9960**](APDS-9960) -  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
 - [**AZ 7798**](AZ-7798) - CO<sub>2</sub> Meter Datalogger
