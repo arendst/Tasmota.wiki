@@ -66,7 +66,15 @@ ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":false} }
 ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":"Toggle"} }
 ```
 
-**Philips Hue buld**
+Read the On/Off status: (all three commands below are synonyms)
+
+```
+ZigbeeRead { "device":"0x69CF", "endpoint":"0x03", "cluster":"0x0006", "read":"0x0000" }
+ZigbeeRead { "device":"0x69CF", "endpoint":"0x03", "cluster":"0x0006", "read":["0x0000"] }
+ZigbeeRead { "device":"0x69CF", "endpoint":3, "cluster":6, "read":0 }
+```
+
+**Philips Hue bulb**
 
 ```
 ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Power":"Off"} }
