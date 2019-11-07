@@ -52,12 +52,6 @@ ZJ-WFMN-A V1.1 (RGBW Version with RF)
 ZJ-WFMN-A V1.1 (RGB version) alias Arilux LC01
 
 Automatic configuration:
-| Field | Value | Function |
-|---|---|---|
-|Module type|18 Generic|Module type|
-|D1 GPIO5|37 PWM1|RED|
-|D6 GPIO12|38 PWM2|GREEN|
-|D7 GPIO13|39 PWM3|BLUE|
 
 
 Manual configuration:
