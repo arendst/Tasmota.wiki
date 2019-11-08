@@ -28,12 +28,12 @@
 [**Web UI**](WebUI)     
   
 **Useful Topics**  
+[**Cool Projects**](Cool-Projects)   
 [**MQTT Overview**](MQTT-Overview)  
 [**MQTT Retained Messages**](PowerOnState-Configuration)  
 [**Energy Saving**](Energy-Saving)  
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)  
 [**For Developers**](For-Developers)    
-[**Cool Projects**](Cool-Projects)    
-[**What's New!**](What's-New)  
 
+[**What's New!**](What's-New)  
 [**How to Contribute?**](Contributing)  
