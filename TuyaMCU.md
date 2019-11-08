@@ -151,3 +151,4 @@ will publish a status message to a custom topic when `55AA000700056E040001007E` 
 
 #### Useful links
 [dpId function tables](tuya-protocols#dpid-functions-tables)
+[TuyaMCU based Dimmers and Switches][MCU-Based-Tuya-Dimmers-and-Switches]
