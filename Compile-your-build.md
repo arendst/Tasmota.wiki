@@ -74,4 +74,4 @@ Example: disable Domoticz support
 Save file, compile the custom binary and flash it
 
 :warning:     
-***There are limits to how many features can be included, if you go overboard firmware might not compile due to features conflicting or might not be able to be flashed if it exceeds flash size***
+***There are limits to how many features can be included! If you go overboard code might not compile due to features conflicting _or_ might not be able to be flashed if it exceeds [ESP8266 limits](Sensor-API#keeping-esp8266-code-compact)***.
