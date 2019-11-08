@@ -126,7 +126,7 @@ No MQTT message will be published on account of the new switch state. The messag
 
 When changing the state of the switch an MQTT message is sent to the device topic with the payload according to `SwitchMode` set.  
 
-*Example: Device topic `sonoff`, `SwitchMode 3` yields the following message.*
+*Example: Device topic `tasmota`, `SwitchMode 3` yields the following message.*
 
 ```MQT: cmnd/tasmota/POWER = TOGGLE```
 
@@ -140,13 +140,13 @@ This is the same as sending an MQTT commands to this device, the device relay wi
 
 This will send an MQTT message to a custom defined topic similarly to option 1.
 
-For example, we set the topic to `sonoff02` with `SwitchTopic sonoff02`. 
+For example, we set the topic to `tasmota02` with `SwitchTopic tasmota02`. 
 
-*Example: Device topic `sonoff`, `SwitchMode 1`, custom topic `sonoff02` yields the following message.*
+*Example: Device topic `tasmota`, `SwitchMode 1`, custom topic `tasmota02` yields the following message.*
 
-```MQT: cmnd/sonoff02/POWER = ON```
+```MQT: cmnd/tasmota02/POWER = ON```
 
-If you have a device with the topic `sonoff02` this action will turn on its relay while not affecting anything on the `sonoff` device.
+If you have a device with the topic `tasmota02` this action will turn on its relay while not affecting anything on the `tasmota` device.
 
 ### In summary
 
