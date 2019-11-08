@@ -150,5 +150,5 @@ Rule1 on TuyaReceived#Data=55AA000700056E040001007E do publish2 stat/tuya_light/
 will publish a status message to a custom topic when `55AA000700056E040001007E` appears in "Data" field of the response.
 
 #### Useful links
-[dpId function tables](tuya-protocols#dpid-functions-tables)
-[TuyaMCU based Dimmers and Switches][MCU-Based-Tuya-Dimmers-and-Switches]
+* [dpId function tables](tuya-protocols#dpid-functions-tables)
+* [TuyaMCU based dimmers and switches](MCU-Based-Tuya-Dimmers-and-Switches)
