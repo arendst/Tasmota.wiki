@@ -39,7 +39,7 @@ http://<ip>/cm?cmnd=Power%20On
 http://<ip>/cm?cmnd=Power%20off
 http://<ip>/cm?user=admin&password=joker&cmnd=Power%20Toggle
 ```
-Any spaces or special characters (e.g., `;`) must be replaced with their respective ASCII hex codes.  
+Any spaces or special characters must be replaced with their respective ASCII hex codes. You must precede the hex code with `%` (e.g., `;` = `%3B`).  
 
 If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so:  
 ```
