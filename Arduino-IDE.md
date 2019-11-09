@@ -32,7 +32,7 @@ Select ``Tools`` and verify the following settings for **All Tasmota devices**.
 
 #### ESP8266 Board version 2.6.0:
 
-<img src="https://user-images.githubusercontent.com/24528715/67381494-4b5b1e00-f58c-11e9-9c47-9617698b6302.png" width="300" />
+<img src="https://user-images.githubusercontent.com/24528715/68532632-2272b100-0320-11ea-97b4-ccdef22e04ad.png" width="300" />
 
 
 
