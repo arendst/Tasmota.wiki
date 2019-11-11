@@ -130,7 +130,7 @@ If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota devi
   action:
     - service: mqtt.publish
       data:
-        topic: "sonoffs/cmnd/state"
+        topic: "tasmotas/cmnd/state"
         payload: ""
 ```
 ### Tip: Make all Tasmota devices be automatically discovered
@@ -166,7 +166,7 @@ This can also be done manually in Home Assistant UI through Developer tools - ![
   action:
     - service: mqtt.publish
       data:
-        topic: "sonoffs/cmnd/SetOption19"
+        topic: "tasmotas/cmnd/SetOption19"
         payload: "0"
 ```
 
@@ -182,7 +182,7 @@ This can also be done manually in Home Assistant UI through Developer tools - ![
   action:
   - data:
       payload: '2'
-      topic: sonoffs/cmnd/status
+      topic: tasmotas/cmnd/status
     service: mqtt.publish
   initial_state: 'true'
 ```
