@@ -3,7 +3,7 @@ This use case represents a method to use AM312 as a "wave hand toggle" (for unde
 
 #### Wiring for Sonoff Basic R2
 
-As the R2 version doesn't have GPIO14 exposed you can use [GPIO3 (RX)](https://www.youtube.com/watch?v=yavDqDzRdUk) as the AM312 data pin. GPIO2 goes high during the boot (it would toggle the switch then).
+As the R2 version doesn't have GPIO14 exposed you can use [GPIO3 (RX)](https://www.youtube.com/watch?v=yavDqDzRdUk&t=139) as the AM312 data pin. GPIO2 goes high during the boot (it would toggle the switch then).
 
 |AM312       | ESP8255 device     |
 |-----------:|:-------------------|
