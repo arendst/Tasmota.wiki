@@ -1,14 +1,14 @@
 ## Disclaimer
 :warning: **DANGER OF ELECTROCUTION** :warning:
 
-:warning: You must chip (ESP8266) disassembled from pcb before flash tasmota!<br>
-:warning: **You can't flash tasmota over firmware from ex-store.de**
+:warning: You must de-solder ESP8266 pins from the PCB in order to flash Tasmota!<br>
+:warning: **You can't flash Tasmota over firmware from ex-store.de**
 
-At the moment i see no way to flash minimal.bin over org. firmware.
+At the moment I can see no way to flash minimal.bin over the original firmware.
 
 :warning: **How flash on assembled PCB** :warning:
 
-Line TX and RX is direct wired with dimm MCU. Cut this 2 lines. For example desolder pin2 and pin3 from MCU.<br> Solder cable on GPIO0, TX, RX (ESP8266) VCC and GND (See description on pcb). Connect cables with you USB adapter.<br> Before you flash firmware connect the modul with 230V (Solderpads "230V IN" and "NULL"). Some USB adapters have not enough power.
+Line TX and RX is directly wired from the dimmer to the MCU. Cut this 2 lines. For example desolder pin2 and pin3 from MCU.<br> Solder cable on GPIO0, TX, RX (ESP8266) VCC and GND (See description on pcb). Connect cables with your USB adapter.<br> Before you flash firmware connect the module with 230V (Solderpads "230V IN" and "NULL") since some USB adapters do not have enough power.
 
 ***
 
