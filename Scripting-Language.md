@@ -4,7 +4,7 @@
 To use it you must [compile your build](compile-your-build). Add the following to `user_config_override.h`:
 ```
 #ifndef USE_SCRIPT
-#define USE_SCRIPT  # adds about 17k flash size, variable ram size
+#define USE_SCRIPT  // adds about 17k flash size, variable ram size
 #endif
 #ifdef USE_RULES
 #undef USE_RULES
