@@ -213,3 +213,54 @@ Ex: OSRAM Zigbee plug:
 ```
 
 The message above shows that the device supports only one endpoint `0x03` which accepts messages (`ClustersIn`) for clusters `"0x1000","0x0000","0x0003","0x0004","0x0005","0x0006","0x0B04","0xFC0F"`.
+
+### Supported Zigbee Device Commands
+
+Command|Parameters|Cluster
+-|-|-
+Power|`1\|true\|"true"\|"on"`: On<BR>`0\|false\|"false"\|"off"`: Off<BR>`2\|"Toggle"`: Toggle|0x0006
+Dimmer|`0..254`: Dimmer value<BR>255 is normally considered as invalid, and may be converted to 254|0x0008
+Dimmer+|`null`: no parameter. Increases dimmer by 10%|0x0008
+Dimmer-|`null`: no parameter. Decreases dimmer by 10%|0x0008
+DimmerStop|`null`: no parameter. Stops any running increase of decrease of dimmer.|0x0008
+ResetAlarm|`<alarmcode>,<clusterid>`: (to be documented later)|0x0009
+ResetAllAlarms|`null`: no parameter, (to be documented later)|0x0009
+Hue|`0..254`: change Hue value|0x0300
+Sat|`0..254`: change Sat value|0x0300
+HueSat|`0..254,0..254`: change both Hue and Sat values|0x0300
+Color|`0..65534,0..65534`: change the color using [x,y] coordinates|0x0300
+CT|`0..65534`: change the white color-temperature in Mireds|0x0300
+Shutter|`0..254`: send any Shutter command (prefer the commands below)|0x0102
+ShutterOpen|`null`: no parameter, open shutter|0x0102
+ShutterClose|`null`: no parameter, close shutter|0x0102
+ShutterStop|`null`: no parameter, stop shutter movement|0x0102
+ShutterLift|`0..100`: move shutter to a specific position in percent<BR>`0`%=open, `100`%=closed|0x0102
+ShutterTilt|`0..100`: move the shutter to the specific tilt position in percent|0x0102
+
+Examples:
+
+**OSRAM Plug**
+
+```yaml
+ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":"On"} }
+ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":1} }
+ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":false} }
+ZigbeeSend { "device":"0x69CF", "endpoint":"0x03", "send":{"Power":"Toggle"} }
+```
+
+Read the On/Off status: (all three commands below are synonyms)
+
+```yaml
+ZigbeeRead { "device":"0x69CF", "endpoint":"0x03", "cluster":"0x0006", "read":"0x0000" }
+ZigbeeRead { "device":"0x69CF", "endpoint":"0x03", "cluster":"0x0006", "read":["0x0000"] }
+ZigbeeRead { "device":"0x69CF", "endpoint":3, "cluster":6, "read":0 }
+```
+
+**Philips Hue bulb**
+
+```yaml
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Power":"Off"} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":128} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":254} }
+ZigbeeSend { "device":"0x3D82", "endpoint":"0x0B", "send":{"Dimmer":0} }
+```
