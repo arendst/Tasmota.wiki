@@ -45,46 +45,46 @@ Commands over MQTT are issued to Tasmota by using `cmnd/%topic%/<command> <param
 
 The following example will go in depth on what happens when you send an MQTT command.
 
-A device was flashed and configured with the **FullTopic** as default `%prefix%/%topic%/` and the **Topic** set to `sonoff-switch`. We want to see current status of the switch and change it.
+A device was flashed and configured with the **FullTopic** as default `%prefix%/%topic%/` and the **Topic** set to `tasmota-switch`. We want to see current status of the switch and change it.
 
 By looking at the [commands](commands) table we can learn about the [Power](commands#power) command and options associated with it. 
 * Ask the device for status:
   ```java
-  cmnd/sonoff-switch/Power ← 	// an empty message/payload sends a status query
-     ↳ stat/sonoff-switch/RESULT → {"POWER":"OFF"}  
-     ↳ stat/sonoff-switch/POWER → OFF
+  cmnd/tasmota-switch/Power ← 	// an empty message/payload sends a status query
+     ↳ stat/tasmota-switch/RESULT → {"POWER":"OFF"}  
+     ↳ stat/tasmota-switch/POWER → OFF
   ```
   We can see that the module's relay is turned off.
 
 * Send a command to toggle the switch:
   ```java
-  cmnd/sonoff-switch/Power ← "TOGGLE"
+  cmnd/tasmota-switch/Power ← "TOGGLE"
      ↳ // Power for relay 1 is toggled
-     ↳ stat/sonoff-switch/RESULT → {"POWER":"ON"}  
-     ↳ stat/sonoff-switch/POWER → ON
+     ↳ stat/tasmota-switch/RESULT → {"POWER":"ON"}  
+     ↳ stat/tasmota-switch/POWER → ON
   ```
   We've sent the toggle command and received confirmation that the switch is turned on.
 
 ### Examples
 In the following examples `%topic%` is `tasmota` for demonstration purposes:
 
-- The relay can be controlled with `cmnd/tasmota/power on`, ```cmnd/tasmota/power off``` or ```cmnd/tasmota/power toggle```. Sonoff will send a MQTT status message like ```stat/tasmota/POWER ON```.
+- The relay can be controlled with `cmnd/tasmota/power on`, ``cmnd/tasmota/power off`` or ``cmnd/tasmota/power toggle``. Tasmota will send a MQTT status message like ``stat/tasmota/POWER ON``.
 
 - The power state message can be sent with the retain flag set. Enable this with ```cmnd/tasmota/PowerRetain on```.
 
-- The telemetry messages can also be sent with the retain flag, but this is a compile time option. See [#1071](https://github.com/arendst/Tasmota/issues/1071).
+- The telemetry messages can also be sent with the retain flag, but this is a compile time option. See [#1071](../issues/1071).
 
-- For sonoff dual or 4CH the relays need to be addressed with ```cmnd/tasmota/power{n}```, where {n} is the relay number from 1 to 2 (Sonoff Dual) or from 1 to 4 (Sonoff 4CH). `cmnd/tasmota/power4 off` turns off the 4th relay on a Sonoff 4CH.
+- For Sonoff Dual or Sonoff 4CH the relays need to be addressed with ```cmnd/tasmota/power<n>```, where {n} is the relay number from 1 to 2 (Sonoff Dual) or from 1 to 4 (Sonoff 4CH). `cmnd/tasmota/power4 off` turns off the 4th relay on a Sonoff 4CH.
 
-- MQTT topic can be changed with ```cmnd/tasmota/topic sonoff1``` which reboots sonoff and changes the `%topic%` to `sonoff1`. From that point on MQTT commands should look like ```cmnd/sonoff1/power on```.
+- MQTT topic can be changed with ```cmnd/tasmota/topic tasmota1``` which reboots Tasmota and changes the `%topic%` to `tasmota1`. From that point on MQTT commands should look like ```cmnd/tasmota1/power on```.
 
-- The OTA firmware location can be made known to sonoff with ```cmnd/tasmota/otaurl http://thehackbox.org/tasmota/release/tasmota.bin```. Reset to default with ```cmnd/tasmota/otaurl 1```.
+- The OTA firmware location can be made known to tasmota with ```cmnd/tasmota/otaurl http://thehackbox.org/tasmota/release/tasmota.bin```. Reset to default with ```cmnd/tasmota/otaurl 1```.
 
 - Upgrade OTA firmware from the OtaUrl server with ```cmnd/tasmota/upgrade 1```.
 
 - Show all status information with ```cmnd/tasmota/status 0```.
 
-- The button can send a MQTT message to the broker that in turn will switch the relay. To configure this you need to perform ```cmnd/tasmota/ButtonTopic sonoff``` where sonoff equals to Topic. The message can also be provided with the retain flag by ```cmnd/tasmota/ButtonRetain on```.
+- The button can send a MQTT message to the broker that in turn will switch the relay. To configure this you need to perform ```cmnd/tasmota/ButtonTopic tasmota``` where tasmota equals to Topic. The message can also be provided with the retain flag by ```cmnd/tasmota/ButtonRetain on```.
 
 - Sonoff Pow status can be retreived with ```cmnd/tasmota/status 8``` or periodically every 5 minutes using ```cmnd/tasmota/TelePeriod 300```.
 
@@ -102,6 +102,8 @@ Starting with version 5.0.5, the MQTT topic is more flexible using command ``Ful
 - ``%topic%`` = one of five topics as defined by commands ``Topic``, ``GroupTopic``, ``ButtonTopic``, ``SwitchTopic`` and ``MqttClient``.
 - ``%hostname%`` = the hostname of the device as defined through the web UI *(default = `%s-%04d`)* or via the `Hostname` command.
 - ``%id%`` =  the MAC address of the device.
+
+> These substitution tokens will be used in examples across the wiki.
 
 If ``FullTopic`` does not contain the `%topic%` token, the device will not subscribe to ``GroupTopic`` and ``FallbackTopic``.
 
