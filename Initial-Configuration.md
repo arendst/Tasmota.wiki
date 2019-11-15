@@ -14,7 +14,7 @@ Connect your device to a power source and grab your smartphone (or tablet or lap
 After you have connected to the Tasmota Wi-Fi AP, open http://192.168.4.1 in a web browser on the smartphone (or whatever device you used). 
 Some devices might prompt you to *sign in to Wi-Fi network* which should also open the above address.
 
-<img alt="Tasmota AP" src="https://i.postimg.cc/zDdGkXR7/initial-configuration1.png" align="right" height="350"></img>
+<img alt="Tasmota AP" src="https://user-images.githubusercontent.com/5904370/68961890-a242c480-07d3-11ea-912f-b45464104f2c.png" align="right" height="350"></img>
 At this page you can have Tasmota scan for available Wi-Fi networks. Select the right network from the list or enter the following:
 
 **AP1 SSid** - your Wi-Fi network name  
