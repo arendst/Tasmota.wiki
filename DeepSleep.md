@@ -56,9 +56,11 @@ _(logging level `4`)_
 When MQTT connects at 13:08:38, this sets the system to READY.  
 ```
 13:08:43 MQT: tele/tasmota/INFO3 = {"RestartReason":"Deep-Sleep Wake"}
-13:08:44 APP: Boot Count 84
+13:08:44 APP: Boot Count 3
 13:08:44 CFG: Saved to flash at F4, Count 96, Bytes 3824
 ```
+
+In the context of DeepSleep, maintaining a device boot count is not relevant. When deep sleep is enabled, boot count will not be incremented. This avoids excessive flash writes which will deteriorate the flash memory chip and eventually cause the device to fail. Boot count incrementing can be enabled using [`SetOption76`](Commands#setoption76).
 
 In this example, TELEPERIOD is 10. Therefore when TELEPERIOD is reached, telemetry reporting occurs.
 ```
