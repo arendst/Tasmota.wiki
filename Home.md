@@ -21,6 +21,11 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
 
+**2019-11-15**   
+We present the official Tasmota firmware flashing tool:  
+   
+[<img src="https://raw.githubusercontent.com/tasmota/tasmota-pyflasher/v1/images/splash.png" width=300></img>](https://github.com/tasmota/tasmota-pyflasher) 
+
 **2019-10-26**    
 [Tasmota v6.7.1 Allison](../releases/tag/v6.7.1) releases with a fix for the bug causing serious issues in power monitoring devices. 
 
@@ -33,12 +38,6 @@ Some outdated features have been removed so wave goodbye to: WPS, SmartConfig, t
 
 **2019-10-10**    
 Tasmota development branch is undergoing a big code rewrite of the light driver. Some things might break in the process, be aware of that if you're installing the daily build on a critical device and make sure to report any [issues](https://github.com/arendst/Tasmota/issues).
-
-**2019-07-18**    
-[OTA flash Tasmota on the new Sonoff DIY devices](Sonoff-DIY)
- 
-**2019-07-06**    
-[Tasmota v6.6](../releases/tag/v6.6.0) is released. Substantial optimizations to reduce program size, added configurable LED component control and improved LED lights controls, improved Hue emulation support, AWS IoT support and BearSSL TLS, added ADC0 as configurable component in Templates, improved data checking for power monitoring devices, support for Shelly 2.5 and 1PM, optional scripting language alternative to rules
 
 ## Community
 See [Discord](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) or [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
