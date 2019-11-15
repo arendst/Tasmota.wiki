@@ -20,7 +20,7 @@
 - [Blinds, Shutters and Roller Shades](#blinds-shutters-and-roller-shades)
 - [Zigbee](#zigbee)
 
-Tasmota provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
+Tasmota provides three powerful management interfaces:<BR>**MQTT**, **web** and **serial**.
 
 ### Sending commands with MQTT
 
