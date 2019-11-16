@@ -58,5 +58,3 @@ WebColor {"WebColor":["#e0e0c0","#000033","#4f4f4f","#000000","#dddddd","#a7f432
 ```
 WebColor {"WebColor":["#eaeaea","#252525","#4f4f4f","#eaeaea","#282531","#d7ccff","#1d1b26","#ff5661","#008000","#faffff","#694fa8","#4d3e7f","#b73d5d","#822c43","#1f917c","#156353","#faffff","#716b7f","#eaeaea"]}
 ```
-
-![image](https://user-images.githubusercontent.com/5904370/68995571-974d6a00-088f-11ea-9c44-4fbdb1f5aef7.png)
