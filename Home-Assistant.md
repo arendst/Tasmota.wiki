@@ -130,7 +130,7 @@ If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota devi
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/tasmotas/state"
+        topic: "tasmotas/cmnd/state"
         payload: ""
 ```
 ### Tip: Make all Tasmota devices be automatically discovered
