@@ -719,7 +719,7 @@ Rule2
 
 ```lua
 Backlog mem1 360; mem2 1350
-Becklog Rule1 1; Rule2 1
+Backlog Rule1 1; Rule2 1
 ```
 
 - **Explanation:**  
