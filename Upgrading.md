@@ -147,5 +147,5 @@ So to migrate from **Sonoff-MQTT-OTA-Arduino versions before 3.1.0** to **Tasmot
 1. Migrate to **Tasmota 3.9.x**
 2. Migrate to **Tasmota 4.x**
 3. Migrate to **Tasmota 5.14**
-4. Migrate to **Tasmota 6.7.1**
+4. Migrate to **Tasmota 6.x**
 5. Migrate to **Tasmota 7.x**
