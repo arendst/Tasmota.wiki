@@ -14,6 +14,9 @@ In the _Configuration -> Configure Module_ page assign:
 
 After reboot of the device the temperature and humidity are displayed.
 
+### Commands
+[`TempOffset`](commands#tempoffset) -12.7 .. 12.7 can be used to increase/decrease the measured temperature. Will change ALL temperature sensors.
+
 ### Wemos DHT11 Shield
 _Note: this is ONLY for v1.0.0 of the DHT11 shield, since v2.0.0 uses I<sup>2</sup>C and pinned differently._
 
