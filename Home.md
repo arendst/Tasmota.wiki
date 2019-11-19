@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/arendst/Tasmota/development/tools/logo/TASMOTA_FullLogo_Vector.svg" alt="Tasmota Logo"></img>
 
 <img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
-### Open-source operating system for ESP8266
+### Alternative firmware for ESP8266 based devices
 
 ### Features
 - Easy [initial setup](initial-configuration)
