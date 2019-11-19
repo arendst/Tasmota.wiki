@@ -6,7 +6,7 @@
 ### Features
 - Easy [initial setup](initial-configuration)
 - [Browser interface](webui) for configuration and control
-- Firmware [updates](Upgrading) via OTA or web UI
+- Firmware [updates](Upgrading) via OTA or file upload
 - [Rules](Rules), [Timers](commands#Timers) or [Scripts](scripting-language) for automation
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [web requests](commands#web) or [serial terminal](commands#serial)
 - Easy configuration of devices using [Templates](Templates)
