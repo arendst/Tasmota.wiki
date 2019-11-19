@@ -79,6 +79,7 @@ It significantly reduces the effort of reflashing multiple SHP-6 units.
 
 ## Template
 [[https://blakadder.github.io/templates/blitzwolf_SHP6.html]]
+
 [[https://blakadder.github.io/templates/gosund_SP111_v2.html]] Gosund SP111 with new PCB SP111_A_Wifi_Ver1.1
 
 ## Calibration fine tuning
