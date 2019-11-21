@@ -1,6 +1,9 @@
+🚦 
+# **The Wiki is currently locked for editing until the migration to the new platform is done!**
 <img src="https://raw.githubusercontent.com/arendst/Tasmota/development/tools/logo/TASMOTA_FullLogo_Vector.svg" alt="Tasmota Logo"></img>
 
 <img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
+
 ### Alternative firmware for ESP8266 based devices
 
 ### Features
