@@ -1,9 +1,11 @@
-🚦 
-# **The Wiki is currently locked for editing until the migration to the new platform is done!**
+# Wiki has moved to https://tasmota.github.io/docs for Tasmota versions 7 and up
+
+
+
 <img src="https://raw.githubusercontent.com/arendst/Tasmota/development/tools/logo/TASMOTA_FullLogo_Vector.svg" alt="Tasmota Logo"></img>
 
 <img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
-
+## This wiki does not accept new submissions but still applies until Tasmota version 6.7.1
 ### Alternative firmware for ESP8266 based devices
 
 ### Features
@@ -23,6 +25,9 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
+
+**2019-11-25**   
+Wiki has moved to https://tasmota.github.io/docs!
 
 **2019-11-15**   
 We present the official Tasmota firmware flashing tool:  
