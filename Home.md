@@ -1,6 +1,6 @@
-# Wiki has moved to http://tasmota.com for version 7 and up!
+# Wiki has moved to https://tasmota.github.io/docs for version 7 and up!
 
-## This wiki does not accept new submissions. All new content has to be added to http://tasmota.com.
+## This wiki does not accept new submissions. All new content has to be added to https://tasmota.github.io/docs.
 
 ### Following information applies for versions of Tasmota prior to v7.1
 
