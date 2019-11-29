@@ -1,5 +1,4 @@
-# Wiki has moved to https://tasmota.github.io/docs for Tasmota versions 7 and up
-
+# For Tasmota versions 7 and up Wiki has moved to https://tasmota.github.io/docs
 
 
 <img src="https://raw.githubusercontent.com/arendst/Tasmota/development/tools/logo/TASMOTA_FullLogo_Vector.svg" alt="Tasmota Logo"></img>
