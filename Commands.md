@@ -1,3 +1,7 @@
+# The Tasmota documentation has moved to https://tasmota.github.io/docs/#/Commands!
+
+### The following information applies to versions of Tasmota prior to v7.1
+
 - [How to Use Commands](#how-to-use-commands)
 - [Control](#control)
 - [Management](#management)
