@@ -1,5 +1,5 @@
-***Wiki has moved to http://tasmota.com***   
-All information applies only to versions prior to Tasmota v7.
+# ALL INFORMATION APPLIES ONLY TO VERSIONS PRIOR TO TASMOTA V7
+***Wiki has moved to http://tasmota.com***
 
 **Installation**  
 [**Prerequisites**](Prerequisites)  
