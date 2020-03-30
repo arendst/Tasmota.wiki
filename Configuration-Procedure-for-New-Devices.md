@@ -1,1 +1,1 @@
-MOVED [https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/)
+# MOVED [https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/)
