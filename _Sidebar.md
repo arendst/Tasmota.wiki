@@ -1,1 +1,1 @@
-# MOVED
+Wiki has moved to link on the left.
